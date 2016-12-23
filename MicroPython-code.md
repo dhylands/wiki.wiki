@@ -1,0 +1,9 @@
+This page collects together various bits of MicroPython code.
+
+| Repository | Description |
+| :--------- | :---------- |
+| [python_lcd](https://github.com/dhylands/python_lcd) | Driver code for control HD74480 character based LCDS. Includes examples for using GPIO or a couple different I2C backpacks. |
+| [rshell](https://github.com/dhylands/rshell) | A shell runs on the host and allows files to be copied to/from a MicroPython board. |
+| [upy-examples](https://github.com/dhylands/upy-examples) | Place where I put small smaple scripts, often created when I help somebody out on the forum. |
+| [upy-rtttl](https://github.com/dhylands/upy-rtttl) | Ring Tone Text Transfer Language Parser. This code knows how to parse RTTTL files and can play them on a piezo speaker. |
+| [upy-shell](https://github.com/dhylands/shell) | A shell which runs entirely on the MicroPython board. This allows you to examine files on one of the local filesystems. |
