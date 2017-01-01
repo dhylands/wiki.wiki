@@ -1,4 +1,4 @@
-This page collects together various bits of MicroPython code.
+## Drivers/code written by me.
 
 | Repository | Description |
 | :--------- | :---------- |
@@ -8,7 +8,13 @@ This page collects together various bits of MicroPython code.
 | [upy-rtttl](https://github.com/dhylands/upy-rtttl) | Ring Tone Text Transfer Language Parser. This code knows how to parse RTTTL files and can play them on a piezo speaker. |
 | [upy-shell](https://github.com/dhylands/shell) | A shell which runs entirely on the MicroPython board. This allows you to examine files on one of the local filesystems. |
 
-Tutorials
+## Drivers/code not written by me.
+
+| Repository | Description |
+| :--------- | :---------- |
+| [micropython-ws2812](https://github.com/JanBednarik/micropython-ws2812) | Driver for controlling WS2812 chain of LEDs |
+
+## Tutorials
 
 | Location | Description |
 | :------- | :---------- |
