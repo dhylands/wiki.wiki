@@ -7,3 +7,9 @@ This page collects together various bits of MicroPython code.
 | [upy-examples](https://github.com/dhylands/upy-examples) | Place where I put small smaple scripts, often created when I help somebody out on the forum. |
 | [upy-rtttl](https://github.com/dhylands/upy-rtttl) | Ring Tone Text Transfer Language Parser. This code knows how to parse RTTTL files and can play them on a piezo speaker. |
 | [upy-shell](https://github.com/dhylands/shell) | A shell which runs entirely on the MicroPython board. This allows you to examine files on one of the local filesystems. |
+
+Tutorials
+
+| Location | Description |
+| :------- | :---------- |
+| [micropython-async](https://github.com/peterhinch/micropython-async) | Peter Hinch's tutorials on using uasycio under MicroPython |
