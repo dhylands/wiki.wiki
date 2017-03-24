@@ -1,3 +1,5 @@
 This is my collection of useful links related to KiCAD.
 
 [Blog post](https://hasanyavuz.ozderya.net/?p=274%5D%28https%3A%2F%2Fhasanyavuz.ozderya.net%2F%3Fp%3D274%29) which describes making KiCad symbols for STM32 MCUs.
+
+[RenumKicadPCB](https://documenteddesigns.com/2017/03/24/renumkicadpcb-v0-202/) is a utility for renumbering references in a PCB and back-annotating to the schematic.
