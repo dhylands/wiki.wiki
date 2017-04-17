@@ -7,3 +7,5 @@ This is my collection of useful links related to KiCAD.
 [gerbmerge](https://github.com/provideyourown/gerbmerge) is a program for combining (panelizing) the CAM data from multiple PCB designs into a single set of CAM files.
 
 [gerbmerge-1.8](https://github.com/jdgoldberg/gerbmerge-1.8) is a tool for panelizing PCBs.
+
+Hackaday had an article titled [A Tool for KiCAD board renderings](https://hackaday.com/2017/04/17/a-tool-for-kicad-board-renderings/) which looks interesting. [Original blog post](http://blog.honzamrazek.cz/2017/04/do-you-like-nice-pinout-diagrams/) and [link to github project](https://github.com/yaqwsx/PcbDraw).
