@@ -1,0 +1,31 @@
+I've been dabbling in rust, especially for embedded stuff, so I thought I'd start a page to keep track of useful Rust resources.
+
+A bunch of this was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
+
+[TockOS](https://www.tockos.org/)
+* An embedded operating system with a focus on security
+* Status: You'll soon be able to write [userland applications](https://github.com/helena-project/libtock-rs) in Rust
+* Application space: IoT
+* Supported hardware: mainly SAM4L microcontrollers; check their [hardware](https://www.tockos.org/hardware/) page.
+
+[Real Time for the Masses](https://docs.rs/cortex-m-rtfm/0.1.0/cortex_m_rtfm/)
+* Framework for building concurrent applications
+* Status: You can build [robots](https://twitter.com/japaricious/status/845697935572656128) with it
+* Application space: real time systems, control systems, robotics
+* Supported hardware:
+  * Any Cortex M3, M4 or M7 microcontroller at a register level; you'll have to do extra work to build higher level abstractions, unless someone else already did the job.
+  * Boards with higher level support: [STM32F3DISCOVERY](https://github.com/japaric/f3), [STM32VLDISCOVERY](https://github.com/japaric/vl), [Blue Pill](https://github.com/japaric/blue-pill)
+
+[Photon](https://github.com/japaric/photon-quickstart#photon-quickstart)
+* A development board with WiFi functionality
+* Status: You can [control an LED over the internet](https://github.com/japaric/photon-quickstart/blob/master/examples/function.rs)
+* Application space: IoT
+* Supported hardware: [Particle Photon](https://www.particle.io/products/hardware/photon-wifi-dev-kit)
+
+[Teensy](https://github.com/jamesmunns/teensy3-rs)
+* Rust API on top of the Teensyduino library
+* Status: A [clock](https://github.com/SimonSapin/teensy-clock) has been put in production
+* Application space: general purpose
+* Supported hardware: [Teensy 3.2](https://www.pjrc.com/store/teensy32.html)
+
+
