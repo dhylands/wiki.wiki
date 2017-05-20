@@ -2,13 +2,13 @@ I've been dabbling in rust, especially for embedded stuff, so I thought I'd star
 
 A bunch of this was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
 
-[TockOS](https://www.tockos.org/)
+[TockOS](https://www.tockos.org/) - MIT
 * An embedded operating system with a focus on security
 * Status: You'll soon be able to write [userland applications](https://github.com/helena-project/libtock-rs) in Rust
 * Application space: IoT
 * Supported hardware: mainly SAM4L microcontrollers; check their [hardware](https://www.tockos.org/hardware/) page.
 
-[Real Time for the Masses](https://docs.rs/cortex-m-rtfm/0.1.0/cortex_m_rtfm/)
+[Real Time for the Masses](https://docs.rs/cortex-m-rtfm/0.1.0/cortex_m_rtfm/) - MIT
 * Framework for building concurrent applications
 * Status: You can build [robots](https://twitter.com/japaricious/status/845697935572656128) with it
 * Application space: real time systems, control systems, robotics
