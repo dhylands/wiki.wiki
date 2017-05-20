@@ -28,4 +28,4 @@ A bunch of this was copy/pasted from [this post](https://users.rust-lang.org/t/r
 * Application space: general purpose
 * Supported hardware: [Teensy 3.2](https://www.pjrc.com/store/teensy32.html)
 
-
+[coretex-m-quickstart](http://blog.japaric.io/quickstart/) - Template for building bare metal applications; not tied to any framework.
