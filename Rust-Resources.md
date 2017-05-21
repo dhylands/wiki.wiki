@@ -1,7 +1,5 @@
 I've been dabbling in rust, especially for embedded stuff, so I thought I'd start a page to keep track of useful Rust resources.
 
-[Copper](https://japaric.github.io/copper/)
-
 A bunch of this was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
 
 [TockOS](https://www.tockos.org/) - MIT
