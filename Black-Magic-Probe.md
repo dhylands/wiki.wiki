@@ -1,4 +1,4 @@
-I have a Black Magic Probe (v2.0f) and I've also backed the KickStarter for [Black Magic Probe v2.1](https://www.kickstarter.com/projects/esden/1bitsy-and-black-magic-probe-demystifying-arm-prog) and its a very nifty little device.
+I bought a [Black Magic Probe](https://github.com/blacksphere/blackmagic/wiki) (v2.0f) and I've also backed the KickStarter for [Black Magic Probe v2.1](https://www.kickstarter.com/projects/esden/1bitsy-and-black-magic-probe-demystifying-arm-prog) and its a very nifty little device.
 
 This is my collection of resources related to the Black Magic Probe.
 
