@@ -2,7 +2,7 @@ I've been dabbling in rust, especially for embedded stuff, so I thought I'd star
 
 A good [tutorial](https://japaric.github.io/discovery/) on getting started with Rust using the STM32F3 Discovery board.
 
-A bunch of this was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
+A bunch of the following was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
 
 [TockOS](https://www.tockos.org/) - MIT
 * An embedded operating system with a focus on security
