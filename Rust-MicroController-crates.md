@@ -12,3 +12,4 @@ And not necessarily microcontroller specific, but often used in a microcontrolle
 | Link | Description |
 | ---- | ----------- |
 | [byteorder](https://crates.io/crates/byteorder) | Library for reading/writing numbers in big-endian and little-endian |
+| [various](https://github.com/rust-embedded/rfcs/issues/12) | A github issue with a ton of `no_std` crates. |
