@@ -6,7 +6,7 @@
 | [stm32 crates](https://crates.io/search?q=stm32) | Find all crates related to stm32 |
 | [cortex crates](https://crates.io/search?q=cortex*) | Find all crates related to Cortex |
 | [bluepill](https://github.com/etrombly/bluepill/) | Blue Pill support package. I notice that this includes a stepper example. |
-| (cargo-teensy)[https://github.com/Phaiax/cargo-teensy] | Rust example for the Teensy 3.1 |
+| [cargo-teensy](https://github.com/Phaiax/cargo-teensy) | Rust example for the Teensy 3.1 |
 
 And not necessarily microcontroller specific, but often used in a microcontroller setting:
 
