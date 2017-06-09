@@ -1,6 +1,10 @@
 I've been dabbling in rust, especially for embedded stuff, so I thought I'd start a page to keep track of useful Rust resources.
 
-A good [tutorial](https://japaric.github.io/discovery/) on getting started with Rust using the STM32F3 Discovery board.
+| Link | Description |
+| ---- | ----------- |
+| [rust error handling](http://blog.burntsushi.net/rust-error-handling/) | a good article on dealing with errors in rust (aka how to use Result). |
+| [STM32F3 Tutorial](https://japaric.github.io/discovery/) | A good tutorial on getting started with Rust using the STM32F3 Discovery board. |
+
 
 A bunch of the following was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
 
