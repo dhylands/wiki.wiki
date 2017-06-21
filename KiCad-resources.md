@@ -8,6 +8,8 @@ This is my collection of useful links related to KiCAD.
 
 [gerbmerge-1.8](https://github.com/jdgoldberg/gerbmerge-1.8) is a tool for panelizing PCBs.
 
-Hackaday had an article titled [A Tool for KiCAD board renderings](https://hackaday.com/2017/04/17/a-tool-for-kicad-board-renderings/) which looks interesting. [Original blog post](http://blog.honzamrazek.cz/2017/04/do-you-like-nice-pinout-diagrams/) and [link to github project](https://github.com/yaqwsx/PcbDraw).
+Hackaday article titled [A Tool for KiCAD board renderings](https://hackaday.com/2017/04/17/a-tool-for-kicad-board-renderings/) which looks interesting. [Original blog post](http://blog.honzamrazek.cz/2017/04/do-you-like-nice-pinout-diagrams/) and [link to github project](https://github.com/yaqwsx/PcbDraw).
 
-Hackaday had an article titled [KiCAD Best Practices: Library Management](https://hackaday.com/2017/05/18/kicad-best-practises-library-management/)
+Hackaday article titled [KiCAD Best Practices: Library Management](https://hackaday.com/2017/05/18/kicad-best-practises-library-management/)
+
+Hackaday article titled [Panelizing Boards the Easy Way](https://hackaday.com/2017/06/21/panelizing-boards-the-easy-way/) uses [GerberTools](https://github.com/ThisIsNotRocketScience/GerberTools)
