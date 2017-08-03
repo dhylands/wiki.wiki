@@ -3,3 +3,9 @@ This is my collection of stuff that UI haven't decided where to put yet.
 [Nutty](https://www.fossmint.com/nutty-ubuntu-network-usage-monitoring-tool/) - A Network Diagnostic Tool for Ubuntu.
 
 [Article](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) which shows how to use scotch tape to make part numbers visible.
+
+[Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) article on Hackaday.
+
+[TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) is a Tiny FPGA board.
+
+[Scissor Lift Table](https://hackaday.com/2017/08/02/scissor-lift-table-from-the-wood-shop-for-the-wood-shop/) from the wood shop for the wood shop.
