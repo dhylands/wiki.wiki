@@ -6,6 +6,6 @@ This is my collection of stuff that UI haven't decided where to put yet.
 
 [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) article on Hackaday.
 
-[TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) is a Tiny FPGA board.
+[TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) is a Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/)
 
 [Scissor Lift Table](https://hackaday.com/2017/08/02/scissor-lift-table-from-the-wood-shop-for-the-wood-shop/) from the wood shop for the wood shop.
