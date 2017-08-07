@@ -10,4 +10,6 @@ This is my collection of stuff that UI haven't decided where to put yet.
 
 [Scissor Lift Table](https://hackaday.com/2017/08/02/scissor-lift-table-from-the-wood-shop-for-the-wood-shop/) from the wood shop for the wood shop.
 
+[Low cost KVM](http://hackaday.com/2017/08/05/hackaday-prize-entry-low-cost-kvm/) From hackaday
+
 [Battman](http://raphaelchang.com/#projects/bms) Battery Management System
