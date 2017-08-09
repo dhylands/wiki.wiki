@@ -3,6 +3,7 @@ I've been dabbling in rust, especially for embedded stuff, so I thought I'd star
 | Link | Description |
 | ---- | ----------- |
 | [rust error handling](http://blog.burntsushi.net/rust-error-handling/) | a good article on dealing with errors in rust (aka how to use Result). |
+| [Rust FFI Guide](https://michael-f-bryan.github.io/rust-ffi-guide/) | The Rust FFI Guide - using unsafe for fun and profit |
 | [STM32F3 Tutorial](https://japaric.github.io/discovery/) | A good tutorial on getting started with Rust using the STM32F3 Discovery board. |
 
 
