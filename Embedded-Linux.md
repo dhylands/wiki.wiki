@@ -1,0 +1,1 @@
+[Yocto Training](https://community.nxp.com/docs/DOC-94849) - From NXP/FreeScale (for i.MX)
