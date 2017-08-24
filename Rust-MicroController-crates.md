@@ -16,3 +16,7 @@ And not necessarily microcontroller specific, but often used in a microcontrolle
 | [byteorder](https://crates.io/crates/byteorder) | Library for reading/writing numbers in big-endian and little-endian |
 | [fast_fmt](https://crates.io/crates/fast_fmt) | This crate provides faster, more flexible and more correct alternative to core::fmt |
 | [various](https://github.com/rust-embedded/rfcs/issues/12) | A github issue with a ton of `no_std` crates. |
+
+And some other interesting links:
+
+[Writing an OS in Rust](https://os.phil-opp.com/)
