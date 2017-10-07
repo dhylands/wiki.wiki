@@ -1,0 +1,11 @@
+On this page, you'll find electronics related things.
+
+I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wiki/KiCad-resources), [PCB Resources](https://github.com/dhylands/wiki/wiki/PCB-Resources), and [Pick and Place](https://github.com/dhylands/wiki/wiki/Pick-and-Place).
+
+| Link | Description |
+| ---- | ----------- |
+| [Precision Pantograph Probes](https://hackaday.com/2017/10/04/precision-pantograph-probes-pcbs/) | A probe which uses a pantograph to "de-magnify" your movements. |
+| [Scotch tape trick](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) | Article from Hack-a-day which shows how to use scotch tape to make part numbers visible. |
+| [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) | Article from Hack-a-day which talks about locig probes. |
+| [TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) | A Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/) |
+
