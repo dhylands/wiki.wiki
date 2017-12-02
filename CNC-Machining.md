@@ -1,0 +1,1 @@
+[Resonance Dampers for Steppers](https://www.youtube.com/watch?v=Pv9tcg5_33s)
