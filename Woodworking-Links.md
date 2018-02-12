@@ -7,3 +7,9 @@
 | [Rocker Clamp](https://github.com/dhylands/wiki/tree/master/Rocker-Clamp) | Contains some JPEGs, a STEP file, and DXF for a nice rocker clamp hold-down. I got this from one of a metal working list I'm subscribed to. || [Sanding Blocks](http://maxvantageasia.com/max3dPrints/ItemsForFree.html) | STL files for 3D printed sanding blocks |
 | [Secrets for a Perfect Shop Layout](http://www.kregtool.com/webres/Files/newsletters/kregplus/december15.html) | A good article from Kreg. |
 | [Small Workshop Ideas](https://sawsonskates.com/small-workshop-ideas/) | 9 Clever Ways to Make Your Small Workshop Feel Bigger |
+
+Projects
+
+| Link | Description
+| ---- | ----------- |
+| [Roman Numeral Wall Clock](https://www.zenziwerken.de/en/Clocks/Wallclock-Roman-Numerals) | A very nice project that can be done using CNC |
