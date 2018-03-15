@@ -1,0 +1,1 @@
+* [Stepping up your Python Printf Debugging Game](https://hackaday.com/2018/02/12/stepping-up-your-python-printf-debugging-game/)
