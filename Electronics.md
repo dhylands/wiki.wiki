@@ -9,5 +9,6 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 | [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) | Article from Hack-a-day which talks about locig probes. |
 | [TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) | A Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/) |
 | [Magnetic PCB Vises](https://hackaday.com/2018/02/19/invasion-of-the-tiny-magnetic-pcb-vises/) | An article from Hackaday about how to create tiny magnetic PCB vises. |
+| [Printed It: Do More with Lockable Ball And Socket Helping Hands](https://hackaday.com/2018/02/08/printed-lockable-ball-and-socket-helping-hands-plus/) | Article from Hackaday. |
 
 
