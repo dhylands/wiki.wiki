@@ -3,3 +3,6 @@
 * [Open source image detection neural network software](https://youtu.be/Cgxsv1riJhI) - posted on RSSC-list Aug 18, 2017. |
 * [Here’s Why Hoverboard Motors Might Belong In Robots](https://hackaday.com/2018/02/03/heres-why-hoverboard-motors-might-belong-in-robots/)
 * [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q) - ROS Tutorials on Youtube
+* [Learning ROS Starts Here](http://www.theconstructsim.com/construct-learn-develop-robots-using-ros/robotigniteacademy_learnros-2/) - also The Construct - Try for FREE, subscription fee for full access.
+* [A curated collection of places where you can learn robotics, algorithms, and useful tools for aspiring robotics software engineers.](https://github.com/mithi/robotics-coursework)
+* [Links to various online sources of AI and deep learning concepts](https://github.com/mithi/ai-playground)
