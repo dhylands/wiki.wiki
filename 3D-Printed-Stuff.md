@@ -2,4 +2,4 @@
 
 [A Detailed Guide for 3D Printing Enclosures](https://hackaday.com/2017/08/21/a-detailed-guide-for-3d-printing-enclosures/)
 
-[Filament Storage Desiccant Canisters](https://imgur.com/a/8STKr) - for the PrintDry canisters
+[Filament Storage Desiccant Canisters](https://imgur.com/a/8STKr) - for the PrintDry canisters. STLs can also be found [here](https://github.com/dhylands/3D-Printed-Parts/tree/master/PrintDry-Desiccant-Canister)
