@@ -1,1 +1,2 @@
-[Resonance Dampers for Steppers](https://www.youtube.com/watch?v=Pv9tcg5_33s)
+* [Resonance Dampers for Steppers](https://www.youtube.com/watch?v=Pv9tcg5_33s)
+* [Servo Tuning Deep Dive: Black art, rocket science, or walk in the park?](https://www.pmdcorp.com/resources/get/servo-tuning-deep-dive-black-art-rocket-science-or-walk-in-the-park-article)
