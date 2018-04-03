@@ -1,3 +1,4 @@
 * [Resonance Dampers for Steppers](https://www.youtube.com/watch?v=Pv9tcg5_33s)
 * [Servo Tuning Deep Dive: Black art, rocket science, or walk in the park?](https://www.pmdcorp.com/resources/get/servo-tuning-deep-dive-black-art-rocket-science-or-walk-in-the-park-article)
 * [11 Easy CNC Router Aluminum Cutting Tips ](https://www.cnccookbook.com/10-tips-for-cnc-router-aluminum-cutting-success/)
+* [Super-Blue CNC Part Fixturing](https://hackaday.com/2018/03/29/super-blue-cnc-part-fixturing/) - workholding using blue tape and krazy glue.
