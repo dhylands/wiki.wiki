@@ -1,17 +1,11 @@
 This is my collection of stuff that UI haven't decided where to put yet.
 
-[Nutty](https://www.fossmint.com/nutty-ubuntu-network-usage-monitoring-tool/) - A Network Diagnostic Tool for Ubuntu.
-
-[Article](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) which shows how to use scotch tape to make part numbers visible.
-
-[Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) article on Hackaday.
-
-[TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) is a Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/)
-
-[Scissor Lift Table](https://hackaday.com/2017/08/02/scissor-lift-table-from-the-wood-shop-for-the-wood-shop/) from the wood shop for the wood shop.
-
-[Low cost KVM](http://hackaday.com/2017/08/05/hackaday-prize-entry-low-cost-kvm/) From hackaday
-
-[Battman](http://raphaelchang.com/#projects/bms) Battery Management System
-
-[Unique USB identifier](https://hackaday.io/project/26078-4chord-midi/log/64610-unique-usb-identifier) - Use http://pid.codes/
+* [Nutty](https://www.fossmint.com/nutty-ubuntu-network-usage-monitoring-tool/) - A Network Diagnostic Tool for Ubuntu.
+* [Article](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) which shows how to use scotch tape to make part numbers visible.
+* [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) article on Hackaday.
+* [TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) is a Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/)
+* [Scissor Lift Table](https://hackaday.com/2017/08/02/scissor-lift-table-from-the-wood-shop-for-the-wood-shop/) from the wood shop for the wood shop.
+* [Low cost KVM](http://hackaday.com/2017/08/05/hackaday-prize-entry-low-cost-kvm/) From hackaday
+* [Battman](http://raphaelchang.com/#projects/bms) Battery Management System
+* [Unique USB identifier](https://hackaday.io/project/26078-4chord-midi/log/64610-unique-usb-identifier) - Use http://pid.codes/
+* [How to create a Bash completion script](https://opensource.com/article/18/3/creating-bash-completion-script)
