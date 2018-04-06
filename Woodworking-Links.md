@@ -9,6 +9,7 @@
 | [Secrets for a Perfect Shop Layout](http://www.kregtool.com/webres/Files/newsletters/kregplus/december15.html) | A good article from Kreg. |
 | [Small Workshop Ideas](https://sawsonskates.com/small-workshop-ideas/) | 9 Clever Ways to Make Your Small Workshop Feel Bigger |
 | [Dust Collection System Layout Strategies](http://www.artofwoodshopdesign.com/dust-collection-system-layout/) | A really goof article on dust collectors. |
+| [Caster Idea](http://lumberjocks.com/GarryP/blog/38229) | This article has what looks to be a good idea for adding casters to a bench. In case that link doesn't work, I copied the picture [here](https://github.com/dhylands/wiki/raw/master/Caster-Idea/Castor.jpg)|
 
 Projects
 
