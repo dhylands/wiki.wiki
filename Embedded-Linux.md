@@ -1,1 +1,2 @@
-[Yocto Training](https://community.nxp.com/docs/DOC-94849) - From NXP/FreeScale (for i.MX)
+* [Yocto Training](https://community.nxp.com/docs/DOC-94849) - From NXP/FreeScale (for i.MX)
+* [10 Reasons to Install an Arch Linux-Based OS on Your PC](https://www.makeuseof.com/tag/reasons-install-arch-linux/)
