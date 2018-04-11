@@ -9,3 +9,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Battman](http://raphaelchang.com/#projects/bms) Battery Management System
 * [Unique USB identifier](https://hackaday.io/project/26078-4chord-midi/log/64610-unique-usb-identifier) - Use http://pid.codes/
 * [How to create a Bash completion script](https://opensource.com/article/18/3/creating-bash-completion-script)
+* [Learn Programming in 10 Years](http://norvig.com/21-days.html)
