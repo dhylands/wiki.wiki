@@ -3,3 +3,4 @@
 * [Filament Storage Desiccant Canisters](https://imgur.com/a/8STKr) - for the PrintDry canisters. STLs can also be found [here](https://github.com/dhylands/3D-Printed-Parts/tree/master/PrintDry-Desiccant-Canister)
 * [3D Printer Filament Dry Box](https://www.youtube.com/watch?v=UEB5ErSaYZs)
 * [Avoiding voids](http://hydraraptor.blogspot.ca/2018/04/avoiding-voids.html)
+* [Custom 3D printed fan covers](https://hackaday.com/2018/04/13/customize-all-the-fan-covers-you-never-knew-you-needed/) - coded using OpenSCAD.
