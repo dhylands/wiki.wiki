@@ -35,5 +35,6 @@ A bunch of the following was copy/pasted from [this post](https://users.rust-lan
 * Application space: general purpose
 * Supported hardware: [Teensy 3.2](https://www.pjrc.com/store/teensy32.html)
 
-[coretex-m-quickstart](http://blog.japaric.io/quickstart/) - Template for building bare metal applications; not tied to any framework. This replaces [Copper](https://japaric.github.io/copper/)
+* [coretex-m-quickstart](http://blog.japaric.io/quickstart/) - Template for building bare metal applications; not tied to any framework. This replaces [Copper](https://japaric.github.io/copper/)
+* [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/readme.html) - recommended for people learning rust from a C/C++ background
 
