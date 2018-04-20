@@ -2,3 +2,4 @@ Resources related to building a Pick and Place machine.
 
 * [Article on HackaDay](https://hackaday.com/2017/06/13/brdmaker-a-diy-pick-and-place-machine/) about [brdMaker](https://hackaday.io/project/22033-brdmaker), a DIY pick and place machine.
 * Article from Hackaday titled [Custom Parts Feeder Aims to Keep Pace with Pick and Place](https://hackaday.com/2018/02/09/custom-parts-feeder-aims-to-keep-pace-with-pick-and-place/)
+* [Dispensing Solder Paste Automatically](https://hackaday.com/2018/04/18/dispensing-solder-paste-automatically/)
