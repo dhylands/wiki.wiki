@@ -1,1 +1,1 @@
-* [Introducing GitHub Learning Lab: A new way to level up on GitHu](https://blog.github.com/2018-04-19-introducing-github-learning-lab/)
+* [Introducing GitHub Learning Lab: A new way to level up on GitHub](https://blog.github.com/2018-04-19-introducing-github-learning-lab/)
