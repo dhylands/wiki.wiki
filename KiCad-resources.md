@@ -10,3 +10,4 @@ This is my collection of useful links related to KiCAD.
 | [JavE](http://www.jave.de/docs/kicad/image2module.html) | Tool for converting images into KiCad modules. |
 | [KiCAD Best Practices: Library Management](https://hackaday.com/2017/05/18/kicad-best-practises-library-management/) | Hackaday article |
 | [Panelizing Boards the Easy Way](https://hackaday.com/2017/06/21/panelizing-boards-the-easy-way/) | Hackaday article that uses [GerberTools](https://github.com/ThisIsNotRocketScience/GerberTools) |
+| [DigiKey KiCad library](https://github.com/digikey/digikey-kicad-library) | A library of parts (hosted on github) for KiCad |
