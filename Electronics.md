@@ -11,4 +11,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 | [Magnetic PCB Vises](https://hackaday.com/2018/02/19/invasion-of-the-tiny-magnetic-pcb-vises/) | An article from Hackaday about how to create tiny magnetic PCB vises. |
 | [Printed It: Do More with Lockable Ball And Socket Helping Hands](https://hackaday.com/2018/02/08/printed-lockable-ball-and-socket-helping-hands-plus/) | Article from Hackaday. |
 | [Implementing FizzBuzz on an FPGA](http://www.righto.com/2018/03/implementing-fizzbuzz-on-fpga.html) | A good introduction to FPGAs, using the Mojo FPGA board. |
-
+| [Reflow Soldering Hotplate](http://www.instructables.com/id/Reflow-Soldering-Hotplate/) | Article on using a wok hotplate for relowing SMD boards |
