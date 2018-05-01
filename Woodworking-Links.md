@@ -10,6 +10,7 @@
 | [Small Workshop Ideas](https://sawsonskates.com/small-workshop-ideas/) | 9 Clever Ways to Make Your Small Workshop Feel Bigger |
 | [Dust Collection System Layout Strategies](http://www.artofwoodshopdesign.com/dust-collection-system-layout/) | A really goof article on dust collectors. |
 | [Caster Idea](http://lumberjocks.com/GarryP/blog/38229) | This forum thread has what looks to be a good idea for adding casters to a bench. In case that link doesn't work, I copied the picture [here](https://github.com/dhylands/wiki/raw/master/Caster-Idea/Castor.jpg)|
+| [This dust collector will blow you away](https://hackaday.com/2018/04/30/this-dust-collector-will-blow-you-away/) | Article from Hackaday about building a dust collector. |
 
 Projects
 
