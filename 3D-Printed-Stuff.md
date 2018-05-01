@@ -4,3 +4,4 @@
 * [3D Printer Filament Dry Box](https://www.youtube.com/watch?v=UEB5ErSaYZs)
 * [Avoiding voids](http://hydraraptor.blogspot.ca/2018/04/avoiding-voids.html)
 * [Custom 3D printed fan covers](https://hackaday.com/2018/04/13/customize-all-the-fan-covers-you-never-knew-you-needed/) - coded using OpenSCAD.
+* [Universal Quick Release Bar Clamps](https://hackaday.com/2018/04/30/universal-quick-release-bar-clamps/)
