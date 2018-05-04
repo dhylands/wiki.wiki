@@ -9,3 +9,4 @@
 * [ZeroBot - Raspberry Pi Zero FPV Robot](https://hackaday.io/project/25092-zerobot-raspberry-pi-zero-fpv-robot)
 * [PID Control with Arduino](https://hackaday.com/2018/04/14/pid-control-with-arduino/)
 * [Make an animated model (actor) in gazebo](http://gazebosim.org/tutorials?tut=actor&cat=build_robo)
+* [Robot Radar Module](https://hackaday.com/2018/05/03/robot-radar-module/)
