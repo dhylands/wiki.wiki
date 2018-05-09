@@ -9,6 +9,7 @@
 | [Secrets for a Perfect Shop Layout](http://www.kregtool.com/webres/Files/newsletters/kregplus/december15.html) | A good article from Kreg. |
 | [Small Workshop Ideas](https://sawsonskates.com/small-workshop-ideas/) | 9 Clever Ways to Make Your Small Workshop Feel Bigger |
 | [Dust Collection System Layout Strategies](http://www.artofwoodshopdesign.com/dust-collection-system-layout/) | A really goof article on dust collectors. |
+| [Simple Approach for Dust Collection Ducting](https://www.wwgoa.com/article/simple-approach-for-dust-collection-ducting/#utm_source=pinterest&utm_medium=organic&utm_campaign=A5441&vsoid=A5441) | Another good article on setting up a dust collection system. |
 | [Caster Idea](http://lumberjocks.com/GarryP/blog/38229) | This forum thread has what looks to be a good idea for adding casters to a bench. In case that link doesn't work, I copied the picture [here](https://github.com/dhylands/wiki/raw/master/Caster-Idea/Castor.jpg)|
 | [This dust collector will blow you away](https://hackaday.com/2018/04/30/this-dust-collector-will-blow-you-away/) | Article from Hackaday about building a dust collector. |
 
