@@ -5,3 +5,4 @@
 * [Avoiding voids](http://hydraraptor.blogspot.ca/2018/04/avoiding-voids.html)
 * [Custom 3D printed fan covers](https://hackaday.com/2018/04/13/customize-all-the-fan-covers-you-never-knew-you-needed/) - coded using OpenSCAD.
 * [Universal Quick Release Bar Clamps](https://hackaday.com/2018/04/30/universal-quick-release-bar-clamps/)
+* [Printed It: Toolbag Essentials](https://hackaday.com/2018/05/07/printed-it-toolbag-essentials/) - A bunch of interesting 3D printed items that are useful tools.
