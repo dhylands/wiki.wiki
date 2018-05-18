@@ -10,3 +10,6 @@
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
+
+Supplies
+* [3DLAC](https://reprapworld.de/products/supplies_tools/supplies/3dlac_kapton_substitute_abs_pla_and_petg/)
