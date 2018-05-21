@@ -13,3 +13,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 | [Implementing FizzBuzz on an FPGA](http://www.righto.com/2018/03/implementing-fizzbuzz-on-fpga.html) | A good introduction to FPGAs, using the Mojo FPGA board. |
 | [Reflow Soldering Hotplate](http://www.instructables.com/id/Reflow-Soldering-Hotplate/) | Article on using a wok hotplate for relowing SMD boards |
 | [QElectrotech](https://hackaday.com/2018/05/09/qelectrotech-an-open-source-wiring-diagram-tool/) | An Open Source Wiring Diagram program |
+| [EZ-Hooks](http://www.e-z-hook.com/pdf/ColorPages.pdf) | Catalog of EZ-Hooks |
