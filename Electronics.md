@@ -2,16 +2,15 @@ On this page, you'll find electronics related things.
 
 I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wiki/KiCad-resources), [PCB Resources](https://github.com/dhylands/wiki/wiki/PCB-Resources), and [Pick and Place](https://github.com/dhylands/wiki/wiki/Pick-and-Place).
 
-| Link | Description |
-| ---- | ----------- |
-| [Precision Pantograph Probes](https://hackaday.com/2017/10/04/precision-pantograph-probes-pcbs/) | A probe which uses a pantograph to "de-magnify" your movements. |
-| [Scotch tape trick](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) | Article from Hack-a-day which shows how to use scotch tape to make part numbers visible. |
-| [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) | Article from Hack-a-day which talks about locig probes. |
-| [TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) | A Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/) |
-| [Magnetic PCB Vises](https://hackaday.com/2018/02/19/invasion-of-the-tiny-magnetic-pcb-vises/) | An article from Hackaday about how to create tiny magnetic PCB vises. |
-| [Printed It: Do More with Lockable Ball And Socket Helping Hands](https://hackaday.com/2018/02/08/printed-lockable-ball-and-socket-helping-hands-plus/) | Article from Hackaday. |
-| [Implementing FizzBuzz on an FPGA](http://www.righto.com/2018/03/implementing-fizzbuzz-on-fpga.html) | A good introduction to FPGAs, using the Mojo FPGA board. |
-| [Reflow Soldering Hotplate](http://www.instructables.com/id/Reflow-Soldering-Hotplate/) | Article on using a wok hotplate for relowing SMD boards |
-| [QElectrotech](https://hackaday.com/2018/05/09/qelectrotech-an-open-source-wiring-diagram-tool/) | An Open Source Wiring Diagram program |
-| [EZ-Hooks](http://www.e-z-hook.com/pdf/ColorPages.pdf) | Catalog of EZ-Hooks |
-| [Lacrosse 433mhz TX7U Weather Sensor Data](https://www.hackster.io/JoeTio/capture-of-wireless-lacrosse-433mhz-tx7u-weather-sensor-data-17e6db) | Capture of Wireless Lacrosse 433mhz TX7U Weather Sensor Data |
+* [Precision Pantograph Probes](https://hackaday.com/2017/10/04/precision-pantograph-probes-pcbs/) | A probe which uses a pantograph to "de-magnify" your movements.
+* [Scotch tape trick](http://www.edn.com/electronics-blogs/benchtalk/4458617/Simple-trick-lets-you-see-your-parts) Article from Hack-a-day which shows how to use scotch tape to make part numbers visible.
+* [Everything you need to know about Logic Probes](https://hackaday.com/2017/07/29/everything-you-need-to-know-about-logic-probes/) - Article from Hack-a-day which talks about locig probes.
+* [TinyFPGA](https://hackaday.com/2017/07/31/tinyfpga-is-a-tiny-fpga-board/) - A Tiny FPGA board. Looks to be available on [Tindie](https://www.tindie.com/products/tinyfpga/tinyfpga-a1/)
+* [Magnetic PCB Vises](https://hackaday.com/2018/02/19/invasion-of-the-tiny-magnetic-pcb-vises/) - An article from Hackaday about how to create tiny magnetic PCB vises.
+* [Printed It: Do More with Lockable Ball And Socket Helping Hands](https://hackaday.com/2018/02/08/printed-lockable-ball-and-socket-helping-hands-plus/) - Article from Hackaday.
+* [Implementing FizzBuzz on an FPGA](http://www.righto.com/2018/03/implementing-fizzbuzz-on-fpga.html) - A good introduction to FPGAs, using the Mojo FPGA board.
+* [Reflow Soldering Hotplate](http://www.instructables.com/id/Reflow-Soldering-Hotplate/) - Article on using a wok hotplate for relowing SMD boards
+* [QElectrotech](https://hackaday.com/2018/05/09/qelectrotech-an-open-source-wiring-diagram-tool/) - An Open Source Wiring Diagram program
+* [EZ-Hooks](http://www.e-z-hook.com/pdf/ColorPages.pdf) - Catalog of EZ-Hooks
+* [Capture of Wireless Lacrosse 433mhz TX7U Weather Sensor Data](https://www.hackster.io/JoeTio/capture-of-wireless-lacrosse-433mhz-tx7u-weather-sensor-data-17e6db)
+* [A Li-Ion Booster Pack, Done Right](https://hackaday.com/2018/05/27/a-li-ion-booster-pack-done-right/)
