@@ -14,3 +14,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [EZ-Hooks](http://www.e-z-hook.com/pdf/ColorPages.pdf) - Catalog of EZ-Hooks
 * [Capture of Wireless Lacrosse 433mhz TX7U Weather Sensor Data](https://www.hackster.io/JoeTio/capture-of-wireless-lacrosse-433mhz-tx7u-weather-sensor-data-17e6db)
 * [A Li-Ion Booster Pack, Done Right](https://hackaday.com/2018/05/27/a-li-ion-booster-pack-done-right/)
+* [Automatic I2C Address Allocation For Daisy-Chained Sensors](https://hackaday.com/2018/05/23/automatic-i2c-address-allocation-for-daisy-chained-sensors/)
