@@ -1,0 +1,1 @@
+* [USB Hub Bug Hunting & Lessons Learned](https://www.pjrc.com/usb-hub-bug-hunting-lessons-learned/) - a good article about finding a bug in the Teensy USB driver.
