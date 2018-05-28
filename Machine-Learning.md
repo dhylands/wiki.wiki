@@ -1,0 +1,1 @@
+* [Machine Learning Crash Course From Google](https://hackaday.com/2018/05/22/machine-learning-crash-course-from-google/)
