@@ -14,3 +14,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 | [Reflow Soldering Hotplate](http://www.instructables.com/id/Reflow-Soldering-Hotplate/) | Article on using a wok hotplate for relowing SMD boards |
 | [QElectrotech](https://hackaday.com/2018/05/09/qelectrotech-an-open-source-wiring-diagram-tool/) | An Open Source Wiring Diagram program |
 | [EZ-Hooks](http://www.e-z-hook.com/pdf/ColorPages.pdf) | Catalog of EZ-Hooks |
+| [Lacrosse 433mhz TX7U Weather Sensor Data](https://www.hackster.io/JoeTio/capture-of-wireless-lacrosse-433mhz-tx7u-weather-sensor-data-17e6db) | Capture of Wireless Lacrosse 433mhz TX7U Weather Sensor Data |
