@@ -11,3 +11,4 @@
 * [Make an animated model (actor) in gazebo](http://gazebosim.org/tutorials?tut=actor&cat=build_robo)
 * [Robot Radar Module](https://hackaday.com/2018/05/03/robot-radar-module/)
 * [DIY Submersible Aims for Low Cost, Ease of Operation](https://hackaday.com/2018/05/26/diy-submersible-aims-for-low-cost-ease-of-operation/)
+* [Modular Robotics Made Easier With ROS](https://hackaday.com/2018/05/31/modular-robotics-made-easier-with-ros/)
