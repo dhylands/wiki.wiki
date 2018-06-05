@@ -2,3 +2,4 @@
 * [config.txt](https://raw.githubusercontent.com/Evilpaul/RPi-config/master/config.txt) - Details of each setting from config.txt
 * [Adding a shutdown button](https://www.bc-robotics.com/2018/03/30/pi-friday-tim/) - scroll down to "Cool trcik for your Pi"
 * [Raspberry pi powerdown and powerup button](https://www.stderr.nl/Blog/Hardware/RaspberryPi/PowerButton.html) - Another article with more background
+* [Deploying a Turnkey Raspberry Pi System](https://hackaday.com/2018/06/04/deploying-a-turnkey-raspberry-pi-system/)
