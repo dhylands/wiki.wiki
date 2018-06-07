@@ -14,3 +14,4 @@
 * [Modular Robotics Made Easier With ROS](https://hackaday.com/2018/05/31/modular-robotics-made-easier-with-ros/)
 * [Where am I? Sensors and Methods for Mobile Robot Positioning](http://www-personal.umich.edu/~johannb/Papers/pos96rep.pdf)
 * [Inverse Kinematics and Geometric Constraints for Articulated Figure Manipulation](http://run.usc.edu/cs520-s15/ik/welman.pdf)
+* [Neato + ROS = Robot Navigation](https://www.servomagazine.com/magazine/article/neato-ros-robot-navigation)
