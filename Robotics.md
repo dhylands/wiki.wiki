@@ -12,3 +12,4 @@
 * [Robot Radar Module](https://hackaday.com/2018/05/03/robot-radar-module/)
 * [DIY Submersible Aims for Low Cost, Ease of Operation](https://hackaday.com/2018/05/26/diy-submersible-aims-for-low-cost-ease-of-operation/)
 * [Modular Robotics Made Easier With ROS](https://hackaday.com/2018/05/31/modular-robotics-made-easier-with-ros/)
+* [Where am I? Sensors and Methods for Mobile Robot Positioning](http://www-personal.umich.edu/~johannb/Papers/pos96rep.pdf)
