@@ -5,6 +5,8 @@ I've been dabbling in rust, especially for embedded stuff, so I thought I'd star
 | [rust error handling](http://blog.burntsushi.net/rust-error-handling/) | a good article on dealing with errors in rust (aka how to use Result). |
 | [Rust FFI Guide](https://michael-f-bryan.github.io/rust-ffi-guide/) | The Rust FFI Guide - using unsafe for fun and profit |
 | [STM32F3 Tutorial](https://japaric.github.io/discovery/) | A good tutorial on getting started with Rust using the STM32F3 Discovery board. |
+| [bobbin-sdk](https://github.com/bobbin-rs/bobbin-sdk) | An interesting collection of repositories for supporting a variety of board types using rust. |
+| [bobbin](http://www.bobbin.io/) | Pragmatic Embedded Rust |
 
 
 A bunch of the following was copy/pasted from [this post](https://users.rust-lang.org/t/rust-for-embedded-development-where-we-are-and-whats-missing/10861)
