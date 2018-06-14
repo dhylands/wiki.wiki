@@ -1,6 +1,6 @@
 * [Lawn Care as a Service](https://hackaday.com/2017/07/06/lcaas-lawn-care-as-a-service/)
 * [Image Detection Neural Net](https://pjreddie.com/darknet/) 
-* [Open source image detection neural network software](https://youtu.be/Cgxsv1riJhI) - posted on RSSC-list Aug 18, 2017. |
+* [Open source image detection neural network software](https://youtu.be/Cgxsv1riJhI) - posted on RSSC-list Aug 18, 2017.
 * [Here’s Why Hoverboard Motors Might Belong In Robots](https://hackaday.com/2018/02/03/heres-why-hoverboard-motors-might-belong-in-robots/)
 * [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q) - ROS Tutorials on Youtube
 * [Learning ROS Starts Here](http://www.theconstructsim.com/construct-learn-develop-robots-using-ros/robotigniteacademy_learnros-2/) - also The Construct - Try for FREE, subscription fee for full access.
@@ -15,3 +15,4 @@
 * [Where am I? Sensors and Methods for Mobile Robot Positioning](http://www-personal.umich.edu/~johannb/Papers/pos96rep.pdf)
 * [Inverse Kinematics and Geometric Constraints for Articulated Figure Manipulation](http://run.usc.edu/cs520-s15/ik/welman.pdf)
 * [Neato + ROS = Robot Navigation](https://www.servomagazine.com/magazine/article/neato-ros-robot-navigation)
+* [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
