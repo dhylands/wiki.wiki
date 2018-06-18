@@ -16,3 +16,4 @@
 * [Inverse Kinematics and Geometric Constraints for Articulated Figure Manipulation](http://run.usc.edu/cs520-s15/ik/welman.pdf)
 * [Neato + ROS = Robot Navigation](https://www.servomagazine.com/magazine/article/neato-ros-robot-navigation)
 * [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
+* [using IMUs for odometry](https://hackaday.com/2018/06/17/using-imus-for-odometry/)
