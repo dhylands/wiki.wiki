@@ -9,5 +9,6 @@ This is my collection of useful links related to KiCAD.
 | [A Tool for KiCAD board renderings](https://hackaday.com/2017/04/17/a-tool-for-kicad-board-renderings/) | Hackaday article which looks interesting. [Original blog post](http://blog.honzamrazek.cz/2017/04/do-you-like-nice-pinout-diagrams/) and [link to github project](https://github.com/yaqwsx/PcbDraw). |
 | [JavE](http://www.jave.de/docs/kicad/image2module.html) | Tool for converting images into KiCad modules. |
 | [KiCAD Best Practices: Library Management](https://hackaday.com/2017/05/18/kicad-best-practises-library-management/) | Hackaday article |
+| [Searching for parts](https://hackaday.com/2018/06/17/searchable-kicad-component-database-makes-finding-parts-a-breeze/) | Searchable KiCad Component Database Makes Finding Parts A Breeze |
 | [Panelizing Boards the Easy Way](https://hackaday.com/2017/06/21/panelizing-boards-the-easy-way/) | Hackaday article that uses [GerberTools](https://github.com/ThisIsNotRocketScience/GerberTools) |
 | [DigiKey KiCad library](https://github.com/digikey/digikey-kicad-library) | A library of parts (hosted on github) for KiCad |
