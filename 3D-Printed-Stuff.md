@@ -13,3 +13,6 @@ Raise 3D
 
 Supplies
 * [3DLAC](https://reprapworld.de/products/supplies_tools/supplies/3dlac_kapton_substitute_abs_pla_and_petg/)
+
+Other
+* [Arduino Watchdog Sniffs Out Hot 3D Printers](https://hackaday.com/2018/06/18/arduino-watchdog-sniffs-out-hot-3d-printers/)
