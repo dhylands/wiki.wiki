@@ -18,3 +18,4 @@
 * [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
 * [using IMUs for odometry](https://hackaday.com/2018/06/17/using-imus-for-odometry/)
 * [Adding Smarts To Dumb Brushed Motors](https://hackaday.com/2018/06/25/adding-smarts-to-dumb-brushed-motors/)
+* [A LIDAR Scanner Build in Glorious Detail](https://hackaday.com/2018/06/29/a-lidar-scanner-build-in-glorious-detail/)
