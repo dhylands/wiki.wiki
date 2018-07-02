@@ -5,3 +5,4 @@
 
 Misc
 * [Scotty Allen’s PCB Fab Tour is Like Willy Wonka’s for Hardware Geeks](https://hackaday.com/2018/06/12/scotty-allens-pcb-fab-tour-is-like-willy-wonkas-for-hardware-geeks/)
+* [PCB Holder Quick-fix Turns Out To Be Big Improvement](https://hackaday.com/2018/07/01/pcb-holder-quick-fix-turns-out-to-be-big-improvement/)
