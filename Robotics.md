@@ -19,3 +19,4 @@
 * [using IMUs for odometry](https://hackaday.com/2018/06/17/using-imus-for-odometry/)
 * [Adding Smarts To Dumb Brushed Motors](https://hackaday.com/2018/06/25/adding-smarts-to-dumb-brushed-motors/)
 * [A LIDAR Scanner Build in Glorious Detail](https://hackaday.com/2018/06/29/a-lidar-scanner-build-in-glorious-detail/)
+* [An Optical Mouse Sensor For Robotic Vision](https://hackaday.com/2018/07/06/an-optical-mouse-sensor-for-robotic-vision/)
