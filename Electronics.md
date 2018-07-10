@@ -16,3 +16,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A Li-Ion Booster Pack, Done Right](https://hackaday.com/2018/05/27/a-li-ion-booster-pack-done-right/)
 * [Automatic I2C Address Allocation For Daisy-Chained Sensors](https://hackaday.com/2018/05/23/automatic-i2c-address-allocation-for-daisy-chained-sensors/)
 * [Wireless Ring Light For SMD Microscope](https://hackaday.com/2018/06/30/wireless-ring-light-for-smd-microscope/)
+* [Build Your Own Portable Arduino Soldering Iron](https://hackaday.com/2018/07/09/build-your-own-portable-arduino-soldering-iron/)
