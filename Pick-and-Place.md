@@ -4,3 +4,4 @@ Resources related to building a Pick and Place machine.
 * Article from Hackaday titled [Custom Parts Feeder Aims to Keep Pace with Pick and Place](https://hackaday.com/2018/02/09/custom-parts-feeder-aims-to-keep-pace-with-pick-and-place/)
 * [Dispensing Solder Paste Automatically](https://hackaday.com/2018/04/18/dispensing-solder-paste-automatically/)
 * [DIY SMT Pick and Place Machine With OpenPnP](https://dzone.com/articles/diy-smt-pick-and-place-machine-with-openpnp)
+* [A 3D-Printed Bowl Feeder for Tiny SMD Parts](https://hackaday.com/2018/07/22/a-3d-printed-bowl-feeder-for-tiny-smd-parts/)
