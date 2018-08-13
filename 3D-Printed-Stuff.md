@@ -18,3 +18,4 @@ Other
 * [Arduino Watchdog Sniffs Out Hot 3D Printers](https://hackaday.com/2018/06/18/arduino-watchdog-sniffs-out-hot-3d-printers/)
 * [3D Printer Guardian Watches for Worst-case Failures](https://hackaday.com/2018/07/16/3d-printer-guardian-watches-for-worst-case-failures/)
 * [(Forced to) print all new hotend cooling assembly (fans) after catastrophe](http://printin.xyz/forced-to-print-all-new-hotend-cooling-assembly-fans-after-catastrophe/)
+* [3D Printers Get a Fuel Gauge: Adding a Filament Scale to OctoPrint](https://hackaday.com/2018/08/10/3d-printers-get-a-fuel-gauge-adding-a-filament-scale-to-octoprint/)
