@@ -3,3 +3,4 @@
 * [Parallel Programming for FPGAs](https://hackaday.com/2018/05/19/parallel-programming-for-fpgas/)
 * [Pipelining Digital Logic in FPGAs](https://hackaday.com/2018/06/05/pipelining-digital-logic-in-fpgas/)
 * [Getting Good at FPGAs: Real World Pipelinin](https://hackaday.com/2018/06/12/real-world-pipelining-for-fpgas/)
+* [Learn FPGA Fast with Hackaday’s FPGA Boot Camp](https://hackaday.com/2018/08/06/learn-fpga-fast-with-hackadays-fpga-boot-camp/)
