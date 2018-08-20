@@ -42,3 +42,5 @@ Misc
 * [A Gentle Introduction to Rust](https://stevedonovan.github.io/rust-gentle-intro/readme.html) - recommended for people learning rust from a C/C++ background
 
 Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good intro material to rust.
+
+* [Rust Entity Component System](https://slide-rs.github.io/specs/)
