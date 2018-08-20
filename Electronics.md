@@ -18,3 +18,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Wireless Ring Light For SMD Microscope](https://hackaday.com/2018/06/30/wireless-ring-light-for-smd-microscope/)
 * [Build Your Own Portable Arduino Soldering Iron](https://hackaday.com/2018/07/09/build-your-own-portable-arduino-soldering-iron/)
 * [Charging USB-C Devices Off Of LiPo Battery Packs](https://hackaday.com/2018/07/14/charging-usb-c-devices-off-of-lipo-battery-packs/)
+* [EEVblog #1114 – NEW TS80 USB Soldering Iron Review](https://www.eevblog.com/2018/08/11/eevblog-1114-new-ts80-usb-soldering-iron-review/)
