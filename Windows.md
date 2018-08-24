@@ -1,2 +1,2 @@
 # Windows Subsystem for Linux (aka WSL)
-* [Configuring a pretty and usable terminal emulator for WSL](https://blog.ropnop.com/configuring-a-pretty-and-usable-terminal-emulator-for-wsl/)
+* [Configuring a pretty and usable terminal emulator for WSL](https://blog.ropnop.com/configuring-a-pretty-and-usable-terminal-emulator-for-wsl/) - I only used the part about installing VcXsrv
