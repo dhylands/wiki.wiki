@@ -12,6 +12,7 @@
 | [Simple Approach for Dust Collection Ducting](https://www.wwgoa.com/article/simple-approach-for-dust-collection-ducting/#utm_source=pinterest&utm_medium=organic&utm_campaign=A5441&vsoid=A5441) | Another good article on setting up a dust collection system. |
 | [Caster Idea](http://lumberjocks.com/GarryP/blog/38229) | This forum thread has what looks to be a good idea for adding casters to a bench. In case that link doesn't work, I copied the picture [here](https://github.com/dhylands/wiki/raw/master/Caster-Idea/Castor.jpg)|
 | [This dust collector will blow you away](https://hackaday.com/2018/04/30/this-dust-collector-will-blow-you-away/) | Article from Hackaday about building a dust collector. |
+| [2018: A Dust Collector Odyssey [CNC Router]](https://www.youtube.com/watch?v=WIhFcK5mLU0) | Youtube video which shows an interesting magnetically coupled dust collector. |
 
 Projects
 
