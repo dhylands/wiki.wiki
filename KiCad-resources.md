@@ -12,3 +12,4 @@ This is my collection of useful links related to KiCAD.
 | [Searching for parts](https://hackaday.com/2018/06/17/searchable-kicad-component-database-makes-finding-parts-a-breeze/) | Searchable KiCad Component Database Makes Finding Parts A Breeze |
 | [Panelizing Boards the Easy Way](https://hackaday.com/2017/06/21/panelizing-boards-the-easy-way/) | Hackaday article that uses [GerberTools](https://github.com/ThisIsNotRocketScience/GerberTools) |
 | [DigiKey KiCad library](https://github.com/digikey/digikey-kicad-library) | A library of parts (hosted on github) for KiCad |
+| [Interactive KiCAD BOMs](https://hackaday.com/2018/09/04/interactive-kicad-boms-make-hand-assembly-a-breeze/) | Interactive KiCAD BOMs Make Hand Assembly a Breeze. This looks very cool for doing hand assembly of boards. |
