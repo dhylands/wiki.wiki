@@ -5,3 +5,4 @@
 * [Getting Good at FPGAs: Real World Pipelinin](https://hackaday.com/2018/06/12/real-world-pipelining-for-fpgas/)
 * [Learn FPGA Fast with Hackaday’s FPGA Boot Camp](https://hackaday.com/2018/08/06/learn-fpga-fast-with-hackadays-fpga-boot-camp/)
 * [How to Add UART to Your FPGA Projects](https://hackaday.com/2018/09/06/fpga-pov-toy-gets-customized/)
+* [CORDIC Brings Math To FPGA Designs](https://hackaday.com/2018/09/07/cordic-brings-math-to-fpga-designs/)
