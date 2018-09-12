@@ -2,3 +2,4 @@
 * [USB Reverse Engineering: A Universal Guide](https://hackaday.com/2018/05/25/usb-reverse-engineering-a-universal-guide/)
 * [ARM Programming with Bare C](https://hackaday.com/2018/08/21/arm-programming-with-bare-c/)
 * [Edit PDFs with Xournal](https://www.linuxjournal.com/content/edit-pdfs-xournal) - Windows/Linux tool that lets you edit PDFs, amongst other things.
+* [Joplin: Encrypted Open Source Note Taking And To-Do Application](https://www.linuxuprising.com/2018/08/joplin-encrypted-open-source-note.html) - A free/open source note taking and todo application for Linux, Windows, Mac, Android, and iOS.
