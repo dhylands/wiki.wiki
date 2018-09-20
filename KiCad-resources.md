@@ -14,3 +14,5 @@ This is my collection of useful links related to KiCAD.
 | [DigiKey KiCad library](https://github.com/digikey/digikey-kicad-library) | A library of parts (hosted on github) for KiCad |
 | [Interactive KiCAD BOMs](https://hackaday.com/2018/09/04/interactive-kicad-boms-make-hand-assembly-a-breeze/) | Interactive KiCAD BOMs Make Hand Assembly a Breeze. This looks very cool for doing hand assembly of boards. |
 | [Automagic Tool makes KiCAD Schematic Symbols from PDFs](https://hackaday.com/2018/09/11/automagic-tool-makes-kicad-schematic-symbols-from-pdfs/) | uConfig - a tool for scraping datasheet PDFs and emits parts in a KiCAD library. |
+
+* [Advanced Techniques For Using Git With KiCAD](https://hackaday.com/2018/09/19/advanced-techniques-for-using-git-with-kicad/)
