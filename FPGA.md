@@ -7,3 +7,4 @@
 * [How to Add UART to Your FPGA Projects](https://hackaday.com/2018/09/06/fpga-pov-toy-gets-customized/)
 * [CORDIC Brings Math To FPGA Designs](https://hackaday.com/2018/09/07/cordic-brings-math-to-fpga-designs/)
 * [Twitter post about proper way to code Verilog flipflop](https://twitter.com/oe1cxw/status/1040917788762812416?s=12)
+* [Learn Verilog In Your Browser](https://hackaday.com/2018/09/26/learn-verilog-in-your-browser/)
