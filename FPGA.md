@@ -8,3 +8,4 @@
 * [CORDIC Brings Math To FPGA Designs](https://hackaday.com/2018/09/07/cordic-brings-math-to-fpga-designs/)
 * [Twitter post about proper way to code Verilog flipflop](https://twitter.com/oe1cxw/status/1040917788762812416?s=12)
 * [Learn Verilog In Your Browser](https://hackaday.com/2018/09/26/learn-verilog-in-your-browser/)
+* [Three Part Deep Dive Explains Lattice iCE40 FPGA Details](https://hackaday.com/2018/09/27/three-part-deep-dive-explains-lattice-ice40-fpga-details/)
