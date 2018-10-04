@@ -9,3 +9,4 @@
 * [Twitter post about proper way to code Verilog flipflop](https://twitter.com/oe1cxw/status/1040917788762812416?s=12)
 * [Learn Verilog In Your Browser](https://hackaday.com/2018/09/26/learn-verilog-in-your-browser/)
 * [Three Part Deep Dive Explains Lattice iCE40 FPGA Details](https://hackaday.com/2018/09/27/three-part-deep-dive-explains-lattice-ice40-fpga-details/)
+* [Icestorm Tools Roundup: Open Source FPGA Dev Guide](https://hackaday.com/2018/10/03/icestorm-tools-roundup/)
