@@ -21,3 +21,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [EEVblog #1114 – NEW TS80 USB Soldering Iron Review](https://www.eevblog.com/2018/08/11/eevblog-1114-new-ts80-usb-soldering-iron-review/)
 * [The Wonderful World of USB Type-C](https://hackaday.com/2018/08/17/the-wonderful-world-of-usb-type-c/)
 * [Barcode Scanner for Onion Omega](https://onion.io/2bt-iot-barcode-scanner)
+* [The Fifty Cent USB Chip](https://hackaday.com/2018/10/03/new-part-day-the-fifty-cent-usb-chip/)
