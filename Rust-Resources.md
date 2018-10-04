@@ -44,3 +44,5 @@ Misc
 Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good intro material to rust.
 
 * [Rust Entity Component System](https://slide-rs.github.io/specs/)
+* [Why Linux users should try Rust](https://www.networkworld.com/article/3308162/linux/why-you-should-try-rust.html)
+* [Hegemon - A Modular System Monitor Application Written In Rust](https://www.ostechnix.com/hegemon-a-modular-system-monitor-application-written-in-rust/)
