@@ -22,3 +22,4 @@
 * [An Optical Mouse Sensor For Robotic Vision](https://hackaday.com/2018/07/06/an-optical-mouse-sensor-for-robotic-vision/)
 * [A Motion Coprocessor Without The Proprietary Layer](https://hackaday.com/2018/08/18/a-motion-coprocessor-without-the-proprietary-layer/)
 * [RioBotx Combat Robot Tutorial](https://www.riobotz.com/tutorials) - Learn the fundamentals to build combat robots
+* [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
