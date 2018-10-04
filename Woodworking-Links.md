@@ -19,3 +19,5 @@ Projects
 | Link | Description
 | ---- | ----------- |
 | [Roman Numeral Wall Clock](https://www.zenziwerken.de/en/Clocks/Wallclock-Roman-Numerals) | A very nice project that can be done using CNC |
+
+* [Panel Cutting Lumber Cart](https://www.woodsmithplans.com/plan/panel-cutting-lumber-cart/) - From ShopNotes issue 99
