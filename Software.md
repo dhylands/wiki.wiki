@@ -4,3 +4,5 @@
 * [Edit PDFs with Xournal](https://www.linuxjournal.com/content/edit-pdfs-xournal) - Windows/Linux tool that lets you edit PDFs, amongst other things.
 * [Joplin: Encrypted Open Source Note Taking And To-Do Application](https://www.linuxuprising.com/2018/08/joplin-encrypted-open-source-note.html) - A free/open source note taking and todo application for Linux, Windows, Mac, Android, and iOS.
 * [Docker Guide: Dockerizing Nodejs Express Application on Ubuntu 18.04](https://www.howtoforge.com/tutorial/docker-guide-dockerizing-nodejs-express-application/)
+* [a firefox webextension to bring back pre-62 bookmark annotations](https://github.com/emmyemi/bookmark-notes)
+* [Taskbook - Command Line-Based Tasks, Boards, and Notes](https://www.fossmint.com/taskbook-linux-command-line-note-taking-tool/)
