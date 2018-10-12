@@ -7,6 +7,7 @@
 * [Universal Quick Release Bar Clamps](https://hackaday.com/2018/04/30/universal-quick-release-bar-clamps/)
 * [Printed It: Toolbag Essentials](https://hackaday.com/2018/05/07/printed-it-toolbag-essentials/) - A bunch of interesting 3D printed items that are useful tools.
 * [3D Printed tool to straighten DIP chips and bend resistors](https://hackaday.com/2018/05/10/3d-printed-tool-tips-to-straighten-dip-chips-and-unstraighten-resistors/)
+* [Catamaran boat](https://hackaday.com/2018/10/10/3d-printed-catamaran-eats-benchys-lunch/)
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
