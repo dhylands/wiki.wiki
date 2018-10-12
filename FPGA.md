@@ -11,3 +11,4 @@
 * [Three Part Deep Dive Explains Lattice iCE40 FPGA Details](https://hackaday.com/2018/09/27/three-part-deep-dive-explains-lattice-ice40-fpga-details/)
 * [Icestorm Tools Roundup: Open Source FPGA Dev Guide](https://hackaday.com/2018/10/03/icestorm-tools-roundup/)
 * [Free ARM cores for Xilinx FPGAs](https://hackaday.com/2018/10/02/free-arm-cores-for-xilinx-fpgas/)
+* [Friday Hack Chat: FPGA Bootcamp](https://hackaday.com/2018/10/10/friday-hack-chat-fpga-bootcamp/)
