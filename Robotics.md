@@ -25,4 +25,4 @@
 * [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
 * [simple PID loop for Arduino based motor control](https://github.com/ralphhipps/pid_lite)
 * [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
-* [The RoboEar](https://www.servomagazine.com/magazine/article/the-roboear) Servo article describing sound localization using sound.
+* [The RoboEar](https://www.servomagazine.com/magazine/article/the-roboear) Servo article describing sound localization using triangulation.
