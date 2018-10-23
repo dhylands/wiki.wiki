@@ -14,6 +14,7 @@ Raise 3D
 
 Prusa i3 mk3
 * [13 Changes that will Improve Prusa i3 mk3 Print Quality](https://youtu.be/7x-3ruD9Kl0)
+* [A Close Look at the Prusa i3 MK3](https://hackaday.com/2018/10/22/a-close-look-at-the-prusa-i3-mk3/)
 
 Supplies
 * [3DLAC](https://reprapworld.de/products/supplies_tools/supplies/3dlac_kapton_substitute_abs_pla_and_petg/)
