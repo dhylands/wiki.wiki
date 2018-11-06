@@ -2,3 +2,4 @@
 * [How To Create A Wi-Fi Hotspot In Ubuntu 18.04 / Gnome (And Edit Its Settings)](https://www.linuxuprising.com/2018/09/how-to-create-wi-fi-hotspot-in-ubuntu.html)
 * [How to get amazingly quick searches on Linux with ANGRYsearch](https://www.techrepublic.com/article/how-to-get-amazingly-quick-searches-on-linux-with-angrysearch/)
 * [Antergos Softens Arch Learning Curve](https://www.linuxinsider.com/story/85588.html?rss=1)
+* [DF-SHOW - A Terminal File Manager Based On An Old DOS Application](https://www.ostechnix.com/df-show-a-terminal-file-manager-based-on-an-old-dos-application/)
