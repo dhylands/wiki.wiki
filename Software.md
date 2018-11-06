@@ -6,3 +6,4 @@
 * [Docker Guide: Dockerizing Nodejs Express Application on Ubuntu 18.04](https://www.howtoforge.com/tutorial/docker-guide-dockerizing-nodejs-express-application/)
 * [a firefox webextension to bring back pre-62 bookmark annotations](https://github.com/emmyemi/bookmark-notes)
 * [Taskbook - Command Line-Based Tasks, Boards, and Notes](https://www.fossmint.com/taskbook-linux-command-line-note-taking-tool/)
+* [A QR Code, Step By Step](https://hackaday.com/2018/11/05/a-qr-code-step-by-step/)
