@@ -3,3 +3,4 @@
 * [How to get amazingly quick searches on Linux with ANGRYsearch](https://www.techrepublic.com/article/how-to-get-amazingly-quick-searches-on-linux-with-angrysearch/)
 * [Antergos Softens Arch Learning Curve](https://www.linuxinsider.com/story/85588.html?rss=1)
 * [DF-SHOW - A Terminal File Manager Based On An Old DOS Application](https://www.ostechnix.com/df-show-a-terminal-file-manager-based-on-an-old-dos-application/)
+* [Microsoft working on Sysinternals for Linux](https://mspoweruser.com/microsoft-working-on-sysinternals-for-linux/)
