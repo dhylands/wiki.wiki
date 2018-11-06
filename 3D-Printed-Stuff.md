@@ -27,3 +27,4 @@ Other
 * [Logitech C270 Conversion](https://hackaday.com/2018/09/04/printed-it-logitech-c270-conversion/)
 * [Temperature Controlled Fan Keeps Printer Cool](https://hackaday.com/2018/09/11/temperature-controlled-fan-keeps-printer-cool/)
 * [Fastening 3D Printed Parts](https://hackaday.com/2014/01/13/fastening-3d-printed-parts/)
+* [ESP8266 Monitor Keeps an Eye on OctoPrint](https://hackaday.com/2018/11/05/esp8266-monitor-keeps-an-eye-on-octoprint/)
