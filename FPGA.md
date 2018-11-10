@@ -12,3 +12,4 @@
 * [Icestorm Tools Roundup: Open Source FPGA Dev Guide](https://hackaday.com/2018/10/03/icestorm-tools-roundup/)
 * [Free ARM cores for Xilinx FPGAs](https://hackaday.com/2018/10/02/free-arm-cores-for-xilinx-fpgas/)
 * [Friday Hack Chat: FPGA Bootcamp](https://hackaday.com/2018/10/10/friday-hack-chat-fpga-bootcamp/)
+* [X-Ray Vision for FPGAs: Using Verifla](https://hackaday.com/2018/11/09/x-ray-vision-for-fpgas-using-verifla/)
