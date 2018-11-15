@@ -1,5 +1,7 @@
 I've been dabbling in rust, especially for embedded stuff, so I thought I'd start a page to keep track of useful Rust resources.
 
+* [Embedded Rust Blog](https://rust-embedded.github.io/blog/)
+
 | Link | Description |
 | ---- | ----------- |
 | [rust error handling](http://blog.burntsushi.net/rust-error-handling/) | a good article on dealing with errors in rust (aka how to use Result). |
