@@ -3,3 +3,5 @@ A nifty [serial/file copy tool](https://github.com/casten/uPythonHelper) written
 On [onboard editor](https://github.com/robert-hh/Micropython-Editor) written in MicroPython.
 
 MicroPython [sensor fusion](https://github.com/micropython-IMU/micropython-fusion).
+
+[Paul Falcon's MicroPython Page](https://github.com/pfalcon/awesome-micropython)
