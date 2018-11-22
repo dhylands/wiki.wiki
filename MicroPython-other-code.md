@@ -5,3 +5,4 @@ On [onboard editor](https://github.com/robert-hh/Micropython-Editor) written in 
 MicroPython [sensor fusion](https://github.com/micropython-IMU/micropython-fusion).
 
 [Paul Falcon's MicroPython Page](https://github.com/pfalcon/awesome-micropython)
+[Adafruit's Awesome CircuitPython](https://github.com/adafruit/awesome-circuitpython)
