@@ -4,6 +4,9 @@
 * [Raspberry pi powerdown and powerup button](https://www.stderr.nl/Blog/Hardware/RaspberryPi/PowerButton.html) - Another article with more background
 * [Deploying a Turnkey Raspberry Pi System](https://hackaday.com/2018/06/04/deploying-a-turnkey-raspberry-pi-system/)
 * [Raspberry Pi B+ turn usb power off](https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=93463#p651809)
+* [Read-Only Raspberry Pi](https://learn.adafruit.com/read-only-raspberry-pi/overview)
+* [Set Up A Headless Raspberry Pi, All From Another Computer’s Command Line](https://hackaday.com/2018/11/24/set-up-a-headless-raspberry-pi-all-from-another-computers-command-line/)
+* [Hack My House: Running Raspberry Pi Without an SD Card](https://hackaday.com/2018/10/08/hack-my-house-running-raspberry-pi-without-an-sd-card/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
