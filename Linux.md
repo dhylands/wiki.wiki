@@ -4,3 +4,4 @@
 * [Antergos Softens Arch Learning Curve](https://www.linuxinsider.com/story/85588.html?rss=1)
 * [DF-SHOW - A Terminal File Manager Based On An Old DOS Application](https://www.ostechnix.com/df-show-a-terminal-file-manager-based-on-an-old-dos-application/)
 * [Microsoft working on Sysinternals for Linux](https://mspoweruser.com/microsoft-working-on-sysinternals-for-linux/)
+* [Three SSH GUI Tools for Linux](https://www.linux.com/blog/learn/intro-to-linux/2018/11/three-ssh-guis-linux)
