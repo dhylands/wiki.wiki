@@ -8,6 +8,7 @@
 * [Printed It: Toolbag Essentials](https://hackaday.com/2018/05/07/printed-it-toolbag-essentials/) - A bunch of interesting 3D printed items that are useful tools.
 * [3D Printed tool to straighten DIP chips and bend resistors](https://hackaday.com/2018/05/10/3d-printed-tool-tips-to-straighten-dip-chips-and-unstraighten-resistors/)
 * [Catamaran boat](https://hackaday.com/2018/10/10/3d-printed-catamaran-eats-benchys-lunch/)
+* [Mug-O-Matic Plots On Coffee Mugs](https://hackaday.com/2018/11/25/mug-o-matic-plots-on-coffee-mugs/)
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
