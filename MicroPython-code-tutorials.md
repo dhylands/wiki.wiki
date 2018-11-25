@@ -19,3 +19,7 @@
 | Location | Description |
 | :------- | :---------- |
 | [micropython-async](https://github.com/peterhinch/micropython-async) | Peter Hinch's tutorials on using uasycio under MicroPython |
+
+## C interfacing
+
+* [Examples showing interfacing MicroPython from C](https://github.com/MikeTeachman/MicroPython_ESP32_psRAM_LoBo_I2S/blob/master/MicroPython_BUILD/components/micropython/esp32/argument_examples.c)
