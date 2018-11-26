@@ -30,4 +30,5 @@
 ## 2 Wheeled Balancing Robot
 
 * [ArduRoller](https://github.com/fasaxc/ArduRoller)
+* [Self Balancing Robot](https://www.instructables.com/id/Self-Balancing-Robot/)
 * Paper about [Design and Control of a 2 wheeled self balancing robot](https://www.researchgate.net/profile/Juang_Hau-Shiue/publication/261126156_Design_and_control_of_a_two-wheel_self-balancing_robot_using_the_arduino_microcontroller_board/links/58f09b88a6fdcc11e569e0b2/Design-and-control-of-a-two-wheel-self-balancing-robot-using-the-arduino-microcontroller-board.pdf)
