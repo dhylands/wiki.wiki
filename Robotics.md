@@ -26,6 +26,7 @@
 * [simple PID loop for Arduino based motor control](https://github.com/ralphhipps/pid_lite)
 * [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
 * [The RoboEar](https://www.servomagazine.com/magazine/article/the-roboear) Servo article describing sound localization using triangulation.
+* [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
 
 ## 2 Wheeled Balancing Robot
 
