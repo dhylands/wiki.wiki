@@ -5,3 +5,4 @@
 * [DF-SHOW - A Terminal File Manager Based On An Old DOS Application](https://www.ostechnix.com/df-show-a-terminal-file-manager-based-on-an-old-dos-application/)
 * [Microsoft working on Sysinternals for Linux](https://mspoweruser.com/microsoft-working-on-sysinternals-for-linux/)
 * [Three SSH GUI Tools for Linux](https://www.linux.com/blog/learn/intro-to-linux/2018/11/three-ssh-guis-linux)
+* [Using the Linux ss command to examine network and socket connections](https://www.networkworld.com/article/3327557/linux/using-the-linux-ss-command-to-examine-network-and-socket-connections.html)
