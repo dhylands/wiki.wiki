@@ -3,3 +3,4 @@
 * MicroPython [sensor fusion](https://github.com/micropython-IMU/micropython-fusion).
 * [Paul Falcon's MicroPython Page](https://github.com/pfalcon/awesome-micropython)
 * [Adafruit's Awesome CircuitPython](https://github.com/adafruit/awesome-circuitpython)
+* [A collection of microbit components](https://github.com/rhubarbdog/microbit-component/)
