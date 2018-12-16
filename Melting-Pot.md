@@ -13,3 +13,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [The Consequences of Learning OOP the Wrong Way](https://medium.com/@richardeng/the-consequences-of-learning-oop-the-wrong-way-3659bdf0b996)
 * [A Simple Explanation of OOP](https://medium.com/@richardeng/a-simple-explanation-of-oop-46a156581214)
 * [Google's C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
+* [Brushless Motor Thrust Stand Provides Useful Data](https://hackaday.com/2018/12/16/brushless-motor-thrust-stand-provides-useful-data/)
