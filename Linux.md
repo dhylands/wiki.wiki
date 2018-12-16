@@ -6,3 +6,4 @@
 * [Microsoft working on Sysinternals for Linux](https://mspoweruser.com/microsoft-working-on-sysinternals-for-linux/)
 * [Three SSH GUI Tools for Linux](https://www.linux.com/blog/learn/intro-to-linux/2018/11/three-ssh-guis-linux)
 * [Using the Linux ss command to examine network and socket connections](https://www.networkworld.com/article/3327557/linux/using-the-linux-ss-command-to-examine-network-and-socket-connections.html)
+* [PDFArranger: Merge, Split, Rotate, Crop Or Rearrange PDF Documents (PDF-Shuffler Fork)](https://www.linuxuprising.com/2018/12/pdfarranger-merge-split-rotate-crop-or.html)
