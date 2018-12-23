@@ -8,4 +8,4 @@ Misc
 * [PCB Holder Quick-fix Turns Out To Be Big Improvement](https://hackaday.com/2018/07/01/pcb-holder-quick-fix-turns-out-to-be-big-improvement/)
 * [Dollar Store PCB Holder System](https://hackaday.com/2018/07/06/dollar-store-pcb-holder-system/)
 * [Get Your PCBs Made at the Mall](https://hackaday.com/2018/09/18/get-your-pcbs-made-at-the-mall/) Using UV light to create PCBs
-* [Improve reflow using wedges](https://twitter.com/ScalarElectric/status/1074742081309032448)
+* [Clever Wedges That Will Increase Your PCB Assembly Yield](https://hackaday.com/2018/12/22/clever-wedges-that-will-increase-your-pcb-assembly-yield/)
