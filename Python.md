@@ -2,3 +2,5 @@
 * [Getting started with the Python debugger](https://fedoramagazine.org/getting-started-python-debugger/)
 * [Add GUIs to your programs and scripts easily with PySimpleGUI](https://opensource.com/article/18/8/pysimplegui)
 * [Learn To Loop The Python Way: Iterators And Generators Explained](https://hackaday.com/2018/09/19/learn-to-loop-the-python-way-iterators-and-generators-explained/)
+* [Thread Carefully: An Introduction To Concurrent Python](Thread Carefully: An Introduction To Concurrent Python)
+* [Using FTDI Chips With Python](https://hackaday.com/2018/12/19/using-ftdi-chips-with-python/)
