@@ -8,3 +8,4 @@
 * [Taskbook - Command Line-Based Tasks, Boards, and Notes](https://www.fossmint.com/taskbook-linux-command-line-note-taking-tool/)
 * [A QR Code, Step By Step](https://hackaday.com/2018/11/05/a-qr-code-step-by-step/)
 * [BitBench Helps Parse Binary Data](https://hackaday.com/2018/11/06/bitbench-helps-parse-binary-data/)
+* [My Favorite VSCode Extensions and Settings](https://nickjanetakis.com/blog/my-favorite-vscode-extensions-and-settings)
