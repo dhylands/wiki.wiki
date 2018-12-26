@@ -50,3 +50,5 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Hegemon - A Modular System Monitor Application Written In Rust](https://www.ostechnix.com/hegemon-a-modular-system-monitor-application-written-in-rust/)
 * [Using Rust with Visual Studio Code](https://booyaa.wtf/2017/rust-vscode/index.html)
 * [A subset of Python implemented in rust](https://github.com/joncatanio/cannoli)
+* [How to Become a Rust Super-developer](https://hashnode.com/post/how-to-become-a-rust-super-developer-cjpv1ee7e000buhs2aqrdw2ym)
+* [Interesting blog post on rust](https://dehora.net/journal/2018/12/23/on-rust)
