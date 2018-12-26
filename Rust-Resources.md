@@ -49,3 +49,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Why Linux users should try Rust](https://www.networkworld.com/article/3308162/linux/why-you-should-try-rust.html)
 * [Hegemon - A Modular System Monitor Application Written In Rust](https://www.ostechnix.com/hegemon-a-modular-system-monitor-application-written-in-rust/)
 * [Using Rust with Visual Studio Code](https://booyaa.wtf/2017/rust-vscode/index.html)
+* [A subset of Python implemented in rust](https://github.com/joncatanio/cannoli)
