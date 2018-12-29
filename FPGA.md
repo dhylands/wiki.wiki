@@ -14,3 +14,4 @@
 * [Friday Hack Chat: FPGA Bootcamp](https://hackaday.com/2018/10/10/friday-hack-chat-fpga-bootcamp/)
 * [X-Ray Vision for FPGAs: Using Verifla](https://hackaday.com/2018/11/09/x-ray-vision-for-fpgas-using-verifla/)
 * [WaveDrom - Digital timing diagram everywhere](https://wavedrom.com/)
+* [35C3 - The nextpnr FOSS FPGA place-and-route tool](https://youtu.be/Zi9gaSPFqM0)
