@@ -15,3 +15,5 @@
 * [X-Ray Vision for FPGAs: Using Verifla](https://hackaday.com/2018/11/09/x-ray-vision-for-fpgas-using-verifla/)
 * [WaveDrom - Digital timing diagram everywhere](https://wavedrom.com/)
 * [35C3 - The nextpnr FOSS FPGA place-and-route tool](https://youtu.be/Zi9gaSPFqM0)
+* [Open Source IDE for FPGAs as QtCreator Learns Verilog](https://hackaday.com/2018/12/29/open-source-ide-for-fpgas-as-qtcreator-learns-verilog/)
+* [How a Microcontroller Hiding in a USB Port Became an FPGA Hiding in the Same](https://hackaday.com/2018/12/25/how-a-microcontroller-hiding-in-a-usb-port-became-an-fpga-hiding-in-the-same/)
