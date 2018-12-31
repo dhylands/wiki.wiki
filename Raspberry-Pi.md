@@ -7,6 +7,7 @@
 * [Read-Only Raspberry Pi](https://learn.adafruit.com/read-only-raspberry-pi/overview)
 * [Set Up A Headless Raspberry Pi, All From Another Computer’s Command Line](https://hackaday.com/2018/11/24/set-up-a-headless-raspberry-pi-all-from-another-computers-command-line/)
 * [Hack My House: Running Raspberry Pi Without an SD Card](https://hackaday.com/2018/10/08/hack-my-house-running-raspberry-pi-without-an-sd-card/)
+* [This Raspberry Pi Is A Stereo Camera And So Much More](https://hackaday.com/2018/12/30/this-raspberry-pi-is-a-stereo-camera-and-so-much-more/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
