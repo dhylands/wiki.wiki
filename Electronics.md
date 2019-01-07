@@ -23,4 +23,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Barcode Scanner for Onion Omega](https://onion.io/2bt-iot-barcode-scanner)
 * [The Fifty Cent USB Chip](https://hackaday.com/2018/10/03/new-part-day-the-fifty-cent-usb-chip/)
 * [Tiny WiFi-Enabled ARM MCU for Tiny Projects](https://hackaday.com/2018/10/02/tiny-wifi-enabled-arm-mcu-for-tiny-projects/)
-* [Return of the Logic Probe](https://hackaday.com/2019/01/04/return-of-the-logic-probe/)
+* [Return of the Logic Probe](https://hackaday.com/2019/01/04/return-of-the-logic-probe/) (and a [3D-printed case](https://www.thingiverse.com/thing:2888512))
