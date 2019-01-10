@@ -13,6 +13,7 @@
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
+* [3D Printer Monitoring with PRTG](https://blog.paessler.com/3d-printer-monitoring-with-prtg) along with [scripts](https://gitlab.com/PRTG/Sensor-Scripts/Raise3d)
 
 Prusa i3 mk3
 * [13 Changes that will Improve Prusa i3 mk3 Print Quality](https://youtu.be/7x-3ruD9Kl0)
