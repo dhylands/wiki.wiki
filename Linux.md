@@ -8,3 +8,4 @@
 * [Using the Linux ss command to examine network and socket connections](https://www.networkworld.com/article/3327557/linux/using-the-linux-ss-command-to-examine-network-and-socket-connections.html)
 * [PDFArranger: Merge, Split, Rotate, Crop Or Rearrange PDF Documents (PDF-Shuffler Fork)](https://www.linuxuprising.com/2018/12/pdfarranger-merge-split-rotate-crop-or.html)
 * [ULTIMATE – A Useful Tool For File System Hacking](https://hackaday.com/2018/12/17/ultimate-a-useful-tool-for-file-system-hacking/)
+* [Linux Fu: The Kitchen Sync](https://hackaday.com/2019/01/10/linux-fu-the-kitchen-sync/)
