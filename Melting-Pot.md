@@ -14,3 +14,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [A Simple Explanation of OOP](https://medium.com/@richardeng/a-simple-explanation-of-oop-46a156581214)
 * [Google's C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
 * [Brushless Motor Thrust Stand Provides Useful Data](https://hackaday.com/2018/12/16/brushless-motor-thrust-stand-provides-useful-data/)
+* [Hack Your Gmail: A Quick Start for Google App Scripting](https://hackaday.com/2019/01/17/hack-your-gmail-a-quick-start-for-google-app-scripting/)
