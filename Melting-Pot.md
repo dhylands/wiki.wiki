@@ -15,4 +15,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Google's C++ Coding Style Guide](https://google.github.io/styleguide/cppguide.html)
 * [Brushless Motor Thrust Stand Provides Useful Data](https://hackaday.com/2018/12/16/brushless-motor-thrust-stand-provides-useful-data/)
 * [Hack Your Gmail: A Quick Start for Google App Scripting](https://hackaday.com/2019/01/17/hack-your-gmail-a-quick-start-for-google-app-scripting/)
-* [Introductory Go Programming Tutorial](https://hackaday.com/2019/01/27/air-knife-keeps-gopro-lens-clean-in-messy-environments/)
+* [Introductory Go Programming Tutorial](https://www.linuxjournal.com/content/introductory-go-programming-tutorial)
