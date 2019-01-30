@@ -34,3 +34,4 @@ Other
 * [A MagSafe Cable Repair Embedded in a 3D Print](https://smithsrus.com/a-magsafe-cable-repair-embedded-in-a-3d-print/)
 * [Archive of the HercuLien and Eustathios Google + group](https://eclsnowman.gitlab.io//eustathios_herculien_ingentis_gplus/)
 * [3D Printed Microscope Stage Offers Precise Movement](https://hackaday.com/2019/01/26/3d-printed-microscope-stage-offers-precise-movement/)
+* [Air Knife Keeps GoPro Lens Clean In Messy Environments](https://hackaday.com/2019/01/27/air-knife-keeps-gopro-lens-clean-in-messy-environments/)
