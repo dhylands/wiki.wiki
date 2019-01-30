@@ -32,3 +32,5 @@ Other
 * [Fastening 3D Printed Parts](https://hackaday.com/2014/01/13/fastening-3d-printed-parts/)
 * [ESP8266 Monitor Keeps an Eye on OctoPrint](https://hackaday.com/2018/11/05/esp8266-monitor-keeps-an-eye-on-octoprint/)
 * [A MagSafe Cable Repair Embedded in a 3D Print](https://smithsrus.com/a-magsafe-cable-repair-embedded-in-a-3d-print/)
+* [Archive of the HercuLien and Eustathios Google + group](https://eclsnowman.gitlab.io//eustathios_herculien_ingentis_gplus/)
+* [3D Printed Microscope Stage Offers Precise Movement](https://hackaday.com/2019/01/26/3d-printed-microscope-stage-offers-precise-movement/)
