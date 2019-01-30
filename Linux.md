@@ -9,3 +9,6 @@
 * [PDFArranger: Merge, Split, Rotate, Crop Or Rearrange PDF Documents (PDF-Shuffler Fork)](https://www.linuxuprising.com/2018/12/pdfarranger-merge-split-rotate-crop-or.html)
 * [ULTIMATE – A Useful Tool For File System Hacking](https://hackaday.com/2018/12/17/ultimate-a-useful-tool-for-file-system-hacking/)
 * [Linux Fu: The Kitchen Sync](https://hackaday.com/2019/01/10/linux-fu-the-kitchen-sync/)
+* [gotop: Graphical System Monitor For The Command Line](https://www.linuxuprising.com/2019/01/gotop-graphical-system-monitor-for.html)
+* [How to Create a VPN Tunnel with Wireguard](https://www.linux.org/threads/how-to-create-a-vpn-tunnel-with-wireguard.21496/)
+* [ODrive (Open Drive) - Google Drive GUI Client For Linux](https://www.2daygeek.com/odrive-open-drive-google-drive-gui-client-for-linux/)
