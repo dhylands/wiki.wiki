@@ -1,3 +1,5 @@
+* [Brave new I/O](https://blog.japaric.io/brave-new-io/)
+* [The weekly driver initiative](https://github.com/rust-embedded/wg/issues/39)
 
 | Link | Description |
 | ---- | ----------- |
@@ -21,4 +23,4 @@ And not necessarily microcontroller specific, but often used in a microcontrolle
 
 And some other interesting links:
 
-[Writing an OS in Rust](https://os.phil-opp.com/)
+* [Writing an OS in Rust](https://os.phil-opp.com/)
