@@ -36,3 +36,4 @@
 * [Badland Brawler Lets Arduino Tackle Terrain](https://hackaday.com/2019/01/27/badland-brawler-lets-arduino-tackle-terrain/)
 * [3D Printed Wheels Get Some Much Needed Grip](https://hackaday.com/2019/01/30/3d-printed-wheels-get-some-much-needed-grip/)
 * [High-Style Ball Balancing Platform](https://hackaday.com/2019/02/02/high-style-ball-balancing-platform/)
+* [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
