@@ -54,3 +54,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Interesting blog post on rust](https://dehora.net/journal/2018/12/23/on-rust)
 * [Safe and Secure Drivers in High-Level Languages. How to write PCIe drivers in Rust, go, C#, Swift, Haskell, and OCaml](https://media.ccc.de/v/35c3-9670-safe_and_secure_drivers_in_high-level_languages) - [Link to rust repository](https://github.com/ixy-languages/ixy.rs) along with a link to an [example](https://github.com/Velfi/i-ching/tree/master/src/bin)
 * [clap](https://github.com/clap-rs/clap) a command line argument parser for rust. See [this discourse thread](https://users.rust-lang.org/t/cli-how-to-return-clap-type-properly/23906) for some comments on using it, 
+* [How to get HTTPS for Rust Web App](https://medium.com/@steadylearner/how-to-get-https-for-rust-web-app-9ea3e58a9a22)
