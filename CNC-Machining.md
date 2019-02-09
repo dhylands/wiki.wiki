@@ -3,6 +3,7 @@
 * [11 Easy CNC Router Aluminum Cutting Tips ](https://www.cnccookbook.com/10-tips-for-cnc-router-aluminum-cutting-success/)
 * [Super-Blue CNC Part Fixturing](https://hackaday.com/2018/03/29/super-blue-cnc-part-fixturing/) - workholding using blue tape and krazy glue.
 * [Drive Big Servos With Ease](https://hackaday.com/2018/07/15/drive-big-servos-with-ease/)
+* [Using Machinekit on the BBB - a hands on log of how I did it, by Malte Scmidt](http://blog.machinekit.io/2019/02/using-machinekit-on-bbb-hands-on-log-of.html)
 
 CAM
 * [Openbuilds online CAM](https://cam.openbuilds.com/)
