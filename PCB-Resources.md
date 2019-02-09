@@ -11,3 +11,4 @@ Misc
 * [Clever Wedges That Will Increase Your PCB Assembly Yield](https://hackaday.com/2018/12/22/clever-wedges-that-will-increase-your-pcb-assembly-yield/)
 * [DIY Vacuum Table Enhances PCB Milling](https://hackaday.com/2019/01/28/diy-vacuum-table-enhances-pcb-milling/)
 * [Make custom PCBs with the Sienci CNC and FlatCAM!](https://www.youtube.com/watch?v=ibZcQLIbets)
+* [Creating PCB Stencils on a Glowforge](https://community.glowforge.com/t/how-to-create-a-pcb-stencil/17447)
