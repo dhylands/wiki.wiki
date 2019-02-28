@@ -27,3 +27,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Quartet of SMD Resistors Used to Sense Z-Axis Height](https://hackaday.com/2019/01/27/quartet-of-smd-resistors-used-to-sense-z-axis-height/)
 * [Well-Protected USB Power Strip Makes It Easy to Plug In](https://hackaday.com/2019/02/24/well-protected-usb-power-strip-makes-it-easy-to-plug-in/)
 * [Inside the Secret World of Crimping](https://hackaday.com/2019/02/28/inside-the-secret-world-of-crimping/)
+* [USB-C-PD Soldering Pen for Weller RT Tips](https://hackaday.io/project/163827-usb-c-pd-soldering-pen-for-weller-rt-tips)
