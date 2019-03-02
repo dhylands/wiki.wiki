@@ -28,3 +28,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Well-Protected USB Power Strip Makes It Easy to Plug In](https://hackaday.com/2019/02/24/well-protected-usb-power-strip-makes-it-easy-to-plug-in/)
 * [Inside the Secret World of Crimping](https://hackaday.com/2019/02/28/inside-the-secret-world-of-crimping/)
 * [USB-C-PD Soldering Pen for Weller RT Tips](https://hackaday.io/project/163827-usb-c-pd-soldering-pen-for-weller-rt-tips)
+* [Open Source Firmware for a Cheap Programmable Power Supply](https://hackaday.com/2017/03/07/open-source-firmware-for-a-cheap-programmable-power-supply/)
