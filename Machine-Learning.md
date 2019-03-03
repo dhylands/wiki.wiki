@@ -3,3 +3,4 @@
 * [A gitbook with interesting notes](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/)
 * [The Ultimate Introduction to Machine Learning](https://www.uruit.com/machine-learning-guide/)
 * [Machine learning with Python: Essential hacks and tricks](https://opensource.com/article/18/10/machine-learning-python-essential-hacks-and-tricks)
+* [Leigh Johnson’s Guide To Machine Vision On Raspberry Pi](https://hackaday.com/2019/03/01/leigh-johnsons-guide-to-machine-vision-on-raspberry-pi/)
