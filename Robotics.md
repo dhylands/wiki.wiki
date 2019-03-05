@@ -37,4 +37,5 @@
 * [3D Printed Wheels Get Some Much Needed Grip](https://hackaday.com/2019/01/30/3d-printed-wheels-get-some-much-needed-grip/)
 * [High-Style Ball Balancing Platform](https://hackaday.com/2019/02/02/high-style-ball-balancing-platform/)
 * [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
-* [Open Source LIDAR Lets You Get Down To The Nitty Gritty](Open Source LIDAR Lets You Get Down To The Nitty Gritty)
+* [PMW3901 Optical Flow Sensor](https://www.tindie.com/products/onehorse/pmw3901-optical-flow-sensor/)
+* [Open Source LIDAR Lets You Get Down To The Nitty Gritty](https://hackaday.com/2019/02/06/open-source-lidar-lets-you-get-down-to-the-nitty-gritty/)
