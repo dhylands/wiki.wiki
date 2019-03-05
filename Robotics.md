@@ -1,32 +1,50 @@
 * [Lawn Care as a Service](https://hackaday.com/2017/07/06/lcaas-lawn-care-as-a-service/)
-* [Image Detection Neural Net](https://pjreddie.com/darknet/) 
-* [Open source image detection neural network software](https://youtu.be/Cgxsv1riJhI) - posted on RSSC-list Aug 18, 2017.
 * [Here’s Why Hoverboard Motors Might Belong In Robots](https://hackaday.com/2018/02/03/heres-why-hoverboard-motors-might-belong-in-robots/)
-* [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q) - ROS Tutorials on Youtube
-* [Learning ROS Starts Here](http://www.theconstructsim.com/construct-learn-develop-robots-using-ros/robotigniteacademy_learnros-2/) - also The Construct - Try for FREE, subscription fee for full access.
 * [A curated collection of places where you can learn robotics, algorithms, and useful tools for aspiring robotics software engineers.](https://github.com/mithi/robotics-coursework)
-* [Links to various online sources of AI and deep learning concepts](https://github.com/mithi/ai-playground)
 * [ZeroBot - Raspberry Pi Zero FPV Robot](https://hackaday.io/project/25092-zerobot-raspberry-pi-zero-fpv-robot)
-* [PID Control with Arduino](https://hackaday.com/2018/04/14/pid-control-with-arduino/)
 * [Make an animated model (actor) in gazebo](http://gazebosim.org/tutorials?tut=actor&cat=build_robo)
-* [Robot Radar Module](https://hackaday.com/2018/05/03/robot-radar-module/)
 * [DIY Submersible Aims for Low Cost, Ease of Operation](https://hackaday.com/2018/05/26/diy-submersible-aims-for-low-cost-ease-of-operation/)
-* [Modular Robotics Made Easier With ROS](https://hackaday.com/2018/05/31/modular-robotics-made-easier-with-ros/)
-* [Where am I? Sensors and Methods for Mobile Robot Positioning](http://www-personal.umich.edu/~johannb/Papers/pos96rep.pdf)
-* [Inverse Kinematics and Geometric Constraints for Articulated Figure Manipulation](http://run.usc.edu/cs520-s15/ik/welman.pdf)
-* [Neato + ROS = Robot Navigation](https://www.servomagazine.com/magazine/article/neato-ros-robot-navigation)
 * [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
-* [using IMUs for odometry](https://hackaday.com/2018/06/17/using-imus-for-odometry/)
 * [Adding Smarts To Dumb Brushed Motors](https://hackaday.com/2018/06/25/adding-smarts-to-dumb-brushed-motors/)
-* [A LIDAR Scanner Build in Glorious Detail](https://hackaday.com/2018/06/29/a-lidar-scanner-build-in-glorious-detail/)
-* [An Optical Mouse Sensor For Robotic Vision](https://hackaday.com/2018/07/06/an-optical-mouse-sensor-for-robotic-vision/)
-* [A Motion Coprocessor Without The Proprietary Layer](https://hackaday.com/2018/08/18/a-motion-coprocessor-without-the-proprietary-layer/)
 * [RioBotx Combat Robot Tutorial](https://www.riobotz.com/tutorials) - Learn the fundamentals to build combat robots
 * [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
-* [simple PID loop for Arduino based motor control](https://github.com/ralphhipps/pid_lite)
 * [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
-* [The RoboEar](https://www.servomagazine.com/magazine/article/the-roboear) Servo article describing sound localization using triangulation.
 * [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
+
+## ROS
+
+* [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q) - ROS Tutorials on Youtube
+* [Learning ROS Starts Here](http://www.theconstructsim.com/construct-learn-develop-robots-using-ros/robotigniteacademy_learnros-2/) - also The Construct - Try for FREE, subscription fee for full access.
+* [Neato + ROS = Robot Navigation](https://www.servomagazine.com/magazine/article/neato-ros-robot-navigation)
+* [Modular Robotics Made Easier With ROS](https://hackaday.com/2018/05/31/modular-robotics-made-easier-with-ros/)
+
+## Control
+
+* [simple PID loop for Arduino based motor control](https://github.com/ralphhipps/pid_lite)
+* [PID Control with Arduino](https://hackaday.com/2018/04/14/pid-control-with-arduino/)
+* [Inverse Kinematics and Geometric Constraints for Articulated Figure Manipulation](http://run.usc.edu/cs520-s15/ik/welman.pdf)
+
+## Sensors
+
+* [Where am I? Sensors and Methods for Mobile Robot Positioning](http://www-personal.umich.edu/~johannb/Papers/pos96rep.pdf)
+* [Robot Radar Module](https://hackaday.com/2018/05/03/robot-radar-module/)
+* [A Motion Coprocessor Without The Proprietary Layer](https://hackaday.com/2018/08/18/a-motion-coprocessor-without-the-proprietary-layer/)
+* [using IMUs for odometry](https://hackaday.com/2018/06/17/using-imus-for-odometry/)
+* [A LIDAR Scanner Build in Glorious Detail](https://hackaday.com/2018/06/29/a-lidar-scanner-build-in-glorious-detail/)
+* [An Optical Mouse Sensor For Robotic Vision](https://hackaday.com/2018/07/06/an-optical-mouse-sensor-for-robotic-vision/)
+* [The RoboEar](https://www.servomagazine.com/magazine/article/the-roboear) Servo article describing sound localization using triangulation.
+* [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
+* [PMW3901 Optical Flow Sensor](https://www.tindie.com/products/onehorse/pmw3901-optical-flow-sensor/)
+* [Open Source LIDAR Lets You Get Down To The Nitty Gritty](https://hackaday.com/2019/02/06/open-source-lidar-lets-you-get-down-to-the-nitty-gritty/)
+
+## Image Processing
+
+* [Image Detection Neural Net](https://pjreddie.com/darknet/) 
+* [Open source image detection neural network software](https://youtu.be/Cgxsv1riJhI) - posted on RSSC-list Aug 18, 2017.
+
+## Machine Learning
+
+* [Links to various online sources of AI and deep learning concepts](https://github.com/mithi/ai-playground)
 
 ## 2 Wheeled Balancing Robot
 
@@ -36,6 +54,5 @@
 * [Badland Brawler Lets Arduino Tackle Terrain](https://hackaday.com/2019/01/27/badland-brawler-lets-arduino-tackle-terrain/)
 * [3D Printed Wheels Get Some Much Needed Grip](https://hackaday.com/2019/01/30/3d-printed-wheels-get-some-much-needed-grip/)
 * [High-Style Ball Balancing Platform](https://hackaday.com/2019/02/02/high-style-ball-balancing-platform/)
-* [Ultimate Sensor Fusion Solution - MPU9250](https://www.tindie.com/products/onehorse/ultimate-sensor-fusion-solution-mpu9250/)
-* [PMW3901 Optical Flow Sensor](https://www.tindie.com/products/onehorse/pmw3901-optical-flow-sensor/)
-* [Open Source LIDAR Lets You Get Down To The Nitty Gritty](https://hackaday.com/2019/02/06/open-source-lidar-lets-you-get-down-to-the-nitty-gritty/)
+
+## Misc
