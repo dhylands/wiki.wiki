@@ -4,3 +4,6 @@ I recently got my "Open Water" certification. This page contains links related t
 * [18 Ways to use less air](https://www.scubadiving.com/training/basic-skills/18-ways-use-less-air)
 * [Best Dive Computers 2017 ScubaLab Scuba Gear Review](https://www.scubadiving.com/11-new-dive-computers-tested-by-scubalab-in-2017)
 * [Best places in the world to Scuba Dive](https://www.quora.com/Where-are-the-best-places-in-the-world-to-Scuba-dive/answer/Goni-Boller-1) - Article posted on Quora
+
+* [Mike Ball Dive Expeditions August 2010 (Part 1 of 2)](https://www.youtube.com/watch?v=KhQ6xfjErNA)
+* [Mike Ball Dive Expeditions August 2010 (Part 2 of 2)](https://www.youtube.com/watch?v=FLQH0vuC_OU)
