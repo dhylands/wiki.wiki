@@ -1,16 +1,3 @@
-* [Lawn Care as a Service](https://hackaday.com/2017/07/06/lcaas-lawn-care-as-a-service/)
-* [Here’s Why Hoverboard Motors Might Belong In Robots](https://hackaday.com/2018/02/03/heres-why-hoverboard-motors-might-belong-in-robots/)
-* [A curated collection of places where you can learn robotics, algorithms, and useful tools for aspiring robotics software engineers.](https://github.com/mithi/robotics-coursework)
-* [ZeroBot - Raspberry Pi Zero FPV Robot](https://hackaday.io/project/25092-zerobot-raspberry-pi-zero-fpv-robot)
-* [Make an animated model (actor) in gazebo](http://gazebosim.org/tutorials?tut=actor&cat=build_robo)
-* [DIY Submersible Aims for Low Cost, Ease of Operation](https://hackaday.com/2018/05/26/diy-submersible-aims-for-low-cost-ease-of-operation/)
-* [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
-* [Adding Smarts To Dumb Brushed Motors](https://hackaday.com/2018/06/25/adding-smarts-to-dumb-brushed-motors/)
-* [RioBotx Combat Robot Tutorial](https://www.riobotz.com/tutorials) - Learn the fundamentals to build combat robots
-* [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
-* [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
-* [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
-
 ## ROS
 
 * [The Construct](https://www.youtube.com/channel/UCt6Lag-vv25fTX3e11mVY1Q) - ROS Tutorials on Youtube
@@ -56,3 +43,16 @@
 * [High-Style Ball Balancing Platform](https://hackaday.com/2019/02/02/high-style-ball-balancing-platform/)
 
 ## Misc
+
+* [Lawn Care as a Service](https://hackaday.com/2017/07/06/lcaas-lawn-care-as-a-service/)
+* [Here’s Why Hoverboard Motors Might Belong In Robots](https://hackaday.com/2018/02/03/heres-why-hoverboard-motors-might-belong-in-robots/)
+* [A curated collection of places where you can learn robotics, algorithms, and useful tools for aspiring robotics software engineers.](https://github.com/mithi/robotics-coursework)
+* [ZeroBot - Raspberry Pi Zero FPV Robot](https://hackaday.io/project/25092-zerobot-raspberry-pi-zero-fpv-robot)
+* [Make an animated model (actor) in gazebo](http://gazebosim.org/tutorials?tut=actor&cat=build_robo)
+* [DIY Submersible Aims for Low Cost, Ease of Operation](https://hackaday.com/2018/05/26/diy-submersible-aims-for-low-cost-ease-of-operation/)
+* [These Twenty Amazing Projects Won The Robotics Module Challenge](https://hackaday.com/2018/06/12/these-twenty-amazing-projects-won-the-robotics-module-challenge/)
+* [Adding Smarts To Dumb Brushed Motors](https://hackaday.com/2018/06/25/adding-smarts-to-dumb-brushed-motors/)
+* [RioBotx Combat Robot Tutorial](https://www.riobotz.com/tutorials) - Learn the fundamentals to build combat robots
+* [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
+* [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
+* [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
