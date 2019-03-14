@@ -9,3 +9,4 @@
 * [A QR Code, Step By Step](https://hackaday.com/2018/11/05/a-qr-code-step-by-step/)
 * [BitBench Helps Parse Binary Data](https://hackaday.com/2018/11/06/bitbench-helps-parse-binary-data/)
 * [My Favorite VSCode Extensions and Settings](https://nickjanetakis.com/blog/my-favorite-vscode-extensions-and-settings)
+* [ATtiny Gets A Tiny Software UART](https://hackaday.com/2019/03/13/attiny-gets-a-tiny-software-uart/)
