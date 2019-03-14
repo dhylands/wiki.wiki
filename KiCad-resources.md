@@ -16,3 +16,4 @@ This is my collection of useful links related to KiCAD.
 | [Automagic Tool makes KiCAD Schematic Symbols from PDFs](https://hackaday.com/2018/09/11/automagic-tool-makes-kicad-schematic-symbols-from-pdfs/) | uConfig - a tool for scraping datasheet PDFs and emits parts in a KiCAD library. |
 
 * [Advanced Techniques For Using Git With KiCAD](https://hackaday.com/2018/09/19/advanced-techniques-for-using-git-with-kicad/)
+* [Panelizing Boards In KiCad](https://hackaday.com/2019/03/12/panelizing-boards-in-kicad/)
