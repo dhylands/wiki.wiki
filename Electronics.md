@@ -32,4 +32,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Make your own digital power supply with Arduino](https://blog.arduino.cc/2019/02/25/make-your-own-digital-power-supply-with-arduino/)
 * [Versatile multimeter made with Arduino Nano](https://blog.arduino.cc/2019/02/12/versatile-multimeter-made-with-arduino-nano/)
 * [Collect woodshop dust automatically with Arduino](https://blog.arduino.cc/2019/02/25/collect-woodshop-dust-automatically-with-arduino/)
-* [A USB MUXer, For All Your Programming Needs](A USB MUXer, For All Your Programming Needs)
+* [A USB MUXer, For All Your Programming Needs](https://hackaday.com/2019/03/20/a-usb-muxer-for-all-your-programming-needs/)
