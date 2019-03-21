@@ -4,3 +4,4 @@
 * [Build a Pen/Laser Controller with the ESP32 Development Board](https://blog.hackster.io/build-a-pen-laser-controller-with-the-esp32-development-board-a78322f7bf67)
 * [A Deep Dive Into Low Power WiFi Microcontrollers](https://hackaday.com/2018/12/17/a-deep-dive-into-low-power-wifi-microcontrollers/)
 * [RemoteDebug for ESP Platforms](https://hackaday.com/2019/03/07/remotedebug-for-esp-platforms/)
+* [Library Makes ESP Over the Air Updates Easy](https://hackaday.com/2019/03/21/library-makes-esp-over-the-air-updates-easy/)
