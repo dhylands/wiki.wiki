@@ -17,3 +17,4 @@ This is my collection of useful links related to KiCAD.
 
 * [Advanced Techniques For Using Git With KiCAD](https://hackaday.com/2018/09/19/advanced-techniques-for-using-git-with-kicad/)
 * [Panelizing Boards In KiCad](https://hackaday.com/2019/03/12/panelizing-boards-in-kicad/)
+* [Ask Hackaday: How Do You Draw Schematics?](https://hackaday.com/2019/03/19/ask-hackaday-how-do-you-draw-schematics/)
