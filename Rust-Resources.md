@@ -56,3 +56,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [clap](https://github.com/clap-rs/clap) a command line argument parser for rust. See [this discourse thread](https://users.rust-lang.org/t/cli-how-to-return-clap-type-properly/23906) for some comments on using it, 
 * [How to get HTTPS for Rust Web App](https://medium.com/@steadylearner/how-to-get-https-for-rust-web-app-9ea3e58a9a22)
 * [Learning Rust via Advent of Code](https://www.forrestthewoods.com/blog/learning-rust-via-advent-of-code/)
+* [Learn Rust With Entirely Too Many Linked Lists](http://rust-unofficial.github.io/too-many-lists/)
