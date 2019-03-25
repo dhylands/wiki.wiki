@@ -4,3 +4,4 @@
 * [Learn To Loop The Python Way: Iterators And Generators Explained](https://hackaday.com/2018/09/19/learn-to-loop-the-python-way-iterators-and-generators-explained/)
 * [Thread Carefully: An Introduction To Concurrent Python](Thread Carefully: An Introduction To Concurrent Python)
 * [Using FTDI Chips With Python](https://hackaday.com/2018/12/19/using-ftdi-chips-with-python/)
+* [Structuring Your Project — The Hitchhiker's Guide to Python](https://docs.python-guide.org/writing/structure/)
