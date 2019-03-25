@@ -15,3 +15,4 @@ Misc
 * [Milling PCBs with cheap Chinese "desktop" CNC-router](https://forum.electricunicycle.org/topic/11205-milling-pcbs-with-cheap-chinese-desktop-cnc-router/)
 * [Making PCBs the RepRap way!](https://www.youtube.com/watch?v=sL0LZFcNaow)
 * [DIY Reflow Oven is Heavily Documented](https://hackaday.com/2019/03/10/diy-reflow-oven-is-heavily-documented/)
+* [Create Green, Soldermasked PCBs With Fritzing](https://hackaday.com/2019/03/22/create-green-soldermasked-pcbs-with-fritzing/)
