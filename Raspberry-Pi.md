@@ -9,6 +9,7 @@
 * [Hack My House: Running Raspberry Pi Without an SD Card](https://hackaday.com/2018/10/08/hack-my-house-running-raspberry-pi-without-an-sd-card/)
 * [This Raspberry Pi Is A Stereo Camera And So Much More](https://hackaday.com/2018/12/30/this-raspberry-pi-is-a-stereo-camera-and-so-much-more/)
 * [A New RISC-V-Based AI HAT for the Raspberry Pi From Seeed Studio](https://blog.hackster.io/a-new-risc-v-based-ai-hat-for-the-raspberry-pi-from-seeed-studio-6ca6ac5af7ce)
+* [Building a Raspberry Pi security camera with OpenCV](https://www.pyimagesearch.com/2019/03/25/building-a-raspberry-pi-security-camera-with-opencv/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
