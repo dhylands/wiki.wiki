@@ -13,6 +13,7 @@
 * [The Best Laptop Gets Even Better - 3D Printed expansion bay for ThinkPad](https://hackaday.com/2018/11/24/the-best-laptop-gets-even-better/)
 * [OpenSCAD Gives You Parametric Boxes](https://hackaday.com/2019/03/11/openscad-gives-you-parametric-boxes/)
 * [A 3D Printed Blooming Rose For (Next) Valentines Day](https://hackaday.com/2019/03/17/a-3d-printed-blooming-rose-for-next-valentines-day/)
+* [Monitor Your 3D Printer with Node-RED and Tasker](https://hackaday.com/2019/03/27/monitor-your-3d-printer-with-node-red-and-tasker/)
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
