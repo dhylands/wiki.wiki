@@ -56,3 +56,4 @@
 * [An Unmanned Ground Vehicle, Compatable With An Arduino](https://hackaday.com/2018/10/02/an-unmanned-ground-vehicle-compatable-with-an-arduino/)
 * [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
 * [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
+* [A Pet Robot, Just Like Boston Dynamics Makes](https://hackaday.com/2019/03/30/a-pet-robot-just-like-boston-dynamics-makes/)
