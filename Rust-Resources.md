@@ -57,3 +57,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [How to get HTTPS for Rust Web App](https://medium.com/@steadylearner/how-to-get-https-for-rust-web-app-9ea3e58a9a22)
 * [Learning Rust via Advent of Code](https://www.forrestthewoods.com/blog/learning-rust-via-advent-of-code/)
 * [Learn Rust With Entirely Too Many Linked Lists](http://rust-unofficial.github.io/too-many-lists/)
+* [Explained: How does async work in Rust?](https://dev.to/gruberb/explained-how-does-async-work-in-rust-46f8)
