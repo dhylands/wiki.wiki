@@ -2,6 +2,9 @@
 * [PCB Via Calculator](http://circuitcalculator.com/wordpress/2006/03/12/pcb-via-calculator/)
 * [Hardware Reverse Engineering](https://twitter.com/oshpark/status/995783392649150464?s=12)
 
+PCB Milling Machines
+* [Ciqoid](https://cirqoid.com/collections/machine) - Video showing [PCB prototyping with Cirqoid machine](https://youtu.be/VWi9GUzY1fY)
+* [ZippyRobotics](https://www.zippyrobotics.com/)
 
 Misc
 * [Scotty Allen’s PCB Fab Tour is Like Willy Wonka’s for Hardware Geeks](https://hackaday.com/2018/06/12/scotty-allens-pcb-fab-tour-is-like-willy-wonkas-for-hardware-geeks/)
