@@ -8,3 +8,4 @@ Resources related to building a Pick and Place machine.
 * [Modular Feeders For SMD Component Tape](https://hackaday.com/2019/01/06/modular-feeders-for-smd-component-tape/)
 * [Youtube video showing SMT flow](https://youtu.be/he4YR9ZPBNM)
 * [Homemade SMD Pick and Place Machine - complete cycle](https://youtu.be/CRSLbo_8nTQ)
+* [Pick and Place For Toys](https://hackaday.com/2019/04/13/pick-and-place-for-toys/)
