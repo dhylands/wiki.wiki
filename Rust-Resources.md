@@ -58,3 +58,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Learning Rust via Advent of Code](https://www.forrestthewoods.com/blog/learning-rust-via-advent-of-code/)
 * [Learn Rust With Entirely Too Many Linked Lists](http://rust-unofficial.github.io/too-many-lists/)
 * [Explained: How does async work in Rust?](https://dev.to/gruberb/explained-how-does-async-work-in-rust-46f8)
+* YouTube video [The What and How of Futures and async/await in Rust](https://www.youtube.com/watch?v=9_3krAQtD2k&feature=youtu.be)
