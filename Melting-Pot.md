@@ -18,4 +18,6 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Introductory Go Programming Tutorial](https://www.linuxjournal.com/content/introductory-go-programming-tutorial)
 * [Online SVG image converter](https://image.online-convert.com/convert-to-svg)
 
+
 * [Everything You Wanted To Know About Building A Shipping Container Home](https://makezine.com/2019/04/10/everything-you-wanted-to-know-about-building-a-shipping-container-home/)
+* [Cast Aluminium Becomes A Machine Tool](https://hackaday.com/2019/04/20/cast-aluminium-becomes-a-machine-tool/) - Making a shaper
