@@ -33,3 +33,5 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Versatile multimeter made with Arduino Nano](https://blog.arduino.cc/2019/02/12/versatile-multimeter-made-with-arduino-nano/)
 * [Collect woodshop dust automatically with Arduino](https://blog.arduino.cc/2019/02/25/collect-woodshop-dust-automatically-with-arduino/)
 * [A USB MUXer, For All Your Programming Needs](https://hackaday.com/2019/03/20/a-usb-muxer-for-all-your-programming-needs/)
+* [How To Solder: A Beginner’s Guide](https://www.makerspaces.com/how-to-solder/)
+* [Make: Skillbuilder: Learn to Solder](https://www.youtube.com/watch?v=v4D_Rdp1uh8)
