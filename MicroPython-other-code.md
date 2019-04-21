@@ -7,6 +7,14 @@
 * [Code On Your Phone With CircuitPython Editor](https://hackaday.com/2019/01/10/code-on-your-phone-with-circuitpython-editor/)
 * [LittlevGL Brings GUI Tools to Micropython](https://hackaday.com/2019/02/28/littlevgl-brings-gui-tools-to-micropython/) and [Micropython + LittlevGL](https://blog.littlevgl.com/2019-02-20/micropython-bindings)
 
+Stubs for Micropython modules
+* [Generate documentation for pyboard API from C files.](https://github.com/micropython/micropython/blob/master/tools/gendoc.py) - Maybe could be modified to make stubs as well.
+* [Stub Generator](https://github.com/Josverl/micropython-stubber)
+* [Dummy pyb module](https://github.com/dastultz/micropython-pyb/tree/master/lib)
+* [Collection of stubs](https://gist.github.com/nmz787/771774b5ceae4cedf257e336e3006352)
+* There are a bunch of micropython modules which have been ported to cpython: [Search](https://pypi.org/search/?q=micropython-cpython) These originate from: [pfalcon's micropython-lib](https://github.com/pfalcon/micropython-lib)
+* [VSCode issue for adding embedded python support](https://github.com/Microsoft/vscode-python/issues/5098)
+
 Code for writing option bytes
 ```python
 import stm
