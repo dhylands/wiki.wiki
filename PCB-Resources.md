@@ -20,3 +20,4 @@ Misc
 * [DIY Reflow Oven is Heavily Documented](https://hackaday.com/2019/03/10/diy-reflow-oven-is-heavily-documented/)
 * [Create Green, Soldermasked PCBs With Fritzing](https://hackaday.com/2019/03/22/create-green-soldermasked-pcbs-with-fritzing/)
 * [Stuck Designing Two-Layer PCBs? Give Four Layers a Try!](https://hackaday.com/2019/03/27/stuck-designing-two-layer-pcbs-give-four-layers-a-try/)
+* [Advanced DIY PCB with a 3D Printer](https://www.youtube.com/watch?v=6ipcdhXetHY)
