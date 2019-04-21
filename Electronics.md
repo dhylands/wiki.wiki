@@ -35,3 +35,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A USB MUXer, For All Your Programming Needs](https://hackaday.com/2019/03/20/a-usb-muxer-for-all-your-programming-needs/)
 * [How To Solder: A Beginner’s Guide](https://www.makerspaces.com/how-to-solder/)
 * [Make: Skillbuilder: Learn to Solder](https://www.youtube.com/watch?v=v4D_Rdp1uh8)
+* [A Breadboard Power Supply That’s More Universal Than Most](https://hackaday.com/2019/04/20/a-breadboard-power-supply-thats-more-universal-than-most/) or [Prototype 3](https://hackaday.io/project/164700-open-power-prototype-3)
