@@ -21,3 +21,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 
 * [Everything You Wanted To Know About Building A Shipping Container Home](https://makezine.com/2019/04/10/everything-you-wanted-to-know-about-building-a-shipping-container-home/)
 * [Cast Aluminium Becomes A Machine Tool](https://hackaday.com/2019/04/20/cast-aluminium-becomes-a-machine-tool/) - Making a shaper
+* [Reading data from a Xiaomi Bluetooth Temperature/Humidity sensor using an ESP32](http://educ8s.tv/esp32-xiaomi-hack/)
