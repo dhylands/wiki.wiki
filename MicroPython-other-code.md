@@ -6,7 +6,7 @@
 * [A collection of microbit components](https://github.com/rhubarbdog/microbit-component/)
 * [Code On Your Phone With CircuitPython Editor](https://hackaday.com/2019/01/10/code-on-your-phone-with-circuitpython-editor/)
 * [LittlevGL Brings GUI Tools to Micropython](https://hackaday.com/2019/02/28/littlevgl-brings-gui-tools-to-micropython/) and [Micropython + LittlevGL](https://blog.littlevgl.com/2019-02-20/micropython-bindings)
-
+* [Sensor fusion calculating yaw, pitch and roll from the outputs of motion tracking devices](https://github.com/micropython-IMU/micropython-fusion)
 Python IDEs
 * [Thonny](https://github.com/thonny/thonny)
 
