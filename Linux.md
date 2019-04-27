@@ -12,3 +12,8 @@
 * [gotop: Graphical System Monitor For The Command Line](https://www.linuxuprising.com/2019/01/gotop-graphical-system-monitor-for.html)
 * [How to Create a VPN Tunnel with Wireguard](https://www.linux.org/threads/how-to-create-a-vpn-tunnel-with-wireguard.21496/)
 * [ODrive (Open Drive) - Google Drive GUI Client For Linux](https://www.2daygeek.com/odrive-open-drive-google-drive-gui-client-for-linux/)
+* [Linux ip Command with Examples](https://linuxize.com/post/linux-ip-command/)
+* [HTTPie - A Modern Command Line HTTP Client For Curl And Wget Alternative](https://www.2daygeek.com/httpie-curl-wget-alternative-http-client-linux/)
+* [How to Use Linux Screen Command With Examples](https://linux4one.com/how-to-use-linux-screen-command-with-examples/)
+* [ps_mem Shows Per-Program Memory Usage On Linux](https://www.linuxuprising.com/2019/04/psmem-shows-per-program-memory-usage-on.html)
+* [Four Methods To Check The Default Gateway Or Router IP Address In Linux?](Four Methods To Check The Default Gateway Or Router IP Address In Linux?)
