@@ -36,3 +36,5 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [How To Solder: A Beginner’s Guide](https://www.makerspaces.com/how-to-solder/)
 * [Make: Skillbuilder: Learn to Solder](https://www.youtube.com/watch?v=v4D_Rdp1uh8)
 * [A Breadboard Power Supply That’s More Universal Than Most](https://hackaday.com/2019/04/20/a-breadboard-power-supply-thats-more-universal-than-most/) or [Prototype 3](https://hackaday.io/project/164700-open-power-prototype-3)
+* [Lessons from Running a Small-Scale Electronics Factory in my Guest Bedroom, part 1: Design](https://spun.io/2018/12/15/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-1-design/)
+* [Lessons from Running a Small-Scale Electronics Factory in my Guest Bedroom, part 2: Assembly](https://spun.io/2019/04/28/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-2-assembly/)
