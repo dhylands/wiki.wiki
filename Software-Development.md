@@ -1,6 +1,7 @@
 Articles about writing software.
 
 * [Enforcing Single Responsibility Principle in Python](https://sobolevn.me/2019/03/enforcing-srp)
+* A really good article on using mmap: [Use mmap with care](https://www.sublimetext.com/blog/articles/use-mmap-with-care)
 
 Programming Courses
 
