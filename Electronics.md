@@ -41,3 +41,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Embed with Elliot: Debounce your Noisy Buttons, Part I](https://hackaday.com/2015/12/09/embed-with-elliot-debounce-your-noisy-buttons-part-i/)
 * [Embed with Elliot: Debounce your Noisy Buttons, Part II](https://hackaday.com/2015/12/10/embed-with-elliot-debounce-your-noisy-buttons-part-ii/)
 * [A Guide to Debouncing, or, How to Debounce a Contact in Two Easy Pages, by Jack Ganssle](http://www.ganssle.com/debouncing.htm)
+* [hgTerm - A small Raspberry Pi terminal](https://hyperglitch.com/articles/hgterm)
