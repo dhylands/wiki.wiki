@@ -24,6 +24,7 @@
 * [PMW3901 Optical Flow Sensor](https://www.tindie.com/products/onehorse/pmw3901-optical-flow-sensor/)
 * [Open Source LIDAR Lets You Get Down To The Nitty Gritty](https://hackaday.com/2019/02/06/open-source-lidar-lets-you-get-down-to-the-nitty-gritty/)
 * [How to Interpret IMU Sensor Data for Dead-Reckoning: Rotation Matrix Creation](https://www.allaboutcircuits.com/technical-articles/how-to-interpret-IMU-sensor-data-dead-reckoning-rotation-matrix-creation)
+* [Wii Nunchuk Gets a Built-in Raspberry Pi Zero](https://hackaday.com/2019/05/13/wii-nunchuk-gets-a-built-in-raspberry-pi-zero/)
 
 ## Image Processing
 
@@ -60,3 +61,4 @@
 * [A Pet Robot, Just Like Boston Dynamics Makes](https://hackaday.com/2019/03/30/a-pet-robot-just-like-boston-dynamics-makes/)
 * [FPGA-based Controller for a Mobile Robot](https://arxiv.org/ftp/arxiv/papers/0908/0908.0221.pdf)
 * [3D Printed Tank Track Pops Together with Plastic BB for Hinge](https://hackaday.com/2019/04/20/3d-printed-tank-track-pops-together-with-plastic-bb-for-hinge/)
+* [Sawppy the Rover](https://hackaday.io/project/158208-sawppy-the-rover)
