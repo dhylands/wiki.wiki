@@ -42,3 +42,5 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Embed with Elliot: Debounce your Noisy Buttons, Part II](https://hackaday.com/2015/12/10/embed-with-elliot-debounce-your-noisy-buttons-part-ii/)
 * [A Guide to Debouncing, or, How to Debounce a Contact in Two Easy Pages, by Jack Ganssle](http://www.ganssle.com/debouncing.htm)
 * [hgTerm - A small Raspberry Pi terminal](https://hyperglitch.com/articles/hgterm)
+* [LED Panel Lamp Is A Great Way To Use Protoboard](https://hackaday.com/2019/05/13/led-panel-lamp-is-a-great-way-to-use-protoboard/)
+* [LED Jewelry Makes Neat Use Of Brass](https://hackaday.com/2019/05/13/led-jewelry-makes-neat-use-of-brass/)
