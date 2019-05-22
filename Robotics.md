@@ -26,6 +26,7 @@
 * [How to Interpret IMU Sensor Data for Dead-Reckoning: Rotation Matrix Creation](https://www.allaboutcircuits.com/technical-articles/how-to-interpret-IMU-sensor-data-dead-reckoning-rotation-matrix-creation)
 * [Wii Nunchuk Gets a Built-in Raspberry Pi Zero](https://hackaday.com/2019/05/13/wii-nunchuk-gets-a-built-in-raspberry-pi-zero/)
 * [The Kalman Filter Exposed](https://hackaday.com/2019/05/14/the-kalman-filter-exposed/)
+* [Fancy Filtering with the Teensy 3.6](http://circuitcellar.com/cc-blog/fancy-filtering-with-the-teensy-3-6/)
 
 ## Image Processing
 
