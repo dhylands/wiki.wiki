@@ -38,3 +38,6 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A Breadboard Power Supply That’s More Universal Than Most](https://hackaday.com/2019/04/20/a-breadboard-power-supply-thats-more-universal-than-most/) or [Prototype 3](https://hackaday.io/project/164700-open-power-prototype-3)
 * [Lessons from Running a Small-Scale Electronics Factory in my Guest Bedroom, part 1: Design](https://spun.io/2018/12/15/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-1-design/)
 * [Lessons from Running a Small-Scale Electronics Factory in my Guest Bedroom, part 2: Assembly](https://spun.io/2019/04/28/lessons-from-running-a-small-scale-electronics-factory-in-my-guest-bedroom-part-2-assembly/)
+* [Embed with Elliot: Debounce your Noisy Buttons, Part I](https://hackaday.com/2015/12/09/embed-with-elliot-debounce-your-noisy-buttons-part-i/)
+* [Embed with Elliot: Debounce your Noisy Buttons, Part II](https://hackaday.com/2015/12/10/embed-with-elliot-debounce-your-noisy-buttons-part-ii/)
+* [A Guide to Debouncing, or, How to Debounce a Contact in Two Easy Pages, by Jack Ganssle](http://www.ganssle.com/debouncing.htm)
