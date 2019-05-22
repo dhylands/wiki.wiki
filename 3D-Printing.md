@@ -42,3 +42,4 @@ Other
 * [Threading 3D Printed Parts: How to Use Heat-Set Inserts](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/)
 * [Threaded 3D Printed Part Comparison](https://hackaday.com/2019/03/26/threaded-3d-printed-part-comparison/)
 * [PrintRite Uses TensorFlow To Avoid Printing Catastrophies](https://hackaday.com/2019/03/03/printrite-uses-tensorflow-to-avoid-printing-catastrophies/)
+* [For Better Photogrammetry, Just Add A Donut](https://hackaday.com/2019/05/14/for-better-photogrammetry-just-add-a-donut/)
