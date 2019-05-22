@@ -25,6 +25,7 @@
 * [Open Source LIDAR Lets You Get Down To The Nitty Gritty](https://hackaday.com/2019/02/06/open-source-lidar-lets-you-get-down-to-the-nitty-gritty/)
 * [How to Interpret IMU Sensor Data for Dead-Reckoning: Rotation Matrix Creation](https://www.allaboutcircuits.com/technical-articles/how-to-interpret-IMU-sensor-data-dead-reckoning-rotation-matrix-creation)
 * [Wii Nunchuk Gets a Built-in Raspberry Pi Zero](https://hackaday.com/2019/05/13/wii-nunchuk-gets-a-built-in-raspberry-pi-zero/)
+* [The Kalman Filter Exposed](https://hackaday.com/2019/05/14/the-kalman-filter-exposed/)
 
 ## Image Processing
 
