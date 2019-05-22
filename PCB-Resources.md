@@ -22,3 +22,5 @@ Misc
 * [Stuck Designing Two-Layer PCBs? Give Four Layers a Try!](https://hackaday.com/2019/03/27/stuck-designing-two-layer-pcbs-give-four-layers-a-try/)
 * [Advanced DIY PCB with a 3D Printer](https://www.youtube.com/watch?v=6ipcdhXetHY)
 * [Upgraded Flex Shaft](https://www.youtube.com/watch?v=fXsttLB7GGI)
+* [PCB Laserprinter](https://youtu.be/4SNkzoOvoD8)
+* [Prototyping PCBs with Electrical Discharge Machining](https://hackaday.com/2019/05/13/prototyping-pcbs-with-electrical-discharge-machining/)
