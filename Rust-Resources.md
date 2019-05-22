@@ -62,3 +62,6 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [A web application completely in Rust](https://medium.com/@saschagrunert/a-web-application-completely-in-rust-6f6bdb6c4471)
 * [Lessons learned on writing web applications completely in Rust](https://medium.com/@saschagrunert/lessons-learned-on-writing-web-applications-completely-in-rust-2080d0990287)
 * [Rust parallelism for non-C/C++ developers](https://medium.com/nearprotocol/rust-parallelism-for-non-c-c-developers-ec23f48b7e56)
+* [Rust at speed — building a fast concurrent database](https://youtu.be/s19G6n0UjsM)
+* [Rust: A Language for the Next 40 Years - Carol Nichols](https://youtu.be/A3AdN7U24iU)
+* [blabaere/scaproust: Implementation of the nanomsg "Scalability Protocols" in rust.](https://github.com/blabaere/scaproust)
