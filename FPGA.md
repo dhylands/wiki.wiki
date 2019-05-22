@@ -18,3 +18,5 @@
 * [Open Source IDE for FPGAs as QtCreator Learns Verilog](https://hackaday.com/2018/12/29/open-source-ide-for-fpgas-as-qtcreator-learns-verilog/)
 * [How a Microcontroller Hiding in a USB Port Became an FPGA Hiding in the Same](https://hackaday.com/2018/12/25/how-a-microcontroller-hiding-in-a-usb-port-became-an-fpga-hiding-in-the-same/)
 * [81 Best FPGA Books of All Time](https://bookauthority.org/books/best-fpga-books)
+* [Maker Faire | Getting Started With FPGAs - Programmable Logic For Makers](https://makerfaire.com/maker/entry/69319/)
+
