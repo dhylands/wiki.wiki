@@ -19,4 +19,5 @@
 * [How a Microcontroller Hiding in a USB Port Became an FPGA Hiding in the Same](https://hackaday.com/2018/12/25/how-a-microcontroller-hiding-in-a-usb-port-became-an-fpga-hiding-in-the-same/)
 * [81 Best FPGA Books of All Time](https://bookauthority.org/books/best-fpga-books)
 * [Maker Faire | Getting Started With FPGAs - Programmable Logic For Makers](https://makerfaire.com/maker/entry/69319/)
+* [A Modular Logic Analyzer For FPGAs](https://hackaday.com/2019/05/26/a-modular-logic-analyzer-for-fpgas/)
 
