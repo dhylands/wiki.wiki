@@ -64,3 +64,4 @@
 * [FPGA-based Controller for a Mobile Robot](https://arxiv.org/ftp/arxiv/papers/0908/0908.0221.pdf)
 * [3D Printed Tank Track Pops Together with Plastic BB for Hinge](https://hackaday.com/2019/04/20/3d-printed-tank-track-pops-together-with-plastic-bb-for-hinge/)
 * [Sawppy the Rover](https://hackaday.io/project/158208-sawppy-the-rover)
+* [An Exhaustive Guide To Building 18650 Packs](https://hackaday.com/2019/06/12/an-exhaustive-guide-to-building-18650-packs/)
