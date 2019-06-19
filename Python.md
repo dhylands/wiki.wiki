@@ -5,3 +5,4 @@
 * [Thread Carefully: An Introduction To Concurrent Python](Thread Carefully: An Introduction To Concurrent Python)
 * [Using FTDI Chips With Python](https://hackaday.com/2018/12/19/using-ftdi-chips-with-python/)
 * [Structuring Your Project — The Hitchhiker's Guide to Python](https://docs.python-guide.org/writing/structure/)
+* [How to Build Command Line Interfaces in Python With argparse](https://realpython.com/command-line-interfaces-python-argparse/)
