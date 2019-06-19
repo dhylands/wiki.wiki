@@ -26,3 +26,4 @@ Misc
 * [PCB Laserprinter](https://youtu.be/4SNkzoOvoD8)
 * [Prototyping PCBs with Electrical Discharge Machining](https://hackaday.com/2019/05/13/prototyping-pcbs-with-electrical-discharge-machining/)
 * [Solder SMDs With A Pan O? Sand](https://hackaday.com/2019/06/05/solder-smds-with-a-pan-o-sand/)
+* [SOICbite: A Program/Debug Connector For An SOIC Test Clip](https://hackaday.com/2019/06/13/soicbite-a-program-debug-connector-for-an-soic-test-clip/)
