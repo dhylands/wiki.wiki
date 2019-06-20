@@ -5,3 +5,4 @@
 * [Getting started with Tmux](https://linuxize.com/post/getting-started-with-tmux/)
 * [Survey: Console Based Linux File Managers](https://www.linuxlinks.com/survey-console-based-linux-file-managers/)
 * [Reverse Engineering A Modern IP Camera](https://hackaday.com/2019/03/28/reverse-engineering-a-modern-ip-camera/)
+* [Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
