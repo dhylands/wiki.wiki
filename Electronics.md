@@ -46,3 +46,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [LED Jewelry Makes Neat Use Of Brass](https://hackaday.com/2019/05/13/led-jewelry-makes-neat-use-of-brass/)
 * [glScopeClient: A Permissively-Licensed Remote Oscilloscope Utility](https://hackaday.com/2019/05/30/glscopeclient-a-permissively-licensed-remote-oscilloscope-utility/)
 * [An Open Source Multimeter](https://hackaday.com/2019/06/20/finally-an-open-source-multimeter/)
+* [3D Printed Buttons, Printed As A Single Unit](https://hackaday.com/2019/07/06/3d-printed-buttons-printed-as-a-single-unit/)
