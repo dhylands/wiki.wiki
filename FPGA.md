@@ -20,4 +20,4 @@
 * [81 Best FPGA Books of All Time](https://bookauthority.org/books/best-fpga-books)
 * [Maker Faire | Getting Started With FPGAs - Programmable Logic For Makers](https://makerfaire.com/maker/entry/69319/)
 * [A Modular Logic Analyzer For FPGAs](https://hackaday.com/2019/05/26/a-modular-logic-analyzer-for-fpgas/)
-
+* [Bringing FPGA Development To The Masses](https://hackaday.com/2019/07/05/bringing-fpga-development-to-the-masses/)
