@@ -28,3 +28,4 @@ Misc
 * [Solder SMDs With A Pan O? Sand](https://hackaday.com/2019/06/05/solder-smds-with-a-pan-o-sand/)
 * [SOICbite: A Program/Debug Connector For An SOIC Test Clip](https://hackaday.com/2019/06/13/soicbite-a-program-debug-connector-for-an-soic-test-clip/)
 * [A Complete Desktop PCB Etching Station](https://hackaday.com/2019/07/07/a-complete-desktop-pcb-etching-station/)
+* [A Drop-In Controller Replacement For Commercial Reflow Ovens](https://hackaday.com/2019/07/11/a-drop-in-controller-replacement-for-commercial-reflow-ovens/) - in particular the T-962A infrared oven.
