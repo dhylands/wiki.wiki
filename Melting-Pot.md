@@ -25,3 +25,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [How To Build A Small Metal Furnace At Home](https://hackaday.com/2019/05/04/how-to-build-a-small-metal-furnace-at-home/)
 * [A Microwave Kiln, From Scratch](https://hackaday.com/2019/07/20/a-microwave-kiln-from-scratch/)
 * [CSS Grid Generator](https://cssgrid-generator.netlify.com/)
+* [Use A Digital Key To Deter Lockpicking](https://hackaday.com/2019/07/19/use-a-digital-key-to-deter-lockpicking/)
