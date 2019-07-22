@@ -31,6 +31,7 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Open Source Firmware for a Cheap Programmable Power Supply](https://hackaday.com/2017/03/07/open-source-firmware-for-a-cheap-programmable-power-supply/)
 * [Make your own digital power supply with Arduino](https://blog.arduino.cc/2019/02/25/make-your-own-digital-power-supply-with-arduino/)
 * [Versatile multimeter made with Arduino Nano](https://blog.arduino.cc/2019/02/12/versatile-multimeter-made-with-arduino-nano/)
+* [Create A Low-Cost, High-Accuracy LCR Meter With An STM32 MCU](https://hackaday.com/2019/07/20/create-a-low-cost-high-accuracy-lcr-meter-with-an-stm32-mcu/)
 * [Collect woodshop dust automatically with Arduino](https://blog.arduino.cc/2019/02/25/collect-woodshop-dust-automatically-with-arduino/)
 * [A USB MUXer, For All Your Programming Needs](https://hackaday.com/2019/03/20/a-usb-muxer-for-all-your-programming-needs/)
 * [How To Solder: A Beginner’s Guide](https://www.makerspaces.com/how-to-solder/)
