@@ -23,4 +23,5 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Cast Aluminium Becomes A Machine Tool](https://hackaday.com/2019/04/20/cast-aluminium-becomes-a-machine-tool/) - Making a shaper
 * [Reading data from a Xiaomi Bluetooth Temperature/Humidity sensor using an ESP32](http://educ8s.tv/esp32-xiaomi-hack/)
 * [How To Build A Small Metal Furnace At Home](https://hackaday.com/2019/05/04/how-to-build-a-small-metal-furnace-at-home/)
+* [A Microwave Kiln, From Scratch](https://hackaday.com/2019/07/20/a-microwave-kiln-from-scratch/)
 * [CSS Grid Generator](https://cssgrid-generator.netlify.com/)
