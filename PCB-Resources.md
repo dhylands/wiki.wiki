@@ -5,6 +5,7 @@
 PCB Milling Machines
 * [Ciqoid](https://cirqoid.com/collections/machine) - Video showing [PCB prototyping with Cirqoid machine](https://youtu.be/VWi9GUzY1fY)
 * [ZippyRobotics](https://www.zippyrobotics.com/)
+* [Desk-Sized CNC Engraver Does The Job](https://hackaday.com/2019/07/23/desk-sized-cnc-engraver-does-the-job/)
 
 Misc
 * [Scotty Allen’s PCB Fab Tour is Like Willy Wonka’s for Hardware Geeks](https://hackaday.com/2018/06/12/scotty-allens-pcb-fab-tour-is-like-willy-wonkas-for-hardware-geeks/)
