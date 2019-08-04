@@ -13,3 +13,4 @@
 * [hathach/tinyusb: An open source cross-platform USB stack for embedded system](https://github.com/hathach/tinyusb)
 * [Reverse Engineering Cyclic Redundancy Codes](https://hackaday.com/2019/06/27/reverse-engineering-cyclic-redundancy-codes/)
 * [The V Programming Language: Vain Or Virtuous?](https://hackaday.com/2019/07/23/the-v-programming-language-vain-or-virtuous/)
+* [I've been writing ring buffers wrong all these years](https://www.snellman.net/blog/archive/2016-12-13-ring-buffers/)
