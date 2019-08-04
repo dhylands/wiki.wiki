@@ -21,3 +21,4 @@
 * [Maker Faire | Getting Started With FPGAs - Programmable Logic For Makers](https://makerfaire.com/maker/entry/69319/)
 * [A Modular Logic Analyzer For FPGAs](https://hackaday.com/2019/05/26/a-modular-logic-analyzer-for-fpgas/)
 * [Bringing FPGA Development To The Masses](https://hackaday.com/2019/07/05/bringing-fpga-development-to-the-masses/)
+* [A New KiCAD Tutorial Hits The Scene](https://hackaday.com/2019/07/29/a-new-kicad-tutorial-hits-the-scene/)
