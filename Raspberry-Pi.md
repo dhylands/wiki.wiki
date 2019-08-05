@@ -11,6 +11,7 @@
 * [A New RISC-V-Based AI HAT for the Raspberry Pi From Seeed Studio](https://blog.hackster.io/a-new-risc-v-based-ai-hat-for-the-raspberry-pi-from-seeed-studio-6ca6ac5af7ce)
 * [Building a Raspberry Pi security camera with OpenCV](https://www.pyimagesearch.com/2019/03/25/building-a-raspberry-pi-security-camera-with-opencv/)
 * [Give Your Raspberry Pi SD Card a Break: Log to RAM](https://hackaday.com/2019/04/08/give-your-raspberry-pi-sd-card-a-break-log-to-ram/)
+* [High Performance Stereo Computer Vision For The Raspberry Pi](https://hackaday.com/2019/08/03/high-performance-stereo-computer-vision-for-the-raspberry-pi/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
