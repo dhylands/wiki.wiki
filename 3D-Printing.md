@@ -16,6 +16,7 @@
 * [Monitor Your 3D Printer with Node-RED and Tasker](https://hackaday.com/2019/03/27/monitor-your-3d-printer-with-node-red-and-tasker/)
 * [Cellphone 3D scanner](https://www.thingiverse.com/thing:1830324)
 * [Add A Microscope To Your 3D Printer](https://hackaday.com/2019/08/03/add-a-microscope-to-your-3d-printer/)
+* [5 awesome tools with a 3D printer that will help you](https://youtu.be/lu0akKwBSwg)
 
 Raise 3D
 * [Dual Fan Holder Extruder Head](https://grabcad.com/library/raise3d-n2-dual-fan-holder-extruder-head-1)
