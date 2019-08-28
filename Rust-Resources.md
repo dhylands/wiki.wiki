@@ -65,3 +65,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Rust at speed — building a fast concurrent database](https://youtu.be/s19G6n0UjsM)
 * [Rust: A Language for the Next 40 Years - Carol Nichols](https://youtu.be/A3AdN7U24iU)
 * [blabaere/scaproust: Implementation of the nanomsg "Scalability Protocols" in rust.](https://github.com/blabaere/scaproust)
+* [cargo eval - create rust scripts](https://github.com/reitermarkus/cargo-eval)
