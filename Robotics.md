@@ -67,3 +67,4 @@
 * [Sawppy the Rover](https://hackaday.io/project/158208-sawppy-the-rover)
 * [An Exhaustive Guide To Building 18650 Packs](https://hackaday.com/2019/06/12/an-exhaustive-guide-to-building-18650-packs/)
 * [Bringing Pro-Level Data Recording To RC Racing](https://hackaday.com/2019/08/04/bringing-pro-level-data-recording-to-rc-racing/)
+* [3D Printed Rover Enjoys Long Walks On The Beach](https://hackaday.com/2019/08/27/3d-printed-rover-enjoys-long-walks-on-the-beach/)
