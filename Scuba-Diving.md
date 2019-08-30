@@ -8,3 +8,5 @@ I recently got my "Open Water" certification. This page contains links related t
 
 * [Mike Ball Dive Expeditions August 2010 (Part 1 of 2)](https://www.youtube.com/watch?v=KhQ6xfjErNA)
 * [Mike Ball Dive Expeditions August 2010 (Part 2 of 2)](https://www.youtube.com/watch?v=FLQH0vuC_OU)
+
+* [Underwater magnifying glass](https://diving-magnifying-glass.com/en/product/underwater-magnifying-glass/) - I haven't used this, just saving the link for future reference.
