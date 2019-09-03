@@ -11,3 +11,4 @@ I recently got my "Open Water" certification. This page contains links related t
 
 * [Underwater magnifying glass](https://diving-magnifying-glass.com/en/product/underwater-magnifying-glass/) - I haven't used this, just saving the link for future reference.
 * Another option for magnifying is to use a plastic sheet magnifier. Held at arms length about a foot from the target apparently works well. This be very inexpensive to try. Perhaps something like [this](https://www.amazon.ca/Fresnel-Magnifier-Sheet-Power-Magnification/dp/B00VUH3QIK/)
+* [The Best Dive Computers of 2019](https://artofscubadiving.com/best-dive-computers/)
