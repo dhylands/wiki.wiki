@@ -8,6 +8,7 @@
 * [LittlevGL Brings GUI Tools to Micropython](https://hackaday.com/2019/02/28/littlevgl-brings-gui-tools-to-micropython/) and [Micropython + LittlevGL](https://blog.littlevgl.com/2019-02-20/micropython-bindings)
 * [Sensor fusion calculating yaw, pitch and roll from the outputs of motion tracking devices](https://github.com/micropython-IMU/micropython-fusion)
 * [USBHub](https://github.com/CapableRobot/CapableRobot_USBHub_Driver) Code for the [Programmable USB Hub](https://www.crowdsupply.com/capable-robot-components/programmable-usb-hub) from Crowd Supply. Of note is that includes some bridge software allowing the host to use I2C commands from the host to talk to peripherals attached to the USB Hub.
+* [Micropython And C Play Together Better](https://hackaday.com/2019/08/31/micropython-and-c-play-together-better/)
 
 Python IDEs
 * [Thonny](https://github.com/thonny/thonny)
