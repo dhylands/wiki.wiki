@@ -48,3 +48,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [glScopeClient: A Permissively-Licensed Remote Oscilloscope Utility](https://hackaday.com/2019/05/30/glscopeclient-a-permissively-licensed-remote-oscilloscope-utility/)
 * [An Open Source Multimeter](https://hackaday.com/2019/06/20/finally-an-open-source-multimeter/)
 * [3D Printed Buttons, Printed As A Single Unit](https://hackaday.com/2019/07/06/3d-printed-buttons-printed-as-a-single-unit/)
+* [Portable Workbench](https://hackaday.io/project/9098/gallery#b71609293f12fe37738206bae4ff6556)
