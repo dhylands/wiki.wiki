@@ -28,3 +28,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Use A Digital Key To Deter Lockpicking](https://hackaday.com/2019/07/19/use-a-digital-key-to-deter-lockpicking/)
 * [Debug Superpowers Bring An STM32 Back From The Dead](https://hackaday.com/2019/08/26/debug-superpowers-bring-an-stm32-back-from-the-dead/)
 * [Open Source Smart Smoker Brings The Heat (Slowly)](https://hackaday.com/2019/09/04/open-source-smart-smoker-brings-the-heat-slowly/)
+* [Modified Tombstone Welder Contains A Host Of Hacks](https://hackaday.com/2019/09/12/modified-tombstone-welder-contains-a-host-of-hacks/)
