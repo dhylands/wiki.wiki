@@ -74,3 +74,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Brave new I/O](https://blog.japaric.io/brave-new-io/)
 * [A serial port implementation for tokio](https://github.com/berkowski/tokio-serial)
 * [How to minimize Rust binary size](https://github.com/johnthagen/min-sized-rust)
+* [ripgrep recursively searches directories for a regex pattern](https://github.com/BurntSushi/ripgrep)
