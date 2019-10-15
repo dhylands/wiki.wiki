@@ -77,4 +77,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [ripgrep recursively searches directories for a regex pattern](https://github.com/BurntSushi/ripgrep)
 * [Asynchronous Rust](https://rust-lang.github.io/async-book/)
 * [async-std](https://book.async.rs/)
-
+* [Graphical Debugging with Embedded Rust](https://ferrous-systems.com/blog/graphical-embedded-rust-debugging/)
