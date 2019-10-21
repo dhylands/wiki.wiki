@@ -78,3 +78,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Asynchronous Rust](https://rust-lang.github.io/async-book/)
 * [async-std](https://book.async.rs/)
 * [Graphical Debugging with Embedded Rust](https://ferrous-systems.com/blog/graphical-embedded-rust-debugging/)
+* [Learn Rust With Entirely Too Many Linked Lists](https://cglab.ca/~abeinges/blah/too-many-lists/book/)
