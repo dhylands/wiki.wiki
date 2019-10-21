@@ -31,3 +31,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [Modified Tombstone Welder Contains A Host Of Hacks](https://hackaday.com/2019/09/12/modified-tombstone-welder-contains-a-host-of-hacks/)
 * [weatherstack: an Amazing Weather API](https://davidwalsh.name/weatherstack-an-amazing-weather-api)
 * [Homemade silicon O-rings and tubing](https://www.instructables.com/id/Homemade-silicone-O-rings-and-tubing/)
+* [Working Remotely With Mobile Internet](https://xscapers.com/working-remotely-mobile-internet/)
