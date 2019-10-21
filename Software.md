@@ -16,3 +16,4 @@
 * [I've been writing ring buffers wrong all these years](https://www.snellman.net/blog/archive/2016-12-13-ring-buffers/)
 * [jwilm/alacritty: A cross-platform, GPU-accelerated terminal emulator](https://github.com/jwilm/alacritty)
 * [Frequency Counting A Different Way](https://hackaday.com/2019/09/12/frequency-counting-a-different-way/)
+* [Customizing Xiaomi ARM Cortex-M Firmware](https://hackaday.com/2019/10/19/customizing-xiaomi-arm-cortex-m-firmware/)
