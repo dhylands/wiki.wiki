@@ -1,0 +1,1 @@
+* [Accessible USB: Developing Low-Cost USB Tools](https://greatscottgadgets.com/slides/making-usb-accessible-teardown-2019.pdf)
