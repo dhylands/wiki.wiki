@@ -32,3 +32,4 @@ This is my collection of stuff that UI haven't decided where to put yet.
 * [weatherstack: an Amazing Weather API](https://davidwalsh.name/weatherstack-an-amazing-weather-api)
 * [Homemade silicon O-rings and tubing](https://www.instructables.com/id/Homemade-silicone-O-rings-and-tubing/)
 * [Working Remotely With Mobile Internet](https://xscapers.com/working-remotely-mobile-internet/)
+* [Password Management](https://github.com/lrvick/security-token-docs/blob/master/Use_Cases/Password_Mangement.md)
