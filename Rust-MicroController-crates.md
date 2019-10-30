@@ -24,5 +24,4 @@ And not necessarily microcontroller specific, but often used in a microcontrolle
 And some other interesting links:
 
 * [Writing an OS in Rust](https://os.phil-opp.com/)
-
 * [Rust on the nRF series of microcontrollers](https://github.com/nrf-rs)
