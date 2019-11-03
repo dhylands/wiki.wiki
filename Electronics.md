@@ -50,3 +50,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [3D Printed Buttons, Printed As A Single Unit](https://hackaday.com/2019/07/06/3d-printed-buttons-printed-as-a-single-unit/)
 * [Portable Workbench](https://hackaday.io/project/9098/)
 * [Soldering Your Own Soldering Iron](https://hackaday.com/2019/10/06/soldering-your-own-soldering-iron/)
+* [Router Rebooter Without The Effort](https://hackaday.com/2019/11/02/router-rebooter-without-the-effort/)
