@@ -81,3 +81,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Learn Rust With Entirely Too Many Linked Lists](https://cglab.ca/~abeinges/blah/too-many-lists/book/)
 * [Async-await on stable Rust!](https://blog.rust-lang.org/2019/11/07/Async-await-stable.html)
 * [Getting Started with Rust](https://matthewjberger.xyz/rust/Getting-Started-With-Rust/)
+* [How Swift Achieved Dynamic Linking Where Rust Couldn't](https://gankra.github.io/blah/swift-abi/)
