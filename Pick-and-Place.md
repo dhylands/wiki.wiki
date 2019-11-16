@@ -10,3 +10,4 @@ Resources related to building a Pick and Place machine.
 * [Homemade SMD Pick and Place Machine - complete cycle](https://youtu.be/CRSLbo_8nTQ)
 * [Pick and Place For Toys](https://hackaday.com/2019/04/13/pick-and-place-for-toys/)
 * [Boarditto — Desktop Pick and Place Machine](https://www.boarditto.com/)
+* [SMD Component Magazines](https://hackaday.io/project/168275-smd-component-magazines)
