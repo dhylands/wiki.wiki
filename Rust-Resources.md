@@ -82,3 +82,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Async-await on stable Rust!](https://blog.rust-lang.org/2019/11/07/Async-await-stable.html)
 * [Getting Started with Rust](https://matthewjberger.xyz/rust/Getting-Started-With-Rust/)
 * [How Swift Achieved Dynamic Linking Where Rust Couldn't](https://gankra.github.io/blah/swift-abi/)
+* [A simple TCP client and server application: echo](https://riptutorial.com/rust/example/4404/a-simple-tcp-client-and-server-application--echo)
