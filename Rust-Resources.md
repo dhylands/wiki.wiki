@@ -86,3 +86,5 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Rust Error Handling Survey](https://blog.yoshuawuyts.com/error-handling-survey/)
 * [Neat Rust Tricks: Passing Rust Closures to C](https://blog.seantheprogrammer.com/neat-rust-tricks-passing-rust-closures-to-c)
 * [Building and Deploying a Rust library on iOS](https://mozilla.github.io/firefox-browser-architecture/experiments/2017-09-06-rust-on-ios.html)
+* [How to Build and Run the Compiler](https://rust-lang.github.io/rustc-guide/building/how-to-build-and-run.html)
+* [Rust on mobile](https://github.com/mtak-/rust-on-mobile/blob/master/examples/ios/example01.md)
