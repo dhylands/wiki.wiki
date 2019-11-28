@@ -85,3 +85,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [A simple TCP client and server application: echo](https://riptutorial.com/rust/example/4404/a-simple-tcp-client-and-server-application--echo)
 * [Rust Error Handling Survey](https://blog.yoshuawuyts.com/error-handling-survey/)
 * [Neat Rust Tricks: Passing Rust Closures to C](https://blog.seantheprogrammer.com/neat-rust-tricks-passing-rust-closures-to-c)
+* [Building and Deploying a Rust library on iOS](https://mozilla.github.io/firefox-browser-architecture/experiments/2017-09-06-rust-on-ios.html)
