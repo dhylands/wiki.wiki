@@ -48,3 +48,4 @@ Other
 * [PrintRite Uses TensorFlow To Avoid Printing Catastrophies](https://hackaday.com/2019/03/03/printrite-uses-tensorflow-to-avoid-printing-catastrophies/)
 * [For Better Photogrammetry, Just Add A Donut](https://hackaday.com/2019/05/14/for-better-photogrammetry-just-add-a-donut/)
 * [3D Print Your Own Thermal Insert Press](https://hackaday.com/2019/10/01/3d-print-your-own-thermal-insert-press/)
+* [Manual Mesh Bed Levelling For 3D Printers](https://hackaday.com/2019/12/01/manual-mesh-bed-levelling-for-3d-printers/)
