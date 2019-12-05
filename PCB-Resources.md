@@ -32,3 +32,4 @@ Misc
 * [A Drop-In Controller Replacement For Commercial Reflow Ovens](https://hackaday.com/2019/07/11/a-drop-in-controller-replacement-for-commercial-reflow-ovens/) - in particular the T-962A infrared oven.
 * [Another Way To Make PCBs At Home](https://hackaday.com/2019/08/27/another-way-to-make-pcbs-at-home/)
 * [These Tips Make Assembling A Few Hundred PCBs Easier](https://hackaday.com/2019/09/12/these-tips-make-assembling-a-few-hundred-pcbs-easier/)
+* [What's the deal with square traces on PCBs?](https://hackaday.com/2019/06/26/whats-the-deal-with-square-traces-on-pcbs/)
