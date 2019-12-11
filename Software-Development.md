@@ -10,3 +10,7 @@ Programming Courses
 GDB
 
 * [Colourify backtrace output in GDB with Python API](https://github.com/daskol/gdb-colour-filter)
+
+Misc
+
+* [File Systems For Tiny Devices](https://hackaday.com/2019/12/07/file-systems-for-tiny-devices/)
