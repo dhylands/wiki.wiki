@@ -49,3 +49,4 @@ Other
 * [For Better Photogrammetry, Just Add A Donut](https://hackaday.com/2019/05/14/for-better-photogrammetry-just-add-a-donut/)
 * [3D Print Your Own Thermal Insert Press](https://hackaday.com/2019/10/01/3d-print-your-own-thermal-insert-press/)
 * [Manual Mesh Bed Levelling For 3D Printers](https://hackaday.com/2019/12/01/manual-mesh-bed-levelling-for-3d-printers/)
+* [More 3D Printed Gadgets for Woodworking: 15 Steps (with Pictures)](https://www.instructables.com/id/More-3D-Printed-Gadgets-for-Woodworking/)
