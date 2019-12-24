@@ -16,4 +16,5 @@
 * [HTTPie - A Modern Command Line HTTP Client For Curl And Wget Alternative](https://www.2daygeek.com/httpie-curl-wget-alternative-http-client-linux/)
 * [How to Use Linux Screen Command With Examples](https://linux4one.com/how-to-use-linux-screen-command-with-examples/)
 * [ps_mem Shows Per-Program Memory Usage On Linux](https://www.linuxuprising.com/2019/04/psmem-shows-per-program-memory-usage-on.html)
-* [Four Methods To Check The Default Gateway Or Router IP Address In Linux?](Four Methods To Check The Default Gateway Or Router IP Address In Linux?)
+* [Four Methods To Check The Default Gateway Or Router IP Address In Linux?](https://www.2daygeek.com/check-find-default-gateway-or-router-ip-address-in-linux/)
+* [Linux Fu: WSL Tricks Blur The Windows/Linux Line](https://hackaday.com/2019/12/23/linux-fu-wsl-tricks-blur-the-windows-linux-line/)
