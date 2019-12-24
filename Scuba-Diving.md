@@ -14,3 +14,4 @@ I recently got my "Open Water" certification. This page contains links related t
 * [The Best Dive Computers of 2019](https://artofscubadiving.com/best-dive-computers/)
 * [Guide to Scuba Diving Panama](https://artofscubadiving.com/scuba-diving-panama/)
 * [Magic Oceans Dive Resort](https://magicoceans.online/)
+* [Diving With An Unlimited Air Supply](https://hackaday.com/2019/12/21/diving-with-an-unlimited-air-supply/)
