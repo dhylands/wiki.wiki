@@ -19,6 +19,7 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Build Your Own Portable Arduino Soldering Iron](https://hackaday.com/2018/07/09/build-your-own-portable-arduino-soldering-iron/)
 * [Charging USB-C Devices Off Of LiPo Battery Packs](https://hackaday.com/2018/07/14/charging-usb-c-devices-off-of-lipo-battery-packs/)
 * [EEVblog #1114 – NEW TS80 USB Soldering Iron Review](https://www.eevblog.com/2018/08/11/eevblog-1114-new-ts80-usb-soldering-iron-review/)
+* [Adding USB-C To The TS100, But Not How You Think](https://hackaday.com/2019/12/26/adding-usb-c-to-the-ts100-but-not-how-you-think/)
 * [The Wonderful World of USB Type-C](https://hackaday.com/2018/08/17/the-wonderful-world-of-usb-type-c/)
 * [Barcode Scanner for Onion Omega](https://onion.io/2bt-iot-barcode-scanner)
 * [The Fifty Cent USB Chip](https://hackaday.com/2018/10/03/new-part-day-the-fifty-cent-usb-chip/)
