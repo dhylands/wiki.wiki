@@ -15,3 +15,4 @@ I recently got my "Open Water" certification. This page contains links related t
 * [Guide to Scuba Diving Panama](https://artofscubadiving.com/scuba-diving-panama/)
 * [Magic Oceans Dive Resort](https://magicoceans.online/)
 * [Diving With An Unlimited Air Supply](https://hackaday.com/2019/12/21/diving-with-an-unlimited-air-supply/)
+* [5 Caves 5 Graves](http://mauidiving.com/dive-packages/5-caves-5-graves/) a dive package in Maui
