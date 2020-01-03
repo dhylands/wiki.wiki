@@ -90,3 +90,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Rust on mobile](https://github.com/mtak-/rust-on-mobile/blob/master/examples/ios/example01.md)
 * [A History of HTML Parsing at Cloudflare: Part 2](https://blog.cloudflare.com/html-parsing-2/) - a really interesting article. Also links to other interesting rust articles at the bottom.
 * [readrust](https://readrust.net/)
+* [rustup component availability by date](https://rust-lang.github.io/rustup-components-history/x86_64-unknown-linux-gnu.html)
