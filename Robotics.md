@@ -69,3 +69,4 @@
 * [Bringing Pro-Level Data Recording To RC Racing](https://hackaday.com/2019/08/04/bringing-pro-level-data-recording-to-rc-racing/)
 * [3D Printed Rover Enjoys Long Walks On The Beach](https://hackaday.com/2019/08/27/3d-printed-rover-enjoys-long-walks-on-the-beach/)
 * [Super Easy Small Robot Wheels](https://hackaday.com/2019/12/19/super-easy-small-robot-wheels/)
+* [FET Based Motor Driver Is Better Than L298N](https://hackaday.com/2019/12/29/fet-based-motor-driver-is-better-than-l298n/)
