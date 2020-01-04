@@ -25,3 +25,4 @@ And some other interesting links:
 
 * [Writing an OS in Rust](https://os.phil-opp.com/)
 * [Rust on the nRF series of microcontrollers](https://github.com/nrf-rs)
+* [Rewriting m4vgalib in Rust](http://cliffle.com/blog/m4vga-in-rust/)
