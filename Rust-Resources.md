@@ -92,3 +92,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [readrust](https://readrust.net/)
 * [rustup component availability by date](https://rust-lang.github.io/rustup-components-history/x86_64-unknown-linux-gnu.html)
 * [Rust Database Connectivity (RDBC)](https://andygrove.io/2020/01/rust-database-connectivity-rdbc/)
+* [From Zero to main(): Bare metal Rust](https://interrupt.memfault.com/blog/zero-to-main-rust-1)
