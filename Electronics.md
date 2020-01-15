@@ -52,3 +52,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Portable Workbench](https://hackaday.io/project/9098/)
 * [Soldering Your Own Soldering Iron](https://hackaday.com/2019/10/06/soldering-your-own-soldering-iron/)
 * [Router Rebooter Without The Effort](https://hackaday.com/2019/11/02/router-rebooter-without-the-effort/)
+* [Build an SMT Reflow Oven Controller](https://circuitcellar.com/research-design-hub/build-an-smt-reflow-oven-controller/)
