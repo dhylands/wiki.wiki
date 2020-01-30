@@ -1,0 +1,1 @@
+* [Serial Framing Protocol](https://github.com/BaroboRobotics/libsfp/wiki/Serial-Framing-Protocol) - a nice protocol for sending framed data over some type of serial-like link.
