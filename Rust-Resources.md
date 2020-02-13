@@ -99,3 +99,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Memory safe DMA transfers](https://blog.japaric.io/safe-dma/)
 * [clang - the Clang C, C++, and Objective-C compiler — Clang 11 documentation](https://clang.llvm.org/docs/CommandGuide/clang.html#code-generation-options)
 * [Robots, embedded Rust, $2,350 keyboards, and Iranian P/E ratios](https://tinyletter.com/kevinlynagh/letters/robots-embedded-rust-2-350-keyboards-and-iranian-p-e-ratios)
+* [Expanding rust macros](https://github.com/dtolnay/cargo-expand)
