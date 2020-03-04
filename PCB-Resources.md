@@ -34,3 +34,4 @@ Misc
 * [These Tips Make Assembling A Few Hundred PCBs Easier](https://hackaday.com/2019/09/12/these-tips-make-assembling-a-few-hundred-pcbs-easier/)
 * [What's the deal with square traces on PCBs?](https://hackaday.com/2019/06/26/whats-the-deal-with-square-traces-on-pcbs/)
 * [Tidy Board Rework Uses Flex PCBs, No Wires](https://hackaday.com/2019/12/17/tidy-board-rework-uses-flex-pcbs-no-wires/)
+* [Guide: Why Etch A PCB When You Can Mill?](https://hackaday.com/2018/01/04/guide-why-etch-when-you-can-mill/)
