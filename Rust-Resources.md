@@ -101,3 +101,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Robots, embedded Rust, $2,350 keyboards, and Iranian P/E ratios](https://tinyletter.com/kevinlynagh/letters/robots-embedded-rust-2-350-keyboards-and-iranian-p-e-ratios)
 * [Expanding rust macros](https://github.com/dtolnay/cargo-expand)
 * [Cross Compiling Rust for the Raspberry Pi](https://chacin.dev/blog/cross-compiling-rust-for-the-raspberry-pi/)
+* [A look into ways to implement and share data with interrupt handlers in Rust](https://therealprof.github.io/blog/interrupt-comparison/)
