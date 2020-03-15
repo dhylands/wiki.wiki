@@ -103,3 +103,4 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [Cross Compiling Rust for the Raspberry Pi](https://chacin.dev/blog/cross-compiling-rust-for-the-raspberry-pi/)
 * [A look into ways to implement and share data with interrupt handlers in Rust](https://therealprof.github.io/blog/interrupt-comparison/)
 * [async/await on embedded Rust](https://ferrous-systems.com/blog/async-on-embedded/)
+* [Crate publishing guidelines and tips](https://blog.wnut.pw/2020/03/12/crate-publishing-guidelines-and-tips/)
