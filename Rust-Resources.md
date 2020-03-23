@@ -128,3 +128,4 @@ impl fmt::Display for ApiClientError {
     }
 }
 ```
+from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-errors-after-description-deprecation/39828/2)
