@@ -104,3 +104,27 @@ Read: https://users.rust-lang.org/t/how-low-level-is-rust/18034/50 for some good
 * [A look into ways to implement and share data with interrupt handlers in Rust](https://therealprof.github.io/blog/interrupt-comparison/)
 * [async/await on embedded Rust](https://ferrous-systems.com/blog/async-on-embedded/)
 * [Crate publishing guidelines and tips](https://blog.wnut.pw/2020/03/12/crate-publishing-guidelines-and-tips/)
+
+* Dealing with rust errors now that Description is gone:
+```rust
+#[derive(Debug)]
+pub enum ApiClientError {
+    HTTPRequestError(reqwest::Error),
+}
+
+impl Error for ApiClientError {}
+
+impl From<reqwest::Error> for ApiClientError {
+    fn from(err: reqwest::Error) -> APIClientError {
+        APIClientError::HTTPRequestError(err)
+    }
+}
+
+impl fmt::Display for ApiClientError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match *self {
+            APIClientError::HTTPRequestError(ref err) => err.fmt(f),
+        }
+    }
+}
+```
