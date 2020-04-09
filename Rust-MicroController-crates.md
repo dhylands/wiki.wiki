@@ -27,3 +27,7 @@ And some other interesting links:
 * [Rust on the nRF series of microcontrollers](https://github.com/nrf-rs)
 * [Rewriting m4vgalib in Rust](http://cliffle.com/blog/m4vga-in-rust/)
 * [STM32L0 Rust Part 1 - Getting Started](https://craigjb.com/2019/12/31/stm32l0-rust/)
+* [Example of CDC UART loopback](https://github.com/jamesmunns/OtterPill-rs/blob/master/hello-f072/src/main.rs)
+* [USB Device](https://docs.rs/usb-device/0.2.5/usb_device/)
+* [Formatting is Unreasonably Expensive for Embedded Rust](https://jamesmunns.com/blog/fmt-unreasonably-expensive/)
+* [ufmt](https://github.com/japaric/ufmt)
