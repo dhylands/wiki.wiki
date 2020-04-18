@@ -132,3 +132,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * Rust Option/Result conversions:
 ![Rust Option/Result conversions](https://github.com/dhylands/wiki/blob/master/Pictures/Rust-Option-Result.jpg)
 * [libc written in rust](https://gitlab.redox-os.org/redox-os/relibc)
+* [Minimizing Rust Binary Size](https://github.com/johnthagen/min-sized-rust#optimize-libstd-with-xargo)
