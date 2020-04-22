@@ -57,3 +57,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A Simple Yet Feature-Packed Programmable DC Load](https://hackaday.com/2020/02/28/a-simple-yet-feature-packed-programmable-dc-load/)
 * [Tiny electronics lab](https://www.pinterest.ca/pin/835840012079161177/)
 * [3D Printed Breadboard Helper Makes Wiring Neater And Easier](https://hackaday.com/2020/02/23/3d-printed-breadboard-helper-makes-wiring-neater-and-easier/)
+* [USB-C Power Delivery for a JBC Soldering Handle](https://hackaday.com/2020/04/21/have-jbc-soldering-handle-will-usb-c-power-deliver/)
