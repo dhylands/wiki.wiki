@@ -134,3 +134,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [libc written in rust](https://gitlab.redox-os.org/redox-os/relibc)
 * [Minimizing Rust Binary Size](https://github.com/johnthagen/min-sized-rust#optimize-libstd-with-xargo)
 * Interesting blog post on [running python from within rust](https://blog.m-ou.se/writing-python-inside-rust-1/) using proc macros.
+* [Rust Tips & Tricks](https://mudit.blog/rust-tips-and-tricks/)
