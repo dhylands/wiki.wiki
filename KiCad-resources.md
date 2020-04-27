@@ -20,3 +20,4 @@ This is my collection of useful links related to KiCAD.
 * [Ask Hackaday: How Do You Draw Schematics?](https://hackaday.com/2019/03/19/ask-hackaday-how-do-you-draw-schematics/)
 * [A New KiCAD Tutorial Hits The Scene](https://hackaday.com/2019/07/29/a-new-kicad-tutorial-hits-the-scene/)
 * [DeepPCB Routes Your KiCAD PCBs](https://hackaday.com/2019/12/01/deeppcb-routes-your-kicad-pcbs/)
+* [KiCad Panelization Made Easy](https://hackaday.com/2020/04/25/kicad-panelization-made-easy/)
