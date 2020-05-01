@@ -19,3 +19,4 @@ And some board files maintained by others:
 | [OLIMEX_H405](https://github.com/rbalaster/Olimex-STM32-H405-Micropython) | Available from [Olimex](https://www.olimex.com/Products/ARM/ST/STM32-H405/) and other resellers for about 15 Euros. |
 | [VCC_GND_F407](https://github.com/mcauser/VCC_GND_F407) | Available on [AliEpxress](https://www.aliexpress.com/item/STM32F407VET6-Mini-version-of-the-core-board-STM32-minimum-system-version/32709285751.html) for about $12 US. |
 | [STBEE_F4MINI](https://github.com/forester3/STBee_F4mini) | A small form factor board. Unfortunately, the documentation is only in Japanese. |
+| [WEACT_F411CEU6](https://github.com/mcauser/WEACT_F411CEU6) | WeAct with STM32F411CEU6 |
