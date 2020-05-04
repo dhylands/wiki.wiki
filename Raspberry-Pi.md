@@ -12,6 +12,7 @@
 * [Building a Raspberry Pi security camera with OpenCV](https://www.pyimagesearch.com/2019/03/25/building-a-raspberry-pi-security-camera-with-opencv/)
 * [Give Your Raspberry Pi SD Card a Break: Log to RAM](https://hackaday.com/2019/04/08/give-your-raspberry-pi-sd-card-a-break-log-to-ram/)
 * [High Performance Stereo Computer Vision For The Raspberry Pi](https://hackaday.com/2019/08/03/high-performance-stereo-computer-vision-for-the-raspberry-pi/)
+* [A Raspberry Pi Video Intercom System](https://hackaday.com/2020/04/27/a-raspberry-pi-video-intercom-system/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
