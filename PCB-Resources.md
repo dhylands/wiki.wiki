@@ -37,3 +37,4 @@ Misc
 * [Tidy Board Rework Uses Flex PCBs, No Wires](https://hackaday.com/2019/12/17/tidy-board-rework-uses-flex-pcbs-no-wires/)
 * [Guide: Why Etch A PCB When You Can Mill?](https://hackaday.com/2018/01/04/guide-why-etch-when-you-can-mill/)
 * [Making PCBs With A Vinyl Cutter](https://hackaday.com/2020/04/01/making-pcbs-with-a-vinyl-cutter/)
+* [DarwinNE/FidoCadJ](https://github.com/DarwinNE/FidoCadJ): FidoCadJ is a free user-friendly vector graphic editor for MacOSX, Linux, Windows and Android. Not schematic capture but a schematic drawing program.
