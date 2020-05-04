@@ -4,3 +4,4 @@
 * [Reverse Engineered Media Controller From Car Is Best Friends With Android](https://hackaday.com/2018/06/04/reverse-engineered-media-controller-from-car-is-best-friends-with-android/)
 * [Track Everything, Everywhere with an IoT Barcode Scanner](https://hackaday.com/2018/08/15/track-everything-everywhere-with-an-iot-barcode-scanner/)
 * [Hacked Electric Toothbrush Defeats Locks With Ease](https://hackaday.com/2018/09/17/hacked-electric-toothbrush-defeats-locks-with-ease/)
+* [Instruction Set Hack For Protected Memory Access](https://hackaday.com/2020/04/27/instruction-set-hack-for-protected-memory-access/)
