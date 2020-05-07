@@ -2,4 +2,5 @@
 
 ## Organization
 
-* [Workshop Organizers](https://www.hobbyzone.pl/en/7-workshop-organizers/) - a variety of wooden organizer type products which appear to be laser cut.
+* [HobbyZone Workshop Organizers](https://www.hobbyzone.pl/en/7-workshop-organizers/) - a variety of wooden organizer type products which appear to be laser cut.
+* [HobbyZone benchtop organizer review](http://fantasygames.com.pl/hobbyzone-organizer-review/)
