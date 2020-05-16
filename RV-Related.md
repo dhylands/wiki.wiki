@@ -1,6 +1,7 @@
 ## Trailers
 
 * [Jay Flight SLX 7](https://www.jayco.com/products/travel-trailers/2020-jay-flight-slx-7-west/195rb/) can be towed by my flex
+* [RV Trailers that weigh 4500 pounds or less](https://blog.campingworld.com/rv-basics/finding-your-rv/travel-trailers-that-weigh-4500-pounds-or-less-that-are-perfect-for-families/)
 
 ## Van Life
 
