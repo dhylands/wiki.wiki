@@ -52,3 +52,4 @@ Other
 * [Manual Mesh Bed Levelling For 3D Printers](https://hackaday.com/2019/12/01/manual-mesh-bed-levelling-for-3d-printers/)
 * [More 3D Printed Gadgets for Woodworking: 15 Steps (with Pictures)](https://www.instructables.com/id/More-3D-Printed-Gadgets-for-Woodworking/)
 * [Collet Drill Stop](https://hackaday.com/2020/04/22/printed-it-collet-drill-stop/)
+* [Bricking Your 3D Printer, In A Good Way](https://hackaday.com/2020/05/20/bricking-your-3d-printer-in-a-good-way/)
