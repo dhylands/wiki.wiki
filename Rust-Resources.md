@@ -135,3 +135,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Minimizing Rust Binary Size](https://github.com/johnthagen/min-sized-rust#optimize-libstd-with-xargo)
 * Interesting blog post on [running python from within rust](https://blog.m-ou.se/writing-python-inside-rust-1/) using proc macros.
 * [Rust Tips & Tricks](https://mudit.blog/rust-tips-and-tricks/)
+* [Rust on a ATSAMD51](http://blakesmith.me/2020/05/20/rust-on-a-atsamd51.html)
