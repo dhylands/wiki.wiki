@@ -54,3 +54,4 @@ Other
 * [Collet Drill Stop](https://hackaday.com/2020/04/22/printed-it-collet-drill-stop/)
 * [Bricking Your 3D Printer, In A Good Way](https://hackaday.com/2020/05/20/bricking-your-3d-printer-in-a-good-way/)
 * [Bolt-On Clog Detection For Your 3D Printer](https://hackaday.com/2020/05/19/bolt-on-clog-detection-for-your-3d-printer/)
+* [Improving 3D Printed Supports With A Marker](https://hackaday.com/2020/05/27/improving-3d-printed-supports-with-a-marker/)
