@@ -31,3 +31,4 @@ And some other interesting links:
 * [USB Device](https://docs.rs/usb-device/0.2.5/usb_device/)
 * [Formatting is Unreasonably Expensive for Embedded Rust](https://jamesmunns.com/blog/fmt-unreasonably-expensive/)
 * [ufmt](https://github.com/japaric/ufmt)
+* [Getting Started With The STM32 Nucleo-F302R8 and Rust](https://blue42.net/code/rust/examples/embedded/nucleo-f30248/getting-started/post/)
