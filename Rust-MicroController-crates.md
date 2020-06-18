@@ -34,3 +34,4 @@ And some other interesting links:
 * [Getting Started With The STM32 Nucleo-F302R8 and Rust](https://blue42.net/code/rust/examples/embedded/nucleo-f30248/getting-started/post/)
 * [A modern, embedded debugging toolkit,
 written in Rust](https://probe.rs/)
+* [High Speed Probe which works with probe-rs](https://github.com/korken89/hs-probe)
