@@ -55,3 +55,4 @@ Other
 * [Bricking Your 3D Printer, In A Good Way](https://hackaday.com/2020/05/20/bricking-your-3d-printer-in-a-good-way/)
 * [Bolt-On Clog Detection For Your 3D Printer](https://hackaday.com/2020/05/19/bolt-on-clog-detection-for-your-3d-printer/)
 * [Improving 3D Printed Supports With A Marker](https://hackaday.com/2020/05/27/improving-3d-printed-supports-with-a-marker/)
+* [Print-in-Place Helping Hand Grabs A Hold Of Your PCB](https://hackaday.com/2020/06/17/print-in-place-helping-hand-grabs-a-hold-of-your-pcb/)
