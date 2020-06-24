@@ -24,3 +24,4 @@
 * [Chisel Away At FPGA Development](https://hackaday.com/2019/10/28/chisel-away-at-fpga-development/)
 * [Symbiflow Open Source FPGA Toolchain](https://hackaday.com/2019/11/01/symbiflow-open-source-fpga-toolchain/)
 * [David Williams Is “FPGA-Curious”](https://hackaday.com/2019/12/06/david-williams-is-fpga-curious/)
+* [TinyFPGA BX USB Serial](https://github.com/davidthings/tinyfpga_bx_usbserial)
