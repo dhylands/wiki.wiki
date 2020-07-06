@@ -60,3 +60,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [USB-C Power Delivery for a JBC Soldering Handle](https://hackaday.com/2020/04/21/have-jbc-soldering-handle-will-usb-c-power-deliver/)
 * [USB hub per-port power control](https://github.com/mvp/uhubctly)
 * [An Open Source Tool To Document Your Wiring](https://hackaday.com/2020/06/23/an-open-source-tool-to-document-your-wiring/)
+* [Custom Packet Sniffer Is A Great Way To Learn CAN](https://hackaday.com/2020/07/02/custom-packet-sniffer-is-a-great-way-to-learn-can/) Uses Arduino and an MCP2515.
