@@ -6,3 +6,4 @@
 * [Survey: Console Based Linux File Managers](https://www.linuxlinks.com/survey-console-based-linux-file-managers/)
 * [Reverse Engineering A Modern IP Camera](https://hackaday.com/2019/03/28/reverse-engineering-a-modern-ip-camera/)
 * [Bit Twiddling Hacks](https://graphics.stanford.edu/~seander/bithacks.html)
+* [ser2net](https://www.jpaul.me/2019/01/how-to-build-a-raspberry-pi-serial-console-server-with-ser2net/) - A network sever for serial ports.
