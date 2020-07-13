@@ -139,3 +139,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [stm32-dma-benchmark](https://github.com/yjh0502/stm32-dma-benchmark) - Looks like using DMA is faster than memcpy for transfers >= 32 bytes.
 * [Create Your Own Programming Language with Rust](https://createlang.rs/)
 * [Rust Zurich Meetup - Slide Decks](https://github.com/rust-zurichsee/meetups/)
+* [Tour of Rust](https://tourofrust.com/)
