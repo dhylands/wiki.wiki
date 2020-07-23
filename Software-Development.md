@@ -16,3 +16,4 @@ Misc
 * [File Systems For Tiny Devices](https://hackaday.com/2019/12/07/file-systems-for-tiny-devices/)
 * [A Compiler Writing Journey](https://github.com/DoctorWkt/acwj)
 * [Modern garbage collection: Part 2](https://blog.plan99.net/modern-garbage-collection-part-2-1c88847abcfd)
+* [Beyond Printf(): Better Logging Practices For Faster Debugging](https://hackaday.com/2020/07/21/beyond-printf-better-logging-practices-for-faster-debugging/)
