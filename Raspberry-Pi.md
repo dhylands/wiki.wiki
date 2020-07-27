@@ -13,6 +13,7 @@
 * [Give Your Raspberry Pi SD Card a Break: Log to RAM](https://hackaday.com/2019/04/08/give-your-raspberry-pi-sd-card-a-break-log-to-ram/)
 * [High Performance Stereo Computer Vision For The Raspberry Pi](https://hackaday.com/2019/08/03/high-performance-stereo-computer-vision-for-the-raspberry-pi/)
 * [A Raspberry Pi Video Intercom System](https://hackaday.com/2020/04/27/a-raspberry-pi-video-intercom-system/)
+* [A Complete Raspberry Pi Power Monitoring System](https://hackaday.com/2020/07/24/a-complete-raspberry-pi-power-monitoring-system/)
 * [Raspberry Pi 3 & 4 serial port usage](https://www.abelectronics.co.uk/kb/article/1035/raspberry-pi-3--4-and-zero-w-serial-port-usage)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
