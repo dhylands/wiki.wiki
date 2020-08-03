@@ -140,3 +140,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Create Your Own Programming Language with Rust](https://createlang.rs/)
 * [Rust Zurich Meetup - Slide Decks](https://github.com/rust-zurichsee/meetups/)
 * [Tour of Rust](https://tourofrust.com/)
+* [Rewritten in Rust: Modern Alternatives of Command-Line Tools](https://zaiste.net/posts/shell-commands-rust/)
