@@ -74,3 +74,4 @@
 * [FET Based Motor Driver Is Better Than L298N](https://hackaday.com/2019/12/29/fet-based-motor-driver-is-better-than-l298n/)
 * [Will's Robotic Adventures](http://www.will-moore.com/) - Will is from the Atlanta area
 * [Faze4 - 3D printed 6 axis robot arm](https://www.youtube.com/watch?v=ye37Mpj5qCQ)
+* [Scratch built Subnautica sub explores the pool](https://hackaday.com/2020/08/06/scratch-built-subnautica-sub-explores-the-pool/)
