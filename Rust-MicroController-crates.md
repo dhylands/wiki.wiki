@@ -36,3 +36,4 @@ And some other interesting links:
 written in Rust](https://probe.rs/)
 * [High Speed Probe which works with probe-rs](https://github.com/korken89/hs-probe)
 * [Ferrous Systems Basic & Advanced course material using the nrf52840](https://embedded-trainings.ferrous-systems.com/preparations.html)
+* [Knurling-rs](https://ferrous-systems.com/blog/knurling-rs/)
