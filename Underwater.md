@@ -1,0 +1,1 @@
+* [Nanomodem](https://forum.arduino.cc/index.php?action=dlattach;topic=493984.0;attach=221783) - An acoustic underwater modem. Can transmit 40 bits/sec
