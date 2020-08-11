@@ -141,3 +141,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Rust Zurich Meetup - Slide Decks](https://github.com/rust-zurichsee/meetups/)
 * [Tour of Rust](https://tourofrust.com/)
 * [Rewritten in Rust: Modern Alternatives of Command-Line Tools](https://zaiste.net/posts/shell-commands-rust/)
+* [Single Page Applications using Rust](http://www.sheshbabu.com/posts/rust-wasm-yew-single-page-application/)
