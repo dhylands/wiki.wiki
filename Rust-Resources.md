@@ -148,3 +148,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Linkme: safe cross-platform linker shenanigans](https://github.com/dtolnay/linkme)
 * [Rust Embedded Working Group](https://rust-embedded.github.io/blog/newsletter-24/)
 * [Learning Rust: The Compiler is your Friend](https://ferrous-systems.com/blog/the-compiler-is-your-friend/)
+* [probe-run, run embedded Rust apps like native apps](https://ferrous-systems.com/blog/probe-run/)
