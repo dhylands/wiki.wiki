@@ -149,3 +149,8 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Rust Embedded Working Group](https://rust-embedded.github.io/blog/newsletter-24/)
 * [Learning Rust: The Compiler is your Friend](https://ferrous-systems.com/blog/the-compiler-is-your-friend/)
 * [probe-run, run embedded Rust apps like native apps](https://ferrous-systems.com/blog/probe-run/)
+* [As above, so below: Bare metal Rust generics 1/2](https://www.ecorax.net/as-above-so-below-1/)
+* [My terminal became more Rusty](https://mahmoudashraf.dev/blog/my-terminal-became-more-rusty)
+* [defmt, a highly efficient Rust logging framework for embedded devices](https://ferrous-systems.com/blog/defmt/)
+
+
