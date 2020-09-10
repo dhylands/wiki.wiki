@@ -21,3 +21,4 @@ Projects
 | [Roman Numeral Wall Clock](https://www.zenziwerken.de/en/Clocks/Wallclock-Roman-Numerals) | A very nice project that can be done using CNC |
 
 * [Panel Cutting Lumber Cart](https://www.woodsmithplans.com/plan/panel-cutting-lumber-cart/) - From ShopNotes issue 99
+* [Measure 1024 Times, Cut Once](https://hackaday.com/2020/09/08/measure-1024-times-cut-once/) - A CNC fence for your table saw
