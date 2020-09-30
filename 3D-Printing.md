@@ -57,3 +57,4 @@ Other
 * [Improving 3D Printed Supports With A Marker](https://hackaday.com/2020/05/27/improving-3d-printed-supports-with-a-marker/)
 * [Print-in-Place Helping Hand Grabs A Hold Of Your PCB](https://hackaday.com/2020/06/17/print-in-place-helping-hand-grabs-a-hold-of-your-pcb/)
 * [IWings For The New Apple Power Adaptor](https://hackaday.com/2020/07/03/iwings-for-the-new-apple-power-adaptor/)
+* [3D Printed Hinges](https://hackspace.raspberrypi.org/articles/3d-printed-hinges)
