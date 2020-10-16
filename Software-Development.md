@@ -19,3 +19,4 @@ Misc
 * [Beyond Printf(): Better Logging Practices For Faster Debugging](https://hackaday.com/2020/07/21/beyond-printf-better-logging-practices-for-faster-debugging/)
 * [Zig is a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software.](https://ziglang.org/)
 * [Summarizing 12 months of reading papers – Alastair Reid – Researcher at Google](https://alastairreid.github.io/a-year-of-papers/)
+* [picolibc](https://keithp.com/picolibc/)
