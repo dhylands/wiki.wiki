@@ -65,3 +65,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [TinyPilot Provides KVM-over-IP, With Low Cost And Even Lower Latency](https://hackaday.com/2020/07/24/tinypilot-provides-kvm-over-ip-with-low-cost-and-even-lower-latency/)
 * [A Complete Raspberry Pi Power Monitoring System](https://hackaday.com/2020/07/24/a-complete-raspberry-pi-power-monitoring-system/)
 * [TinyProbe](https://hackaday.io/project/174795-tinyprobe) - Simple logic probe for 5V TTL and CMOS logic based on ATtiny13a.
+* [Practical IOT Microcontroller Trainer Rev 2.0 from Project: Blue Smoke Monster on Tindie](https://www.tindie.com/products/bluesmokemonster/practical-iot-microcontroller-trainer-rev-20/)
