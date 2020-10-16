@@ -75,3 +75,4 @@
 * [Will's Robotic Adventures](http://www.will-moore.com/) - Will is from the Atlanta area
 * [Faze4 - 3D printed 6 axis robot arm](https://www.youtube.com/watch?v=ye37Mpj5qCQ)
 * [Scratch built Subnautica sub explores the pool](https://hackaday.com/2020/08/06/scratch-built-subnautica-sub-explores-the-pool/) - [3D PRINTED RC Subnautica Cyclops SUBMARINE Part 1 - Internal Electronics and Dive System](https://www.youtube.com/watch?time_continue=2&v=qKDwGNWA61Y) - [RC 3D PRINTED Cyclops SUBMARINE Part 2 - Hull and Final Assembly](https://www.youtube.com/watch?v=FO-YKcTwEQQ)
+* [Aruna: An Open Source ROV For Affordable Research](https://hackaday.com/2020/10/07/aruna-an-open-source-rov-for-affordable-research/)
