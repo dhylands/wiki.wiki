@@ -63,6 +63,7 @@
 * [JPL's Open Source Build-It-Yourself Rover](https://opensourcerover.jpl.nasa.gov/)
 * [The Open Source Mars Rover, One Year Later](https://hackaday.com/2020/07/02/the-open-source-mars-rover-one-year-later/)
 * [V-REP Tutorial](https://docs.google.com/document/d/1tHB1hZu8u0hcTEbvmbT9SSZ5j29_jRql_ln1lufq7Jc/edit)
+* [CoppeliaSim](https://www.coppeliarobotics.com/)
 * [A Pet Robot, Just Like Boston Dynamics Makes](https://hackaday.com/2019/03/30/a-pet-robot-just-like-boston-dynamics-makes/)
 * [FPGA-based Controller for a Mobile Robot](https://arxiv.org/ftp/arxiv/papers/0908/0908.0221.pdf)
 * [3D Printed Tank Track Pops Together with Plastic BB for Hinge](https://hackaday.com/2019/04/20/3d-printed-tank-track-pops-together-with-plastic-bb-for-hinge/)
