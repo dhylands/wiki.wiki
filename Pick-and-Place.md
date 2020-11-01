@@ -12,3 +12,4 @@ Resources related to building a Pick and Place machine.
 * [Boarditto — Desktop Pick and Place Machine](https://www.boarditto.com/)
 * [SMD Component Magazines](https://hackaday.io/project/168275-smd-component-magazines)
 * [Open Source Pick And Place Has A $450 BOM Cost](https://hackaday.com/2020/05/11/open-source-pick-and-place-has-a-450-bom-cost/)
+* [Spare SMD Storage, With Stacking SMT Tape Reels](https://hackaday.com/2020/10/05/spare-smd-storage-with-stacking-smt-tape-reels/)
