@@ -67,3 +67,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [TinyProbe](https://hackaday.io/project/174795-tinyprobe) - Simple logic probe for 5V TTL and CMOS logic based on ATtiny13a.
 * [Practical IOT Microcontroller Trainer Rev 2.0 from Project: Blue Smoke Monster on Tindie](https://www.tindie.com/products/bluesmokemonster/practical-iot-microcontroller-trainer-rev-20/)
 * [Proprietary Lenses Are No Problem With This USB Adaptor](https://hackaday.com/2020/10/24/proprietary-lenses-are-no-problem-with-this-usb-adaptor/)
+* [Teaching A Pocket Logic Analyzer (Many) New Tricks](https://hackaday.com/2020/10/01/teaching-a-pocket-logic-analyzer-many-new-tricks/)
