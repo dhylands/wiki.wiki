@@ -152,5 +152,5 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [As above, so below: Bare metal Rust generics 1/2](https://www.ecorax.net/as-above-so-below-1/)
 * [My terminal became more Rusty](https://mahmoudashraf.dev/blog/my-terminal-became-more-rusty)
 * [defmt, a highly efficient Rust logging framework for embedded devices](https://ferrous-systems.com/blog/defmt/)
-
+* [Optional parameters in Rust](https://vidify.org/blog/rust-parameters/)
 
