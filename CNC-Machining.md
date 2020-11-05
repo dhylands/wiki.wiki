@@ -15,3 +15,4 @@ Misc
 * [Universal Interface Board Comes To The Rescue Of Bigger Projects](https://hackaday.com/2019/12/19/universal-interface-board-comes-to-the-rescue-of-bigger-projects/)
 * [3D Touch Probe](https://hackaday.io/project/168349-3d-touch-probe)
 * [Measure 1024 Times, Cut Once](https://hackaday.com/2020/09/08/measure-1024-times-cut-once/) - A CNC fence for your table saw
+* [Plastic Strips Protect Ball Screws On This Homebrew CNC Router](https://hackaday.com/2020/10/26/plastic-strips-protect-ball-screws-on-this-homebrew-cnc-router/)
