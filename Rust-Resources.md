@@ -153,4 +153,4 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [My terminal became more Rusty](https://mahmoudashraf.dev/blog/my-terminal-became-more-rusty)
 * [defmt, a highly efficient Rust logging framework for embedded devices](https://ferrous-systems.com/blog/defmt/)
 * [Optional parameters in Rust](https://vidify.org/blog/rust-parameters/)
-
+* [Learning Rust: OMG WTF RS – resources to help you get started with Rust](https://ferrous-systems.com/blog/omg-wtf-rs-resources-to-help-you-get-started-with-rust/)
