@@ -34,3 +34,4 @@ This is my collection of stuff that I haven't decided where to put yet.
 * [Working Remotely With Mobile Internet](https://xscapers.com/working-remotely-mobile-internet/)
 * [Password Management](https://github.com/lrvick/security-token-docs/blob/master/Use_Cases/Password_Mangement.md)
 * [Improved Mosquito Birth Control Causes Ripple Effect](https://hackaday.com/2020/10/01/improved-mosquito-birth-control-causes-ripple-effect/)
+* [The Perfect Portable Charger for All Your Apple Gadgets Is Here](https://debugger.medium.com/the-perfect-portable-charger-for-all-your-apple-gadgets-is-here-68fc4d0c4d60)
