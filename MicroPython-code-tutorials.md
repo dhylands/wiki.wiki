@@ -23,3 +23,7 @@
 ## C interfacing
 
 * [Examples showing interfacing MicroPython from C](https://github.com/MikeTeachman/MicroPython_ESP32_psRAM_LoBo_I2S/blob/master/MicroPython_BUILD/components/micropython/esp32/argument_examples.c)
+
+## Misc
+
+* [Awesome MicroPython](https://awesome-micropython.com/) - A curated list of awesome MicroPython libraries, frameworks, software and resources.
