@@ -21,3 +21,4 @@ Misc
 * [Summarizing 12 months of reading papers – Alastair Reid – Researcher at Google](https://alastairreid.github.io/a-year-of-papers/)
 * [picolibc](https://keithp.com/picolibc/)
 * [Learn Compilers Online From Cornell](https://hackaday.com/2020/12/16/learn-compilers-online-from-cornell/)
+* [BASH Template Promises Safer Scripts](https://hackaday.com/2020/12/17/bash-template-promises-safer-scripts/)
