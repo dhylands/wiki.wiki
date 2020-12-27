@@ -20,3 +20,4 @@ Misc
 * [Zig is a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software.](https://ziglang.org/)
 * [Summarizing 12 months of reading papers – Alastair Reid – Researcher at Google](https://alastairreid.github.io/a-year-of-papers/)
 * [picolibc](https://keithp.com/picolibc/)
+* [Learn Compilers Online From Cornell](https://hackaday.com/2020/12/16/learn-compilers-online-from-cornell/)
