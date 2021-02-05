@@ -157,3 +157,6 @@ from: [this discourse post](https://users.rust-lang.org/t/how-to-handle-custom-e
 * [Introduction - The Rust Performance Book](https://nnethercote.github.io/perf-book/)
 
 When invoking rustc, you can use `-Z print-link-args` to print out the arguments sent to the linker.
+
+* [Drogue Device is a new async-based actor framework for embedded rust](https://blog.drogue.io/introducing-drogue-device/)
+* [startup: Run Rust code "before main"](https://github.com/thomcc/startup)
