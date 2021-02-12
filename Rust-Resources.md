@@ -161,3 +161,4 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [Drogue Device is a new async-based actor framework for embedded rust](https://blog.drogue.io/introducing-drogue-device/)
 * [startup: Run Rust code "before main"](https://github.com/thomcc/startup)
 * [Rust is for Robotics](http://robotics.rs/)
+* [k: Kinematics library for rust-lang](https://github.com/openrr/k)
