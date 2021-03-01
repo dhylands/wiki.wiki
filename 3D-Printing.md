@@ -59,3 +59,4 @@ Other
 * [IWings For The New Apple Power Adaptor](https://hackaday.com/2020/07/03/iwings-for-the-new-apple-power-adaptor/)
 * [3D Printed Hinges](https://hackspace.raspberrypi.org/articles/3d-printed-hinges)
 * [Control Theory Spellcasting Banishes The 3D Printing Ghosts](https://hackaday.com/2020/12/24/control-theory-spellcasting-banishes-the-3d-printing-ghosts/)
+* [3D printing molds for making metal parts](https://learn.adafruit.com/metal-parts-from-3d-prints/)
