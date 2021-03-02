@@ -41,3 +41,4 @@ Misc
 * [Cheap Alternative Solvents For PCB Cleaning](https://hackaday.com/2020/04/29/cheap-alternative-solvents-for-pcb-cleaning/)
 * [Rivets for vias](http://fab.cba.mit.edu/classes/863.16/doc/tutorials/PCB_Rivets/)
 * [Who says solder paste stencils have to be CNC cut?](https://hackaday.com/2020/12/09/who-says-solder-paste-stencils-have-to-be-cnc-cut/)
+* [AOI By DIY](https://hackaday.com/2021/02/11/aoi-by-diy/)
