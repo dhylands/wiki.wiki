@@ -1,3 +1,4 @@
 * [Serial Framing Protocol](https://github.com/BaroboRobotics/libsfp/wiki/Serial-Framing-Protocol) - a nice protocol for sending framed data over some type of serial-like link.
 * [Unbricking A SEGGER J-Link V9 Debug Probe](https://hackaday.com/2020/12/30/unbricking-a-segger-j-link-v9-debug-probe/)
 * [The (Probably) Most Thoroughly Commented Linker Script For The SAM D21 MCU](https://hackaday.com/2021/01/19/the-probably-most-thoroughly-commented-linker-script-for-the-sam-d21-mcu/)
+* [Circle - Raspberry Pi C++ bare metal](https://github.com/rsta2/circle)
