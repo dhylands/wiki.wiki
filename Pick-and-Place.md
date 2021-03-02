@@ -14,3 +14,4 @@ Resources related to building a Pick and Place machine.
 * [Open Source Pick And Place Has A $450 BOM Cost](https://hackaday.com/2020/05/11/open-source-pick-and-place-has-a-450-bom-cost/)
 * [Spare SMD Storage, With Stacking SMT Tape Reels](https://hackaday.com/2020/10/05/spare-smd-storage-with-stacking-smt-tape-reels/)
 * [Teardown: Siemens 8mm SMD Parts Feeder](https://hackaday.com/2020/12/16/teardown-siemens-8mm-smd-parts-feeder/)
+* [Manual Pick And Place Turntable Makes Board Assembly Easier](https://hackaday.com/2021/02/03/manual-pick-and-place-turntable-makes-board-assembly-easier/)
