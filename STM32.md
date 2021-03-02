@@ -2,3 +2,5 @@
 * [Bare-Metal STM32: From Power-Up To Hello World](https://hackaday.com/2020/11/17/bare-metal-stm32-from-power-up-to-hello-world/)
 * [Blue Pill As A Nerdy Swiss Army Knife](https://hackaday.com/2020/11/22/blue-pill-as-a-nerdy-swiss-army-knife/)
 * [STM32 memory mapped I/O and linker scripts](https://hackaday.com/2020/12/23/bare-metal-stm32-exploring-memory-mapped-i-o-and-linker-scripts/)
+* [Extra memory for your F411 blackpill using Micropython](http://fightpc.blogspot.com/2021/02/extra-memory-for-your-f411-blackpill.html)
+* [Bare-Metal STM32: Universal, Asynchronous Communication With UARTs](https://hackaday.com/2021/01/08/bare-metal-stm32-universal-asynchronous-communication-with-uarts/)
