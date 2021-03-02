@@ -19,3 +19,4 @@
 * [Four Methods To Check The Default Gateway Or Router IP Address In Linux?](https://www.2daygeek.com/check-find-default-gateway-or-router-ip-address-in-linux/)
 * [Linux Fu: WSL Tricks Blur The Windows/Linux Line](https://hackaday.com/2019/12/23/linux-fu-wsl-tricks-blur-the-windows-linux-line/)
 * [Linux Fu: Stupid SSH Tricks](https://hackaday.com/2019/12/17/linux-fu-stupid-ssh-tricks/)
+* [The TTY demystified](https://www.linusakesson.net/programming/tty/)
