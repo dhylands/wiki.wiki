@@ -22,3 +22,4 @@ Misc
 * [picolibc](https://keithp.com/picolibc/)
 * [Learn Compilers Online From Cornell](https://hackaday.com/2020/12/16/learn-compilers-online-from-cornell/)
 * [BASH Template Promises Safer Scripts](https://hackaday.com/2020/12/17/bash-template-promises-safer-scripts/)
+* [How Uber Deals with Large iOS App Size | Uber Engineering Blog](https://eng.uber.com/how-uber-deals-with-large-ios-app-size/)
