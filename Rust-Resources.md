@@ -163,3 +163,4 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [Rust is for Robotics](http://robotics.rs/)
 * [k: Kinematics library for rust-lang](https://github.com/openrr/k)
 * [An introduction to programming in rust](https://medium.com/better-programming/an-introduction-to-programming-in-rust-76181db9665c)
+* [Rust Language Cheat Sheet](https://cheats.rs/)
