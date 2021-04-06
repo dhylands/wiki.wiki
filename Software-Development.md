@@ -11,6 +11,12 @@ GDB
 
 * [Colourify backtrace output in GDB with Python API](https://github.com/daskol/gdb-colour-filter)
 
+Reverse Engineering
+
+* [HackadayU: Reverse Engineering with Ghidra Class 1](https://www.youtube.com/watch?v=d4Pgi5XML8E&list=PL_tws4AXg7auglkFo6ZRoWGXnWL0FHAEi)
+* [Ghidra Used To Patch Fahrenheit Into An Air Quality Meter](https://hackaday.com/2021/02/15/ghidra-used-to-patch-fahrenheit-into-an-air-quality-meter/)
+* [Software Challenge’s Solution Shows Reverse Engineering In Action](https://hackaday.com/2021/02/16/software-challenges-solution-shows-reverse-engineering-in-action/)
+
 Misc
 
 * [File Systems For Tiny Devices](https://hackaday.com/2019/12/07/file-systems-for-tiny-devices/)
