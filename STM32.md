@@ -4,3 +4,4 @@
 * [STM32 memory mapped I/O and linker scripts](https://hackaday.com/2020/12/23/bare-metal-stm32-exploring-memory-mapped-i-o-and-linker-scripts/)
 * [Extra memory for your F411 blackpill using Micropython](http://fightpc.blogspot.com/2021/02/extra-memory-for-your-f411-blackpill.html)
 * [Bare-Metal STM32: Universal, Asynchronous Communication With UARTs](https://hackaday.com/2021/01/08/bare-metal-stm32-universal-asynchronous-communication-with-uarts/)
+* [Bare-Metal STM32: Please Mind The Interrupt Event](https://hackaday.com/2021/03/26/bare-metal-stm32-please-mind-the-interrupt-event/)
