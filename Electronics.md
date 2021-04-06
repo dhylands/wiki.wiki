@@ -72,3 +72,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Arduino Learns The Martial Arts With Nunchucks Input Device](https://hackaday.com/2021/01/26/arduino-learns-the-martial-arts-with-nunchucks-input-device/)
 * [Google-Inspired USB-PD Sniffer For The DIY Crowd](https://hackaday.com/2021/02/20/google-inspired-usb-pd-sniffer-for-the-diy-crowd/)
 * [A USB-PD Laptop Conversion In Extreme Detail.](https://hackaday.com/2021/02/03/a-usb-pd-laptop-conversion-in-extreme-detail/)
+* [A Deep Dive Into E-Ink Tag Hacking](https://hackaday.com/2021/03/28/a-deep-dive-into-e-ink-tag-hacking/)
