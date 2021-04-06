@@ -9,3 +9,4 @@
 * [Building a CLI for Firmware Projects using Invoke](https://interrupt.memfault.com/blog/building-a-cli-for-firmware-projects)
 * [Python GUI for Command Line programs](https://hackaday.com/2019/10/14/linux-fu-python-guis-for-command-line-programs-almost-instantly/)
 * [Learn How to Quickly Create UIs in Python](https://towardsdatascience.com/learn-how-to-quickly-create-uis-in-python-a97ae1394d5)
+* [How to learn python](https://hackr.io/blog/how-to-learn-python)
