@@ -78,3 +78,4 @@
 * [Scratch built Subnautica sub explores the pool](https://hackaday.com/2020/08/06/scratch-built-subnautica-sub-explores-the-pool/) - [3D PRINTED RC Subnautica Cyclops SUBMARINE Part 1 - Internal Electronics and Dive System](https://www.youtube.com/watch?time_continue=2&v=qKDwGNWA61Y) - [RC 3D PRINTED Cyclops SUBMARINE Part 2 - Hull and Final Assembly](https://www.youtube.com/watch?v=FO-YKcTwEQQ)
 * [Aruna: An Open Source ROV For Affordable Research](https://hackaday.com/2020/10/07/aruna-an-open-source-rov-for-affordable-research/)
 * [Self-Driving RC Truck Is A Master’s Thesis In Cybernetics And Robotics](https://hackaday.com/2020/10/31/self-driving-rc-truck-is-a-masters-thesis-in-cybernetics-and-robotics/)
+* [Robot Arm Achieves Amazing Accuracy With Just Servos](https://hackaday.com/2021/03/19/robot-arm-achieves-amazing-accuracy-with-just-servos/)
