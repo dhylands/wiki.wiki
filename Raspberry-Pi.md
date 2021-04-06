@@ -16,6 +16,7 @@
 * [A Complete Raspberry Pi Power Monitoring System](https://hackaday.com/2020/07/24/a-complete-raspberry-pi-power-monitoring-system/)
 * [Raspberry Pi 3 & 4 serial port usage](https://www.abelectronics.co.uk/kb/article/1035/raspberry-pi-3--4-and-zero-w-serial-port-usage)
 * [An Elegant Modular Enclosure System For The Raspberry Pi 4](https://hackaday.com/2020/09/28/an-elegant-modular-enclosure-system-for-the-raspberry-pi-4/)
+* [An AI-Free Way To Catch Wildlife On Camera](https://hackaday.com/2021/03/29/an-ai-free-way-to-catch-wildlife-on-camera/)
 
 ## Picture showing wire colors for connecting a serial console to the Raspberry Pi
 ![Serial Console](https://github.com/dhylands/wiki/raw/master/Pictures/Serial-Console.jpg)
