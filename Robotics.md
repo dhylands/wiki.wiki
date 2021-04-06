@@ -79,3 +79,4 @@
 * [Aruna: An Open Source ROV For Affordable Research](https://hackaday.com/2020/10/07/aruna-an-open-source-rov-for-affordable-research/)
 * [Self-Driving RC Truck Is A Master’s Thesis In Cybernetics And Robotics](https://hackaday.com/2020/10/31/self-driving-rc-truck-is-a-masters-thesis-in-cybernetics-and-robotics/)
 * [Robot Arm Achieves Amazing Accuracy With Just Servos](https://hackaday.com/2021/03/19/robot-arm-achieves-amazing-accuracy-with-just-servos/)
+* [Resilient AI Drone Packs It All In Under 250 Grams](https://hackaday.com/2021/03/15/resilient-ai-drone-packs-it-all-in-under-250-grams/)
