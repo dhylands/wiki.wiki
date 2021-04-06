@@ -29,6 +29,7 @@
 * [Fancy Filtering with the Teensy 3.6](http://circuitcellar.com/cc-blog/fancy-filtering-with-the-teensy-3-6/)
 * [Get a GPS fix in seconds using assisted GPS on a Raspberry Pi with a BerryGPS-GSM](http://ozzmaker.com/get-a-gps-fix-in-seconds-using-assisted-gps-on-a-raspberry-pi-with-a-berrygps-gsm/)
 * [A $100 box is the cheapest way we've seen to add LiDAR to cars](https://www.engadget.com/2020/01/07/velodyne-velabit-ces-2020/)
+* [Real Time Object Detection For $59](https://hackaday.com/2021/03/26/real-time-object-detection-for-59/)
 
 ## Image Processing
 
