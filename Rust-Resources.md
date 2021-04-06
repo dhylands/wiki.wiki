@@ -164,3 +164,6 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [k: Kinematics library for rust-lang](https://github.com/openrr/k)
 * [An introduction to programming in rust](https://medium.com/better-programming/an-introduction-to-programming-in-rust-76181db9665c)
 * [Rust Language Cheat Sheet](https://cheats.rs/)
+* [Rust error management: lessons learned](https://dev.to/somedood/generic-impl-blocks-are-kinda-like-macros-1aa0)
+* [Flott - Motion Control in Rust](https://flott-motion.org/)
+* [Last Month in Flott - March 2021 - Flott](https://flott-motion.org/news/last-month-in-flott-march-2021/)
