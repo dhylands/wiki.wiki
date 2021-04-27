@@ -167,3 +167,10 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [Rust error management: lessons learned](https://dev.to/somedood/generic-impl-blocks-are-kinda-like-macros-1aa0)
 * [Flott - Motion Control in Rust](https://flott-motion.org/)
 * [Last Month in Flott - March 2021 - Flott](https://flott-motion.org/news/last-month-in-flott-march-2021/)
+* [Rust and TUI: Building a command-line interface in Rust](https://blog.logrocket.com/rust-and-tui-building-a-command-line-interface-in-rust/)
+* [Using std in embedded Rust](https://timmmm.github.io/std-embedded-rust/index.html)
+* [The GPIO war: macro bunkers for typestate explosions (2) - cuervo](https://www.ecorax.net/macro-bunker-2/)
+* [Why Rust for Robots?](https://www.tangramvision.com/blog/why-rust-for-robots)
+* [Sylvain Kerkour - How to create small Docker images for Rust](https://kerkour.com/blog/rust-small-docker-image/)
+* [Pin and suffering - fasterthanli.me](https://fasterthanli.me/articles/pin-and-suffering)
+
