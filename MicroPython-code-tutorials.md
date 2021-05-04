@@ -27,3 +27,4 @@
 ## Misc
 
 * [Awesome MicroPython](https://awesome-micropython.com/) - A curated list of awesome MicroPython libraries, frameworks, software and resources.
+* [Setting up multiple virtual USB-Serial on the Raspberry Pi Pico](https://www.raspberrypi.org/forums/viewtopic.php?t=305834)
