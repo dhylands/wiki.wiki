@@ -23,3 +23,4 @@ Projects
 * [Panel Cutting Lumber Cart](https://www.woodsmithplans.com/plan/panel-cutting-lumber-cart/) - From ShopNotes issue 99
 * [Measure 1024 Times, Cut Once](https://hackaday.com/2020/09/08/measure-1024-times-cut-once/) - A CNC fence for your table saw
 * [ArduLift - Router Lift](http://www.liming.org/router/lift.html)
+* [A trip down the vacuum clamping rabbit hole](https://hackaday.com/2021/05/07/a-trip-down-the-vacuum-clamping-rabbit-hole/)
