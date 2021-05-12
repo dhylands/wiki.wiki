@@ -62,3 +62,4 @@ Other
 * [Control Theory Spellcasting Banishes The 3D Printing Ghosts](https://hackaday.com/2020/12/24/control-theory-spellcasting-banishes-the-3d-printing-ghosts/)
 * [3D printing molds for making metal parts](https://learn.adafruit.com/metal-parts-from-3d-prints/)
 * [Arduino 3D Wire Bending Machine](https://howtomechatronics.com/projects/arduino-3d-wire-bending-machine/)
+* [What To Expect From 3D Scanning, And How To Work With It](https://hackaday.com/2021/04/20/what-to-expect-from-3d-scanning-and-how-to-work-with-it/)
