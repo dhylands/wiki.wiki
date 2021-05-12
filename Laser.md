@@ -4,3 +4,4 @@
 * [CNC Panel Joinery Notebook](https://makezine.com/2012/04/13/cnc-panel-joinery-notebook/)
 * [40 Laser Cutter Projects To Take You From Beginner To Advanced](https://makezine.com/2019/04/15/40-laser-cutter-projects-to-take-you-from-beginner-to-advanced/)
 * [Lasercut Puzzlebox Is Safe-Cracking Fun](https://hackaday.com/2020/05/25/lasercut-puzzlebox-is-safe-cracking-fun/)
+* [Air Assist analysis reveals most effective - and quietest - methods](https://hackaday.com/2021/05/09/air-assist-analysis-reveals-most-effective-and-quietest-methods/)
