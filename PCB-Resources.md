@@ -42,3 +42,4 @@ Misc
 * [Rivets for vias](http://fab.cba.mit.edu/classes/863.16/doc/tutorials/PCB_Rivets/)
 * [Who says solder paste stencils have to be CNC cut?](https://hackaday.com/2020/12/09/who-says-solder-paste-stencils-have-to-be-cnc-cut/)
 * [AOI By DIY](https://hackaday.com/2021/02/11/aoi-by-diy/)
+* [Laser-Cut Solder Masks From Business Cards](https://hackaday.com/2021/04/09/laser-cut-solder-masks-from-business-cards/)
