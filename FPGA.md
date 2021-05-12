@@ -26,3 +26,4 @@
 * [David Williams Is “FPGA-Curious”](https://hackaday.com/2019/12/06/david-williams-is-fpga-curious/)
 * [TinyFPGA BX USB Serial](https://github.com/davidthings/tinyfpga_bx_usbserial)
 * [Write In PipelineC For FPGAs](https://hackaday.com/2020/08/16/write-in-pipelinec-for-fpgas/)
+* [Using Docker to sail through open-source Xilinx FPGA development](https://hackaday.com/2021/05/05/using-docker-to-sail-through-open-source-xilinx-fpga-development/)
