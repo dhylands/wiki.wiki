@@ -18,3 +18,4 @@ I recently got my "Open Water" certification. This page contains links related t
 * [5 Caves 5 Graves](http://mauidiving.com/dive-packages/5-caves-5-graves/) a dive package in Maui
 * [Swimmers Ear](https://www.scubaboard.com/community/threads/water-clogged-ears-several-days-after-diving.108635/)
 * [85 of the best tips on underwater photography for beginners](https://www.diverbliss.com/tips-on-underwater-photography-for-beginners/)
+* [A guide to the underwater relics in Okanagan Lake](https://infotel.ca/newsitem/a-guide-to-the-underwater-relics-in-okanagan-lake/it64086)
