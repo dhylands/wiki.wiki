@@ -173,4 +173,4 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [Why Rust for Robots?](https://www.tangramvision.com/blog/why-rust-for-robots)
 * [Sylvain Kerkour - How to create small Docker images for Rust](https://kerkour.com/blog/rust-small-docker-image/)
 * [Pin and suffering - fasterthanli.me](https://fasterthanli.me/articles/pin-and-suffering)
-
+* [Rust map files](http://ramblingfoo.blogspot.com/2019/06/how-to-generate-usable-map-file-for.html?m=1)
