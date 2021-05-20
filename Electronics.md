@@ -75,3 +75,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A Deep Dive Into E-Ink Tag Hacking](https://hackaday.com/2021/03/28/a-deep-dive-into-e-ink-tag-hacking/)
 * [A Useful Macro Pad For Microsoft Teams](https://hackaday.com/2021/04/20/a-useful-macro-pad-for-microsoft-teams/)
 * [Stepper Motor Analyzer Reveals All](https://hackaday.com/2021/04/23/stepper-motor-analyzer-reveals-all/)
+* [Pool Temperature Monitor Mollifies Fortunate But Frustrated Children](https://hackaday.com/2021/05/02/pool-temperature-monitor-mollifies-fortunate-but-frustrated-children/)
