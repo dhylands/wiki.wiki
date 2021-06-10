@@ -71,3 +71,4 @@ write_option(o)
 o = read_option(OPTION_F4)
 print(hex(o))
 ```
+* [Micropython .mpy decompiler](https://github.com/gpdaniels/spike-prime/tree/master/decompiler)
