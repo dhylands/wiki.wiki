@@ -174,3 +174,9 @@ When invoking rustc, you can use `-Z print-link-args` to print out the arguments
 * [Sylvain Kerkour - How to create small Docker images for Rust](https://kerkour.com/blog/rust-small-docker-image/)
 * [Pin and suffering - fasterthanli.me](https://fasterthanli.me/articles/pin-and-suffering)
 * [Rust map files](http://ramblingfoo.blogspot.com/2019/06/how-to-generate-usable-map-file-for.html?m=1)
+
+Free Resources for Beginners
+* [Ferrous Teching Material](https://ferrous-systems.github.io/teaching-material/)
+* [Tour of Rust](https://tourofrust.com/index.html)
+* [Rustlings](https://github.com/rust-lang/rustlings)
+* [rust-unofficial/patterrns](https://github.com/rust-unofficial/patterns) - A catalogie of Rust design patterns, anti-patterns, and idioms.
