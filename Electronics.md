@@ -76,3 +76,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A Useful Macro Pad For Microsoft Teams](https://hackaday.com/2021/04/20/a-useful-macro-pad-for-microsoft-teams/)
 * [Stepper Motor Analyzer Reveals All](https://hackaday.com/2021/04/23/stepper-motor-analyzer-reveals-all/)
 * [Pool Temperature Monitor Mollifies Fortunate But Frustrated Children](https://hackaday.com/2021/05/02/pool-temperature-monitor-mollifies-fortunate-but-frustrated-children/)
+* [Silicon Jumpers](https://hackaday.com/2021/06/23/silicon-jumpers-make-this-wire-free-breadboard-programmable/)
