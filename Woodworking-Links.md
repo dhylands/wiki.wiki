@@ -24,3 +24,4 @@ Projects
 * [Measure 1024 Times, Cut Once](https://hackaday.com/2020/09/08/measure-1024-times-cut-once/) - A CNC fence for your table saw
 * [ArduLift - Router Lift](http://www.liming.org/router/lift.html)
 * [A trip down the vacuum clamping rabbit hole](https://hackaday.com/2021/05/07/a-trip-down-the-vacuum-clamping-rabbit-hole/)
+* [Thin Stock Jig](https://www.finewoodworking.com/2008/05/21/rip-thin-stock-with-a-push-sled)
