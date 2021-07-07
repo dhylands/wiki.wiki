@@ -78,3 +78,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [Pool Temperature Monitor Mollifies Fortunate But Frustrated Children](https://hackaday.com/2021/05/02/pool-temperature-monitor-mollifies-fortunate-but-frustrated-children/)
 * [Silicon Jumpers](https://hackaday.com/2021/06/23/silicon-jumpers-make-this-wire-free-breadboard-programmable/)
 * [Check Soil Moisture At A Glance With This Useful Display](https://hackaday.com/2021/06/18/check-soil-moisture-at-a-glance-with-this-useful-display/)
+* [12V Uninterruptible Power Supply](https://www.hackster.io/dilshan-jayakody/12v-uninterruptible-power-supply-1dae1e)
