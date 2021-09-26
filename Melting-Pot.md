@@ -36,4 +36,4 @@ This is my collection of stuff that I haven't decided where to put yet.
 * [Improved Mosquito Birth Control Causes Ripple Effect](https://hackaday.com/2020/10/01/improved-mosquito-birth-control-causes-ripple-effect/)
 * [The Perfect Portable Charger for All Your Apple Gadgets Is Here](https://debugger.medium.com/the-perfect-portable-charger-for-all-your-apple-gadgets-is-here-68fc4d0c4d60)
 * [Site](https://qifi.org/) which can generate a QR code for signing onto WiFi network.
-[Another site](https://www.qr-code-generator.com/solutions/wifi-qr-code/) which can generate WiFi QR codes.
+* [Another site](https://www.qr-code-generator.com/solutions/wifi-qr-code/) which can generate WiFi QR codes.
