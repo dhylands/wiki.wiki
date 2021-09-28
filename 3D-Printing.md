@@ -64,3 +64,4 @@ Other
 * [Arduino 3D Wire Bending Machine](https://howtomechatronics.com/projects/arduino-3d-wire-bending-machine/)
 * [What To Expect From 3D Scanning, And How To Work With It](https://hackaday.com/2021/04/20/what-to-expect-from-3d-scanning-and-how-to-work-with-it/)
 * [3D Printed Camera Crane for the Workshop](https://hackaday.com/2021/05/05/3d-printed-camera-crane-for-the-workshop/)
+* [DIY 3D Printed Tool Does PERFECT Inserts Every Time!](https://www.youtube.com/watch?v=ZkJdiu_l0eo)
