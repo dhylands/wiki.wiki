@@ -38,3 +38,4 @@ written in Rust](https://probe.rs/)
 * [Ferrous Systems Basic & Advanced course material using the nrf52840](https://embedded-trainings.ferrous-systems.com/preparations.html)
 * [Knurling-rs](https://ferrous-systems.com/blog/knurling-rs/)
 * [Announcing RampMaker - Flott](https://flott-motion.org/news/announcing-ramp-maker/)
+* [Embassy](https://github.com/embassy-rs/embassy) is a project to make async/await a first-class option for embedded development
