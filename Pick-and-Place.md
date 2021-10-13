@@ -15,3 +15,4 @@ Resources related to building a Pick and Place machine.
 * [Spare SMD Storage, With Stacking SMT Tape Reels](https://hackaday.com/2020/10/05/spare-smd-storage-with-stacking-smt-tape-reels/)
 * [Teardown: Siemens 8mm SMD Parts Feeder](https://hackaday.com/2020/12/16/teardown-siemens-8mm-smd-parts-feeder/)
 * [Manual Pick And Place Turntable Makes Board Assembly Easier](https://hackaday.com/2021/02/03/manual-pick-and-place-turntable-makes-board-assembly-easier/)
+* [Pick-N-Place Wheel](https://www.hackster.io/ahmsville/pick-n-place-wheel-ca6249) - Looks like a newer version of the above.
