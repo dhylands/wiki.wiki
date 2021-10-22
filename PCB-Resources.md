@@ -45,3 +45,4 @@ Misc
 * [Laser-Cut Solder Masks From Business Cards](https://hackaday.com/2021/04/09/laser-cut-solder-masks-from-business-cards/)
 * [How to create a PCB stencil on a Glowforge](https://community.glowforge.com/t/how-to-create-a-pcb-stencil/17447)
 * [DIY Solder Paste Stencils (by Adafruit)](https://learn.adafruit.com/smt-manufacturing/laser-cut-stencils)
+* [Easy PCB stencil creation and alignment](http://www.riderx.info/easy-pcb-stencil-creation-and-alignment/)
