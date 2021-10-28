@@ -46,3 +46,5 @@ Misc
 * [How to create a PCB stencil on a Glowforge](https://community.glowforge.com/t/how-to-create-a-pcb-stencil/17447)
 * [DIY Solder Paste Stencils (by Adafruit)](https://learn.adafruit.com/smt-manufacturing/laser-cut-stencils)
 * [Easy PCB stencil creation and alignment](http://www.riderx.info/easy-pcb-stencil-creation-and-alignment/) (also using a Glowforge)
+* [Solder Paste Stencilling That Doesn’t Suck](https://hackaday.com/2021/10/13/solder-paste-stencilling-that-doesnt-suck/)
+* [Tool Generates Interactive PCB Diagrams from KiCAD](https://hackaday.com/2021/08/03/tool-generates-interactive-pcb-diagrams-from-kicad/)
