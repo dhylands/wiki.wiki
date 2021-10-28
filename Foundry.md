@@ -1,0 +1,1 @@
+* [Flip-Top Foundry Helps Manage The Danger Of Metal Casting](https://hackaday.com/2021/09/11/flip-top-foundry-helps-manage-the-danger-of-metal-casting/)
