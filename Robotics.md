@@ -48,6 +48,12 @@
 * [Badland Brawler Lets Arduino Tackle Terrain](https://hackaday.com/2019/01/27/badland-brawler-lets-arduino-tackle-terrain/)
 * [3D Printed Wheels Get Some Much Needed Grip](https://hackaday.com/2019/01/30/3d-printed-wheels-get-some-much-needed-grip/)
 * [High-Style Ball Balancing Platform](https://hackaday.com/2019/02/02/high-style-ball-balancing-platform/)
+* [Want to Build Your Own Self-Balancing Robot?](https://www.electronicsforu.com/electronics-projects/prototypes/want-build-self-balancing-robot)
+* [Full size DIY Balancing Robot](https://blog.tkjelectronics.dk/2014/07/full-size-diy-balancing-robot/)
+* [Short and Squat Balancing Bot is Extremely Stable](https://hackaday.com/2012/03/07/short-and-squat-balancing-bot-is-extremely-stable/)
+* [DIY Self Balancing Robot using Arduino](https://duino4projects.com/diy-self-balancing-robot-using-arduino/)
+* [Self-balancing Robot](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/f2015/dc686_nn233_hz263/final_project_webpage_v2/dc686_nn233_hz263/index.html)
+
 
 ## Misc
 
