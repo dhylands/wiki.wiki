@@ -90,3 +90,4 @@
 * [Robot Arm Achieves Amazing Accuracy With Just Servos](https://hackaday.com/2021/03/19/robot-arm-achieves-amazing-accuracy-with-just-servos/)
 * [Resilient AI Drone Packs It All In Under 250 Grams](https://hackaday.com/2021/03/15/resilient-ai-drone-packs-it-all-in-under-250-grams/)
 * [Solid Tips For Casting Colored Silicone Tires](https://hackaday.com/2021/04/05/solid-tips-for-casting-colored-silicone-tires/)
+* [Six Wheeled Robot](https://github.com/adamgreen/Ferdinand20#readme) - Adam Green is from VRC
