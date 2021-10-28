@@ -16,3 +16,4 @@ Misc
 * [3D Touch Probe](https://hackaday.io/project/168349-3d-touch-probe)
 * [Measure 1024 Times, Cut Once](https://hackaday.com/2020/09/08/measure-1024-times-cut-once/) - A CNC fence for your table saw
 * [Plastic Strips Protect Ball Screws On This Homebrew CNC Router](https://hackaday.com/2020/10/26/plastic-strips-protect-ball-screws-on-this-homebrew-cnc-router/)
+* [LinuxCNC on RPi](https://forum.linuxcnc.org/9-installing-linuxcnc/39779-rpi4-raspbian-64-bit-linuxcnc-gmoccapy-problem?start=80) - forum conversation
