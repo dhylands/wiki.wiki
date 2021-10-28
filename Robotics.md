@@ -53,6 +53,8 @@
 * [Short and Squat Balancing Bot is Extremely Stable](https://hackaday.com/2012/03/07/short-and-squat-balancing-bot-is-extremely-stable/)
 * [DIY Self Balancing Robot using Arduino](https://duino4projects.com/diy-self-balancing-robot-using-arduino/)
 * [Self-balancing Robot](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/f2015/dc686_nn233_hz263/final_project_webpage_v2/dc686_nn233_hz263/index.html)
+* [Finding center of gravity in a self balancing robot
+](https://frobotme.wordpress.com/2014/05/01/finding-center-of-gravity-in-a-self-balancing-robot/)
 
 
 ## Misc
