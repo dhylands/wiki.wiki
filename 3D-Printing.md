@@ -65,3 +65,4 @@ Other
 * [What To Expect From 3D Scanning, And How To Work With It](https://hackaday.com/2021/04/20/what-to-expect-from-3d-scanning-and-how-to-work-with-it/)
 * [3D Printed Camera Crane for the Workshop](https://hackaday.com/2021/05/05/3d-printed-camera-crane-for-the-workshop/)
 * [DIY 3D Printed Tool Does PERFECT Inserts Every Time!](https://www.youtube.com/watch?v=ZkJdiu_l0eo)
+* [G10 Is The 3D Print Surface You Crave](https://hackaday.com/2021/10/13/g10-is-the-3d-print-surface-you-crave/)
