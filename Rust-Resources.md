@@ -180,3 +180,4 @@ Free Resources for Beginners
 * [Tour of Rust](https://tourofrust.com/index.html)
 * [Rustlings](https://github.com/rust-lang/rustlings)
 * [rust-unofficial/patterrns](https://github.com/rust-unofficial/patterns) - A catalogie of Rust design patterns, anti-patterns, and idioms.
+* [Rust Nibbles - Gazebo:Dupe](https://developers.facebook.com/blog/post/2021/07/06/rust-nibbles-gazebo-dupe/)
