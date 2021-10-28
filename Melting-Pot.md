@@ -38,3 +38,4 @@ This is my collection of stuff that I haven't decided where to put yet.
 * [Site](https://qifi.org/) which can generate a QR code for signing onto WiFi network.
 * [Another site](https://www.qr-code-generator.com/solutions/wifi-qr-code/) which can generate WiFi QR codes.
 * [Old School Fastener Tutorial Is Riveting](https://hackaday.com/2021/09/10/old-school-fastener-tutorial-is-riveting/)
+* [From Stolen Laptop to Inside the Company Network](https://dolosgroup.io/blog/2021/7/9/from-stolen-laptop-to-inside-the-company-network)
