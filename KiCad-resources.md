@@ -22,3 +22,4 @@ This is my collection of useful links related to KiCAD.
 * [DeepPCB Routes Your KiCAD PCBs](https://hackaday.com/2019/12/01/deeppcb-routes-your-kicad-pcbs/)
 * [KiCad Panelization Made Easy](https://hackaday.com/2020/04/25/kicad-panelization-made-easy/)
 * [An Open Source Tool To Document Your Wiring](https://hackaday.com/2020/06/23/an-open-source-tool-to-document-your-wiring/)
+* [userscript for Tampermonkey that shows graphical previews of KiCad footprints on GitHub](https://github.com/gsuberland/github_kicad_footprint_preview_tampermonkey)
