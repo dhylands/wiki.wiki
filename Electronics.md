@@ -81,3 +81,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [12V Uninterruptible Power Supply](https://www.hackster.io/dilshan-jayakody/12v-uninterruptible-power-supply-1dae1e)
 * [A curated list](https://github.com/cajt/list_of_robot_electronics) of awesome open source electronics resources for robotics.
 * [Decoding SMD Part Markings](https://hackaday.com/2021/10/06/decoding-smd-part-markings/)
+* [Streamline Your SMD Assembly Process With 3D-Printed Jigs](https://hackaday.com/2021/11/09/streamline-your-smd-assembly-process-with-3d-printed-jigs/)
