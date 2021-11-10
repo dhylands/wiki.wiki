@@ -82,3 +82,4 @@ I have a separate page for [KiCad resources](https://github.com/dhylands/wiki/wi
 * [A curated list](https://github.com/cajt/list_of_robot_electronics) of awesome open source electronics resources for robotics.
 * [Decoding SMD Part Markings](https://hackaday.com/2021/10/06/decoding-smd-part-markings/)
 * [Streamline Your SMD Assembly Process With 3D-Printed Jigs](https://hackaday.com/2021/11/09/streamline-your-smd-assembly-process-with-3d-printed-jigs/)
+* [Soil Sensor Shows Flip-Dots Aren’t Just For Signs](https://hackaday.com/2021/10/28/soil-sensor-shows-flip-dots-arent-just-for-signs/)
