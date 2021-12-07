@@ -7,3 +7,4 @@
 * [Ringbuffers](https://www.snellman.net/blog/archive/2016-12-13-ring-buffers/)
 * Use [esp-link](https://github.com/jeelabs/esp-link) to create a Wifi-Serial bridge. Some more details about using `socat` etc can be found in this [Micropython forum post](https://forum.micropython.org/viewtopic.php?p=61168#top)
 * [SAMDx1-USB-DFU-Bootloader](https://github.com/majbthrd/SAMDx1-USB-DFU-Bootloader)
+*[Low footprint SERCOM UART bootloader for SAM D10 / SAM D11 devices](https://microchipsupport.force.com/s/article/Low-footprint-SERCOM-UART-bootloader-for-SAM-D10-SAM-D11-devices)
