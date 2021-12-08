@@ -181,3 +181,4 @@ Free Resources for Beginners
 * [Rustlings](https://github.com/rust-lang/rustlings)
 * [rust-unofficial/patterrns](https://github.com/rust-unofficial/patterns) - A catalogie of Rust design patterns, anti-patterns, and idioms.
 * [Rust Nibbles - Gazebo:Dupe](https://developers.facebook.com/blog/post/2021/07/06/rust-nibbles-gazebo-dupe/)
+* [FxHasher - A brutally effective hash function in Rust](https://nnethercote.github.io/2021/12/08/a-brutally-effective-hash-function-in-rust.html)
