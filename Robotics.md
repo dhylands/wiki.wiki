@@ -55,7 +55,8 @@
 * [Self-balancing Robot](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/f2015/dc686_nn233_hz263/final_project_webpage_v2/dc686_nn233_hz263/index.html)
 * [Finding center of gravity in a self balancing robot
 ](https://frobotme.wordpress.com/2014/05/01/finding-center-of-gravity-in-a-self-balancing-robot/)
-
+* [The B-Robot EVO (the self balancing robot)](https://www.jjrobots.com/projects-2/b-robot/)
+* [A Self Righting Balancing Robot Configured the Easy Way](https://hackaday.com/2021/12/13/a-self-righting-balancing-robot-configured-the-easy-way/)
 
 ## Misc
 
@@ -92,3 +93,4 @@
 * [Solid Tips For Casting Colored Silicone Tires](https://hackaday.com/2021/04/05/solid-tips-for-casting-colored-silicone-tires/)
 * [Six Wheeled Robot](https://github.com/adamgreen/Ferdinand20#readme) - Adam Green is from VRC
 * [Linear Regression Line Following](https://openmv.io/blogs/news/linear-regression-line-following) - Using a camera and OpenMV
+* [Cheap Big Servo For Robot Arm](https://hackaday.com/2021/11/19/cheap-big-servo-for-robot-arm/)
