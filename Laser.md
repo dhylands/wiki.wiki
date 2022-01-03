@@ -5,3 +5,7 @@
 * [40 Laser Cutter Projects To Take You From Beginner To Advanced](https://makezine.com/2019/04/15/40-laser-cutter-projects-to-take-you-from-beginner-to-advanced/)
 * [Lasercut Puzzlebox Is Safe-Cracking Fun](https://hackaday.com/2020/05/25/lasercut-puzzlebox-is-safe-cracking-fun/)
 * [Air Assist analysis reveals most effective - and quietest - methods](https://hackaday.com/2021/05/09/air-assist-analysis-reveals-most-effective-and-quietest-methods/)
+
+## Free Designs
+
+* [3D Christmas ornament (snowy cabin)](https://community.glowforge.com/t/3d-christmas-ornament-snowy-cabin/75385)
