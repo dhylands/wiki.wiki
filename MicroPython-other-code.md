@@ -72,3 +72,4 @@ o = read_option(OPTION_F4)
 print(hex(o))
 ```
 * [Micropython .mpy decompiler](https://github.com/gpdaniels/spike-prime/tree/master/decompiler)
+* [MicroPython User Modules](https://micropython-usermod.readthedocs.io/en/latest/) (how to do various things from C)
