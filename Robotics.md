@@ -94,3 +94,4 @@
 * [Six Wheeled Robot](https://github.com/adamgreen/Ferdinand20#readme) - Adam Green is from VRC
 * [Linear Regression Line Following](https://openmv.io/blogs/news/linear-regression-line-following) - Using a camera and OpenMV
 * [Cheap Big Servo For Robot Arm](https://hackaday.com/2021/11/19/cheap-big-servo-for-robot-arm/)
+* [Battery presentation done by Tom C from Vancouver Robotics](http://technoexcursions.blogspot.com/2022/05/hobby-battery-overview.html)
