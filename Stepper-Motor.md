@@ -14,3 +14,4 @@ in real time](https://titania.eng.monash.edu/papers/pj-stepper-motor-control.pdf
 - [Stepper-motor speed profile generation](https://fightpc.blogspot.com/2016/10/stepper-motor-speed-profile-generation_6.html)
 - [Stepper motor step signal timing calculation](https://fightpc.blogspot.com/2018/05/stepper-motor-step-signal-timing.html)
 - [How to get sinusoidal s-curve for a stepper motor](https://fightpc.blogspot.com/2018/04/how-to-get-sinusoidal-s-curve-for.html)
+- [AN8017 - AVR446: Linear speed control of stepper motor on tinyAVR and megaAVR devices](https://www.microchip.com/en-us/application-notes/an8017)
