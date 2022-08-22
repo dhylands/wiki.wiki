@@ -11,3 +11,6 @@
 in real time](https://titania.eng.monash.edu/papers/pj-stepper-motor-control.pdf) - Paper which builds on Austin's work.
 - [Linear motor control without the math](https://www.eetimes.com/linear-motor-control-without-the-math/) - simple enough to put into an FPGA
 - [Gist containing step.c for above](https://gist.github.com/tmpvar/4167138)
+- [Stepper-motor speed profile generation](https://fightpc.blogspot.com/2016/10/stepper-motor-speed-profile-generation_6.html)
+- [Stepper motor step signal timing calculation](https://fightpc.blogspot.com/2018/05/stepper-motor-step-signal-timing.html)
+- [How to get sinusoidal s-curve for a stepper motor](https://fightpc.blogspot.com/2018/04/how-to-get-sinusoidal-s-curve-for.html)
